@@ -18,7 +18,7 @@ make clean            # remove only generated working/temporary DuckDB files
 
 `make all` runs an initial build to discover required texts before translating and a final build to embed translations. When `labels.csv` already covers all required strings, translation makes no network requests.
 
-For a completely offline rebuild of the delivered snapshot use `make build && make docs && make qc`. The versioned catalog and translation CSV files are sufficient; the large raw workbooks and DuckDB file are intentionally ignored by git.
+For a completely offline rebuild of the delivered snapshot use `make build && make docs && make qc`. The versioned catalog, translations, raw workbooks and DuckDB file are sufficient; DuckDB is stored through Git LFS. No network is needed after the Git LFS objects have been retrieved.
 
 ## Source refresh
 
@@ -92,4 +92,8 @@ duckdb data/arm_tax_major.duckdb -readonly -c \
   "SELECT reference_year, reference_month, count(*) FROM v_major_taxpayer_latest GROUP BY ALL ORDER BY 1, 2"
 ```
 
-Check `git status` for accidental generated files. Raw data, model files, working DuckDB files and environment directories must remain untracked; source catalogs, translations, SQL, parser code and guides belong in version control.
+## Release packaging
+
+Run `make release-pack` after a verified build. This creates `data/release/arm_tax_major.duckdb.zst` and `data/release/arm-tax-major-raw.zip`, verifies the decompressed database SHA-256 and every ZIP member, and writes `SHA256SUMS`. The ZStandard CLI is required.
+
+Check `git status` for accidental files. Raw sources and DuckDB belong in version control, with `*.duckdb` handled by Git LFS; models, release staging files and environment directories remain ignored. Source catalogs, translations, SQL, parser code and guides belong in version control as before.

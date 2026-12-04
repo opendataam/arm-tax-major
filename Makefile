@@ -3,7 +3,7 @@ PY ?= $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_tax_major
 
-.PHONY: help install notebooks all catalog fetch build final-build translate translate-local docs qc lint clean
+.PHONY: help install notebooks all catalog fetch build final-build translate translate-local docs qc lint release-pack clean
 
 help:
 	@echo "make install   create $(VENV) and install the package with notebook dependencies"
@@ -17,6 +17,7 @@ help:
 	@echo "make docs      generate inventories and the data dictionary"
 	@echo "make qc        run database quality checks"
 	@echo "make lint      run ruff"
+	@echo "make release-pack build and verify the compressed database and raw-source ZIP"
 
 install:
 ifdef UV
@@ -57,7 +58,10 @@ qc:
 	$(RUN) qc
 
 lint:
-	$(PY) -m ruff check src
+	$(PY) -m ruff check src scripts
+
+release-pack:
+	$(PY) scripts/package_release.py
 
 clean:
 	rm -f data/arm_tax_major.duckdb data/*.building.duckdb data/*.duckdb.wal

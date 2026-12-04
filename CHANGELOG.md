@@ -19,3 +19,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - SQL quality checks for file/sheet completeness, source-cell accounting, rank sequences, TIN formats, preferred-edition isolation, payment lineage, unmapped numeric cells, translation fields and export-country normalization.
 - Atomic DuckDB builds and reproducible `make install`, `make all`, `make build`, `make translate`, `make translate-local`, `make docs`, `make qc` and `make lint` workflows.
 - English, Armenian and Russian guides, generated trilingual inventories of all source files and a complete DuckDB data dictionary.
+- Versioned raw source documents and the DuckDB database (using Git LFS), plus a GitHub release with the ZStandard-compressed database, a ZIP of all raw sources and verified SHA-256 checksums.

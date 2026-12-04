@@ -8,9 +8,8 @@ __pycache__/
 .env
 .env.*
 
-data/raw/
-data/*.duckdb
 data/*.duckdb.wal
 data/*.building.duckdb
 data/export/
 data/models/
+data/release/

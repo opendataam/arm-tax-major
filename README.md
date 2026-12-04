@@ -16,6 +16,16 @@ The snapshot collected on 3 December 2026 contains **101 workbooks** (98 XLSX an
 
 The database contains **151,931 taxpayer list rows**, including **43,000 major-taxpayer rows**, plus 99 mining export rows, 145 mining taxpayer worksheets, 6,479 mining tax/payment rows, 265 state-duty rows and 6,316 inspection events. Every major-taxpayer publication has exactly 1000 ranks.
 
+## Download and release
+
+The collected raw documents and DuckDB database are versioned with the repository; `*.duckdb` uses Git LFS. After cloning with Git LFS installed, run `git lfs pull` if the database was not retrieved automatically.
+
+The [v0.1.0 release](https://github.com/opendataam/arm-tax-major/releases/tag/v0.1.0) also provides `arm_tax_major.duckdb.zst` (the full ZStandard-compressed database), `arm-tax-major-raw.zip` (all source pages and workbooks) and `SHA256SUMS`. Restore the downloaded database with:
+
+```bash
+zstd -d arm_tax_major.duckdb.zst -o arm_tax_major.duckdb
+```
+
 ## Build
 
 Python 3.10+ is required. `make install` uses `uv` when available and otherwise creates a standard virtual environment.
@@ -117,8 +127,8 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 ├── data/
 │   ├── catalog/                source manifests (versioned)
 │   ├── translations/           translation memory and overrides (versioned)
-│   ├── raw/                    collected source snapshot (not versioned)
-│   └── arm_tax_major.duckdb    working database (not versioned)
+│   ├── raw/                    collected source snapshot (versioned)
+│   └── arm_tax_major.duckdb    working database (versioned via Git LFS)
 └── docs/
     ├── en/, hy/, ru/           localized guides, notebooks and inventories
     └── data_dictionary.md      generated table and column reference
