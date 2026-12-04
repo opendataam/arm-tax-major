@@ -1,0 +1,31 @@
+[project]
+name = "arm-tax-major"
+version = "0.1.0"
+description = "Collector and trilingual DuckDB database of Armenia's major taxpayer publications"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "duckdb>=1.1",
+    "lxml>=5.0",
+    "requests>=2.31",
+    "xlrd>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.5"]
+notebooks = ["jupyterlab>=4.0", "matplotlib>=3.8", "pandas>=2.0"]
+local = ["ctranslate2>=4.0", "sentencepiece>=0.2"]
+
+[project.scripts]
+arm-tax-major = "arm_tax_major.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"

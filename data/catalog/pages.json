@@ -1,0 +1,32 @@
+[
+  {
+    "lang": "hy",
+    "menu_id": 120,
+    "url": "https://www.src.am/am/getMenusContents/120",
+    "title_hy": "Տեղեկություն հարկ վճարողների վերաբերյալ",
+    "title_en": "Information on taxpayers",
+    "title_ru": "Сведения о налогоплательщиках",
+    "fetched_at": "2026-12-03T21:36:16.531278+00:00",
+    "sha256": "177a47413a83ab786e1f695d880cdf575790da3e7c9ab1d5522fb71b3bca8b0d"
+  },
+  {
+    "lang": "ru",
+    "menu_id": 120,
+    "url": "https://www.src.am/ru/getMenusContents/120",
+    "title_hy": "Տեղեկություն հարկ վճարողների վերաբերյալ",
+    "title_en": "Information on taxpayers",
+    "title_ru": "Сведения о налогоплательщиках",
+    "fetched_at": "2026-12-03T21:36:16.531278+00:00",
+    "sha256": "0d0a43b2e79d7ef1fc8217216c03d9851205316f337e04836674fe50671440c7"
+  },
+  {
+    "lang": "en",
+    "menu_id": 120,
+    "url": "https://www.src.am/en/getMenusContents/120",
+    "title_hy": "Տեղեկություն հարկ վճարողների վերաբերյալ",
+    "title_en": "Information on taxpayers",
+    "title_ru": "Сведения о налогоплательщиках",
+    "fetched_at": "2026-12-03T21:36:16.531278+00:00",
+    "sha256": "19669698e39533648655faa549252780dbec8e28ccac1fad54fe9f757b58fa76"
+  }
+]
