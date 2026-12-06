@@ -5,7 +5,8 @@ import logging
 def main() -> None:
     parser = argparse.ArgumentParser(prog="arm-tax-major")
     parser.add_argument("command", choices=("catalog", "fetch", "build", "translate", "translate-local", "docs", "qc"))
-    parser.add_argument("--offline", action="store_true", help="Refresh the translation manifest without network requests")
+    parser.add_argument("--offline", action="store_true", help="catalog: rebuild manifests from the saved pages; translate: refresh the manifest without network requests")
+    parser.add_argument("--refresh", action="store_true", help="fetch: request every listed file again and replace those whose content changed under the same URL")
     parser.add_argument("--model-dir", default="data/models/nllb", help="Local CTranslate2 NLLB model directory")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
@@ -13,10 +14,10 @@ def main() -> None:
 
     if args.command == "catalog":
         from .catalog import crawl
-        crawl()
+        crawl(offline=args.offline)
     elif args.command == "fetch":
         from .fetch import download_all
-        download_all()
+        download_all(refresh=args.refresh)
     elif args.command == "build":
         from .build import build
         build()

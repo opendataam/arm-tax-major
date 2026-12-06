@@ -3,6 +3,22 @@ SELECT 'source_files', CASE WHEN count(*) > 0 THEN 'OK' ELSE 'ERROR' END, count(
 FROM meta_file;
 
 INSERT INTO qc_summary
+SELECT 'source_documents', 'OK', count(*) || ' catalogued non-workbook documents (not parsed)'
+FROM meta_file WHERE ext NOT IN ('xlsx', 'xlsm', 'xls');
+
+INSERT INTO qc_summary
+SELECT 'delisted_files', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' files no longer listed by SRC and kept from an earlier snapshot'
+           || coalesce(' (' || string_agg(file_id, ', ' ORDER BY file_id) || ')', '')
+FROM meta_file WHERE NOT is_listed;
+
+INSERT INTO qc_summary
+SELECT 'unparsed_sheets', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' worksheets without a domain parser, available in raw_cell only'
+           || coalesce(' (' || string_agg(DISTINCT f.family, ', ' ORDER BY f.family) || ')', '')
+FROM meta_sheet s JOIN meta_file f USING (file_id) WHERE s.parse_status <> 'parsed';
+
+INSERT INTO qc_summary
 SELECT 'source_sheets', CASE WHEN count(*) > 0 THEN 'OK' ELSE 'ERROR' END, count(*) || ' sheets'
 FROM meta_sheet;
 
@@ -11,8 +27,60 @@ SELECT 'raw_cells', CASE WHEN count(*) > 0 THEN 'OK' ELSE 'ERROR' END, count(*) 
 FROM raw_cell;
 
 INSERT INTO qc_summary
+SELECT 'raw_cell_types', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' source cells with a value type outside text/number/date/boolean/error/empty'
+FROM raw_cell WHERE cell_type IS NULL OR cell_type NOT IN ('text', 'number', 'date', 'boolean', 'error', 'empty');
+
+INSERT INTO qc_summary
+SELECT 'hidden_sheets', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' hidden worksheets loaded like visible ones'
+           || coalesce(' (' || string_agg(file_id || ' #' || sheet_index || ' ' || sheet_name, ', ' ORDER BY file_id, sheet_index) || ')', '')
+           || '; filter on sheet_state to leave them out'
+FROM meta_sheet WHERE sheet_state <> 'visible';
+
+INSERT INTO qc_summary
 SELECT 'list_entries', CASE WHEN count(*) > 0 THEN 'OK' ELSE 'ERROR' END, count(*) || ' rows'
 FROM list_entry;
+
+INSERT INTO qc_summary
+SELECT 'registry_entries', CASE WHEN count(*) > 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' rows from ' || count(DISTINCT file_id) || ' registry workbooks'
+FROM registry_entry;
+
+INSERT INTO qc_summary
+WITH numbered AS (
+    SELECT file_id, sheet_index, count(*) AS n, min(sequence_no) AS first_no, max(sequence_no) AS last_no,
+           count(DISTINCT sequence_no) AS distinct_no
+    FROM registry_entry WHERE sequence_no IS NOT NULL GROUP BY ALL
+)
+SELECT 'registry_sequences', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' registry worksheets whose printed row numbers are not a complete 1..n sequence'
+FROM numbered WHERE first_no <> 1 OR last_no <> n OR distinct_no <> n;
+
+INSERT INTO qc_summary
+SELECT 'registry_periods', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' microenterprise rows whose period ends before it starts or lies outside the year of the list'
+FROM registry_entry
+WHERE family = 'microenterprise'
+  AND (period_start IS NULL OR period_end IS NULL OR period_end < period_start
+       OR year(period_start) <> reference_year OR year(period_end) <> reference_year);
+
+INSERT INTO qc_summary
+WITH repeated AS (
+    SELECT file_id, sheet_index, taxpayer_tin FROM registry_entry
+    WHERE family <> 'cash_register_deregistration'
+    GROUP BY ALL HAVING count(*) > 1
+)
+SELECT 'registry_repeated_tin', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' taxpayers printed more than once in one registry list (cash-register lists have one row per device and are not counted)'
+FROM repeated;
+
+INSERT INTO qc_summary
+SELECT 'registry_address_script', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' registry addresses whose English or Russian transliteration is missing or still contains Armenian letters'
+FROM registry_entry
+WHERE address_hy IS NOT NULL
+  AND (address_en IS NULL OR address_ru IS NULL OR regexp_matches(address_en, '[Ա-֏]') OR regexp_matches(address_ru, '[Ա-֏]'));
 
 INSERT INTO qc_summary
 SELECT 'major_entry_count',
@@ -44,6 +112,35 @@ WITH periods AS (
 SELECT 'major_latest_editions', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
        count(*) || ' periods not containing exactly 1000 rows from one preferred workbook'
 FROM periods WHERE n <> 1000 OR n_files <> 1;
+
+INSERT INTO qc_summary
+WITH periods AS (
+    SELECT DISTINCT family, reference_year, reference_month, n_editions
+    FROM v_file_edition WHERE family <> 'major_taxpayers' AND n_editions > 1
+)
+SELECT 'annual_period_editions', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' annual periods published in more than one workbook'
+           || coalesce(' (' || string_agg(family || ' ' || reference_year, ', ' ORDER BY family, reference_year) || ')', '')
+           || '; aggregate through is_preferred_edition or the *_latest views'
+FROM periods;
+
+INSERT INTO qc_summary
+SELECT 'listed_year_mismatch', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' periodic files listed by SRC under the heading of another year'
+           || coalesce(' (' || string_agg(file_id || ': ' || family || ' ' || reference_year || ' under ' || listed_year, ', ' ORDER BY file_id) || ')', '')
+FROM meta_file
+WHERE reference_month IS NOT NULL AND listed_year IS NOT NULL AND listed_year <> reference_year;
+
+INSERT INTO qc_summary
+WITH years AS (
+    SELECT reference_year, count(DISTINCT file_id) AS n_files
+    FROM (SELECT reference_year, file_id FROM v_mining_tax_payment_latest
+          UNION ALL SELECT reference_year, file_id FROM v_mining_state_duty_latest)
+    GROUP BY reference_year
+)
+SELECT 'mining_latest_editions', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' reporting years drawing preferred mining rows from more than one workbook'
+FROM years WHERE n_files <> 1;
 
 INSERT INTO qc_summary
 SELECT 'taxpayer_tin_format', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
@@ -97,6 +194,9 @@ WITH missing AS (
     UNION ALL SELECT count(*) FROM meta_sheet WHERE title_hy IS NOT NULL AND (title_en IS NULL OR title_ru IS NULL)
     UNION ALL SELECT count(*) FROM dim_location WHERE name_en IS NULL OR name_ru IS NULL
     UNION ALL SELECT count(*) FROM list_entry WHERE tax_office_hy IS NOT NULL AND (tax_office_en IS NULL OR tax_office_ru IS NULL)
+    UNION ALL SELECT count(*) FROM list_entry WHERE taxpayer_status_hy IS NOT NULL AND (taxpayer_status_en IS NULL OR taxpayer_status_ru IS NULL)
+    UNION ALL SELECT count(*) FROM list_entry WHERE legal_form_hy IS NOT NULL AND (legal_form_en IS NULL OR legal_form_ru IS NULL)
+    UNION ALL SELECT count(*) FROM registry_entry WHERE legal_form_hy IS NOT NULL AND (legal_form_en IS NULL OR legal_form_ru IS NULL)
     UNION ALL SELECT count(*) FROM mining_export WHERE product_hy IS NOT NULL AND (product_en IS NULL OR product_ru IS NULL)
     UNION ALL SELECT count(*) FROM mining_export WHERE unit_hy IS NOT NULL AND (unit_en IS NULL OR unit_ru IS NULL)
     UNION ALL SELECT count(*) FROM mining_export WHERE notes_hy IS NOT NULL AND (notes_en IS NULL OR notes_ru IS NULL)
@@ -116,6 +216,11 @@ WITH missing AS (
 SELECT 'translation_field_coverage', CASE WHEN sum(n) = 0 THEN 'OK' ELSE 'WARN' END,
        sum(n) || ' populated trilingual fields missing English or Russian values'
 FROM missing;
+
+INSERT INTO qc_summary
+SELECT 'translation_source_script', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' English or Russian translations still containing Armenian letters'
+FROM translation WHERE regexp_matches(en, '[Ա-֏]') OR regexp_matches(ru, '[Ա-֏]');
 
 INSERT INTO qc_summary
 SELECT 'export_country_split', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,

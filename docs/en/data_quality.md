@@ -6,9 +6,12 @@ Quality controls are part of every build and are stored in `qc_summary`. Run `ma
 
 | check | result |
 |---|---|
-| source files / worksheets | **101 / 258**, OK |
-| lossless cells | **1,074,670**, OK |
+| source files / worksheets | **160 / 266**, OK: 109 workbooks and 51 PDF documents |
+| source cells | **2,210,694**, OK |
+| source-cell value types | all within `text`/`number`/`date`/`boolean`/`error`/`empty`, OK |
+| hidden worksheets | **1** (`1359_3038f45eec417e1c`, sheet 2), warning, loaded and flagged by `sheet_state` |
 | taxpayer list rows | **151,931**, OK |
+| registry list rows | **217,675** from 8 workbooks, OK |
 | major-taxpayer rows | **43,000**, exactly 1000 per each of 43 files, OK |
 | major rank sequences | no invalid sequence, OK |
 | preferred latest editions | **35 periods**, exactly 1000 rows from one workbook in each, OK |
@@ -19,9 +22,19 @@ Quality controls are part of every build and are stored in `qc_summary`. Run `ma
 | non-formula unmapped zero cells | **0**, OK |
 | unlabelled auxiliary formulas | **2**, retained in `raw_cell`, documented below |
 | major total balance | **2 published discrepancies**, warning, documented below |
-| translation coverage | complete for required texts; machine/manual provenance remains available |
+| translation coverage | complete for required texts; the method is recorded for every row, **0** rows are marked human-reviewed |
 | populated trilingual fields | **0 missing English/Russian values**, OK |
 | export country normalization | no unsplit Netherlands/China artifact, OK |
+| worksheets without a domain parser | **0**, OK |
+| registry row numbering | a complete 1..n sequence in every numbered worksheet, OK |
+| microenterprise periods | **2** rows end a day before they start, warning, see below |
+| taxpayers repeated within a registry list | **4** in the 2017 liquidation list, warning, see below |
+| registry address transliteration | no missing value and no Armenian letter left, OK |
+| files no longer listed by SRC | **0**, OK |
+| annual periods published in several workbooks | **1** (mining payments 2022), warning, documented below |
+| files listed under the heading of another year | **1** (`1359_9d49c39897361acf`), warning, documented below |
+| preferred mining editions | one workbook per reporting year, OK |
+| translations still containing Armenian letters | **0**, OK |
 
 `qc_unmapped_numeric_cell` provides the coordinates and values of unconsumed cells. Any non-formula non-zero unconsumed value is fatal. This check caught layout changes during development and remains in place for future publications.
 
@@ -36,22 +49,27 @@ These are not repaired, imputed or used to overwrite the source. Analysts can in
 
 ## Auxiliary formulas
 
-Two unconsumed non-zero cells are in the 2025 mining payments file `1359_3038f45eec417e1c`, worksheet `Մեղրաձոր Գոլդ_02709666`: `M18` and `M20`. Their formulas are `L18-I18` and `L20-I20`; column L is blank and there is no header defining a published measure. They are classified as `auxiliary_formula`, retained losslessly and excluded from normalized payment fields.
+Two unconsumed non-zero cells are in the 2025 mining payments file `1359_3038f45eec417e1c`, worksheet `Մեղրաձոր Գոլդ_02709666`: `M18` and `M20`. Their formulas are `L18-I18` and `L20-I20`; column L is blank and there is no header defining a published measure. They are classified as `auxiliary_formula`, retained in `raw_cell` with formula and cached value and excluded from normalized payment fields.
+
+## Mining payments published twice
+
+Reporting year 2022 exists in two mining-payment workbooks and 2023 in none; see [Sources and coverage](sources.md). The two editions report **147.898** and **147.902 bn AMD** paid, so an unfiltered sum over `v_mining_tax_payment` returns 295.8 bn AMD for 2022. `v_file_edition` marks the later upload as preferred, `v_mining_tax_payment_latest` and `v_mining_state_duty_latest` keep one workbook per year, and the `mining_latest_editions` check fails the build if a year ever draws preferred rows from two workbooks.
 
 ## Structural controls
 
-- Every workbook is checked as a valid ZIP/XLSX package or OLE2/XLS file at download time.
+- Every download is validated before it is kept: workbooks as a ZIP/XLSX package or OLE2/XLS file, PDF documents by their header and end-of-file marker.
 - Local byte size and SHA-256 are verified before every build.
 - The XLSX reader preserves cached formula values and formulas; legacy XLS cells are read with `xlrd`.
-- Domain parsing maps every numeric source cell to a measure, date, identifier/rank/code or a documented auxiliary formula.
-- `meta_sheet` reports row/cell counts and parsing targets for all 258 sheets, so empty or future layouts are visible.
+- In families with a domain parser, parsing maps every numeric source cell to a measure, date, identifier/rank/code or a documented auxiliary formula.
+- `meta_sheet` reports row/cell counts, parsing targets and `parse_status` for all 266 sheets, so empty, unparsed or future layouts are visible.
 - Atomic replacement prevents a failed refresh from destroying the last valid database.
+- `make test` replays the catalog from the saved pages, checks the translation memory against the address transliterator and re-checks editions in the built database.
 
 ## Translation quality
 
-Translation coverage is a completeness check, not a claim of human review. `translation.method` identifies `manual_override`, `google_*`, `mymemory_*`, `nllb600m_*`, `structured_title_*` and `address_transliteration_*`. Only `manual_override` records are marked reviewed.
+Translation coverage is a completeness check, not a claim of human review. `translation.method` identifies `manual_override`, `google_*`, `mymemory_*`, `nllb600m_*`, `structured_title_*`, `structured_note_*` and `address_transliteration_*`. `manual_override` marks the 216 rows of `overrides.csv`, which take priority over generated translations. `reviewed` is true only for an override that a person has marked as checked in that file. No row is marked in the current snapshot, so every translation, the overrides included, should be treated as unreviewed.
 
-The local NLLB model is not used for standalone geographic names because validation showed hallucinations. Addresses instead use deterministic transliteration with translations of generic address terms and a curated dictionary for common Armenian locations. Document titles use structured templates based on verified file metadata. Countries, export products, legal forms and key tax terms have curated overrides.
+The local NLLB model is not used for standalone geographic names because validation showed hallucinations. Addresses instead use deterministic transliteration with translations of generic address terms and a dictionary for common Armenian locations. Document titles use structured templates based on verified file metadata. Mining notes about a terminated or annulled subsoil-use right are translated clause by clause: dates, order numbers and amounts are taken from the Armenian text, and a note with an unrecognized clause gets no rule-based translation and is left to machine translation. Countries, export products, legal forms and key tax terms have overrides. Before the dictionary lookup the transliterator folds the three spellings of the Armenian ligature `և` (`և`, `եւ`, `ԵՒ`) into one, and the `translation_source_script` check warns when an English or Russian value still contains Armenian letters.
 
 Official taxpayer names are not machine-translated. English company names in `mining_report` come directly from the source. Addresses are translated/transliterated as printed and are not validated against a postal registry. Users should consult Armenian originals for legal or official use.
 
@@ -61,5 +79,10 @@ Official taxpayer names are not machine-translated. English company names in `mi
 - Blank cells, zeroes and `X` placeholders are distinct and must not be treated as interchangeable.
 - Recent location fields may contain full addresses rather than normalized geography.
 - Some mining declaration-date cells contain only a year; no exact date is inferred.
-- Two different 2022 mining-payment URLs are both retained; the database does not silently choose one.
+- Two 2022 mining-payment workbooks are both retained and no 2023 workbook exists at the source. Use `is_preferred_edition` or the `*_latest` views for totals.
+- One worksheet of the 2025 mining-payments workbook (`1359_3038f45eec417e1c`, sheet 2) is hidden in Excel. It is loaded like the visible ones and flagged by `sheet_state = 'hidden'`; the source does not say whether it was meant to be published.
+- Two rows of the 2025 microenterprise list (`1397_18ccbd6c3d7301e9`, rows 5595 and 12294) give 12.03.2025 as the start and 11.03.2025 as the end of the status. The dates are kept as published.
+- The 2017 liquidation list stores 21,597 registration numbers as Excel numbers; 2,082 of them have fewer than five decimal places, most likely because trailing zeros were dropped (`278.01`). They are kept as stored. Seven rows have no address. Four taxpayers are printed twice on adjacent rows (6793–6794, 34868–34869, 34976–34977 and 37383–37384); both rows are kept.
+- Registry addresses are transliterated by rule; they are not translated, validated or geocoded.
+- `raw_cell` and `raw_merged_range` keep values, formulas, value types, number formats and merged ranges. Fonts, colours, borders, column widths and cell comments are not stored; legacy XLS formulas are available only as cached values.
 - Cumulative ranking editions may revise the same period. Use `v_major_taxpayer` to study editions or `v_major_taxpayer_latest` for a preferred-edition time series.

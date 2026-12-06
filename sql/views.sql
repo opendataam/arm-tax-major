@@ -1,25 +1,60 @@
+CREATE VIEW v_file_edition AS
+SELECT file_id, family, reference_year, reference_month,
+       count(*) OVER (PARTITION BY family, reference_year, reference_month) AS n_editions,
+       row_number() OVER (
+           PARTITION BY family, reference_year, reference_month
+           ORDER BY is_recalculated DESC,
+                    (listed_year IS NULL OR listed_year = reference_year) DESC,
+                    uploaded_at DESC NULLS LAST, content_id DESC, source_order ASC, file_id
+       ) AS edition_rank
+FROM meta_file
+WHERE reference_year IS NOT NULL AND reference_month IS NOT NULL;
+COMMENT ON VIEW v_file_edition IS 'Workbooks of periodic families (rankings, annual lists, mining) ranked within their family and period; edition_rank 1 is the preferred edition.';
+COMMENT ON COLUMN v_file_edition.n_editions IS 'Number of workbooks published for the same family and period.';
+COMMENT ON COLUMN v_file_edition.edition_rank IS 'Preference order: recalculated first, then listed under its own year, then the latest upload.';
+
 CREATE VIEW v_sources AS
 SELECT f.file_id, f.family, d.name_hy AS family_hy, d.name_en AS family_en, d.name_ru AS family_ru,
        f.reference_year, f.reference_month, f.is_archive, f.is_recalculated, f.source_langs,
        f.original_filename, f.url, f.size_bytes, f.sha256, f.title_hy, f.title_en, f.title_ru,
-       count(s.sheet_index) AS n_sheets, sum(s.n_cells) AS n_cells, sum(s.parsed_rows) AS parsed_rows
+       count(s.sheet_index) AS n_sheets, sum(s.n_cells) AS n_cells, sum(s.parsed_rows) AS parsed_rows,
+       f.source_kind, f.ext, f.listed_year, f.uploaded_at, e.n_editions, e.edition_rank = 1 AS is_preferred_edition,
+       f.is_listed, f.delisted_at
 FROM meta_file f
 JOIN dim_family d USING (family)
 LEFT JOIN meta_sheet s USING (file_id)
+LEFT JOIN v_file_edition e USING (file_id)
 GROUP BY ALL;
 COMMENT ON VIEW v_sources IS 'Complete source inventory with trilingual family and document labels.';
+COMMENT ON COLUMN v_sources.is_preferred_edition IS 'TRUE for the preferred workbook of a period, FALSE for a superseded edition, NULL for families without periodic editions.';
 
 CREATE VIEW v_list_entry AS
 SELECT e.entry_id, e.file_id, f.family, d.name_hy AS family_hy, d.name_en AS family_en, d.name_ru AS family_ru,
        f.reference_year, f.reference_month, f.is_archive, f.is_recalculated, f.url,
        e.sheet_index, e.row_num, e.rank_no, e.taxpayer_tin, e.taxpayer_name_hy,
        l.name_hy AS location_hy, l.name_en AS location_en, l.name_ru AS location_ru,
-       e.tax_office_hy, e.tax_office_en, e.tax_office_ru
+       e.tax_office_hy, e.tax_office_en, e.tax_office_ru,
+       e.taxpayer_status_hy, e.taxpayer_status_en, e.taxpayer_status_ru,
+       e.legal_form_hy, e.legal_form_en, e.legal_form_ru
 FROM list_entry e
 JOIN meta_file f USING (file_id)
 JOIN dim_family d ON d.family = e.family
 LEFT JOIN dim_location l USING (location_id);
 COMMENT ON VIEW v_list_entry IS 'Trilingual taxpayer membership rows from major, annual and serviced-taxpayer lists.';
+
+CREATE VIEW v_registry_entry AS
+SELECT e.entry_id, e.file_id, f.family, d.name_hy AS family_hy, d.name_en AS family_en, d.name_ru AS family_ru,
+       f.reference_year, f.title_hy AS list_title_hy, f.title_en AS list_title_en, f.title_ru AS list_title_ru, f.url,
+       e.sheet_index, e.row_num, e.sequence_no, e.taxpayer_tin, e.taxpayer_name_hy,
+       e.legal_form_hy, e.legal_form_en, e.legal_form_ru,
+       e.registration_date, e.registration_date_raw, e.registration_number,
+       e.address_hy, e.address_en, e.address_ru,
+       e.cash_register_registration_no, e.cash_register_serial_no, e.cash_register_model,
+       e.period_start, e.period_end
+FROM registry_entry e
+JOIN meta_file f USING (file_id)
+JOIN dim_family d ON d.family = e.family;
+COMMENT ON VIEW v_registry_entry IS 'Registry lists with trilingual family names and the title of the source list, which tells the three deregistration lists apart.';
 
 CREATE VIEW v_major_payment AS
 SELECT e.entry_id, e.file_id, f.reference_year, f.reference_month, f.is_recalculated,
@@ -61,22 +96,10 @@ WHERE e.family = 'major_taxpayers';
 COMMENT ON VIEW v_major_taxpayer IS 'One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit.';
 
 CREATE VIEW v_major_taxpayer_latest AS
-WITH preferred_files AS (
-    SELECT file_id, reference_year, reference_month
-    FROM (
-        SELECT file_id, reference_year, reference_month,
-               row_number() OVER (
-                   PARTITION BY reference_year, reference_month
-                   ORDER BY is_recalculated DESC, content_id DESC, source_order ASC, file_id
-               ) AS edition_rank
-        FROM meta_file
-        WHERE family = 'major_taxpayers'
-    )
-    WHERE edition_rank = 1
-)
 SELECT v.*
 FROM v_major_taxpayer v
-JOIN preferred_files p USING (file_id, reference_year, reference_month);
+JOIN v_file_edition p USING (file_id)
+WHERE p.edition_rank = 1;
 COMMENT ON VIEW v_major_taxpayer_latest IS 'One complete preferred workbook edition per year-to-date period; recalculated editions take precedence and editions are never mixed.';
 
 CREATE VIEW v_mining_export AS
@@ -84,19 +107,42 @@ SELECT x.*, f.url, f.title_hy AS source_title_hy, f.title_en AS source_title_en,
 FROM mining_export x JOIN meta_file f USING (file_id);
 COMMENT ON VIEW v_mining_export IS 'Trilingual product-level mining exports with source provenance.';
 
+CREATE VIEW v_mining_report AS
+SELECT r.*, s.sheet_name, s.sheet_state, f.url, f.listed_year, f.uploaded_at,
+       e.n_editions, e.edition_rank = 1 AS is_preferred_edition
+FROM mining_report r
+JOIN meta_sheet s USING (file_id, sheet_index)
+JOIN meta_file f USING (file_id)
+JOIN v_file_edition e USING (file_id);
+COMMENT ON VIEW v_mining_report IS 'Mining taxpayer worksheets of every published edition, flagged with the preferred edition of each reporting year.';
+
 CREATE VIEW v_mining_tax_payment AS
-SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url
+SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url,
+       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state
 FROM mining_tax_payment p
 JOIN mining_report r USING (file_id, sheet_index)
-JOIN meta_file f USING (file_id);
-COMMENT ON VIEW v_mining_tax_payment IS 'Trilingual mining tax/payment rows joined to taxpayer identity; amounts are AMD.';
+JOIN meta_sheet s USING (file_id, sheet_index)
+JOIN meta_file f USING (file_id)
+JOIN v_file_edition e USING (file_id);
+COMMENT ON VIEW v_mining_tax_payment IS 'Trilingual mining tax/payment rows of every published edition; amounts are AMD. A year with two editions appears twice: filter is_preferred_edition or use v_mining_tax_payment_latest before summing.';
+
+CREATE VIEW v_mining_tax_payment_latest AS
+SELECT * FROM v_mining_tax_payment WHERE is_preferred_edition;
+COMMENT ON VIEW v_mining_tax_payment_latest IS 'Mining tax/payment rows from one preferred workbook per reporting year; safe to aggregate by year.';
 
 CREATE VIEW v_mining_state_duty AS
-SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url
+SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url,
+       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state
 FROM mining_state_duty p
 JOIN mining_report r USING (file_id, sheet_index)
-JOIN meta_file f USING (file_id);
-COMMENT ON VIEW v_mining_state_duty IS 'Trilingual mining state-duty rows joined to taxpayer identity; amounts are AMD.';
+JOIN meta_sheet s USING (file_id, sheet_index)
+JOIN meta_file f USING (file_id)
+JOIN v_file_edition e USING (file_id);
+COMMENT ON VIEW v_mining_state_duty IS 'Trilingual mining state-duty rows of every published edition; amounts are AMD. Filter is_preferred_edition or use v_mining_state_duty_latest before summing.';
+
+CREATE VIEW v_mining_state_duty_latest AS
+SELECT * FROM v_mining_state_duty WHERE is_preferred_edition;
+COMMENT ON VIEW v_mining_state_duty_latest IS 'Mining state-duty rows from one preferred workbook per reporting year; safe to aggregate by year.';
 
 CREATE VIEW v_inspection_event AS
 SELECT e.*, f.url, f.reference_month
