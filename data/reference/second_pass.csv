@@ -1,0 +1,301 @@
+tin,name_en,name_ru,name_method,name_confidence,nace_section,nace_division,sector_confidence,sector_note
+00000291,Converse Bank,Конверс Банк,known_brand,high,K,64,high,Commercial bank
+00000592,Yerevan Lusatekhnik,Ереванский Лусатехник,transliterated,medium,C,,low,name means lighting engineering; current activity not known
+00001182,Evocabank,Эвокабанк,known_brand,high,K,64,high,Commercial bank
+00003206,Arpa-Sevan,Арпа-Севан,transliterated,high,F,42,high,tunnel and road construction company
+00005409,IDBank,АйДи Банк,known_brand,high,K,64,high,Commercial bank
+00006487,Atenk,Атенк,transliterated,high,C,10,high,Meat products and sausage manufacturer
+00014348,Hakhverdyan-Shinmontazh,Ахвердян-Шинмонтаж,transliterated,high,F,,medium,construction and installation by name
+00014742,Gazavik,Газавик,transliterated,low,,,,activity not known
+00024873,Ucom,Юком,known_brand,high,J,61,high,Telecom operator (mobile and fixed broadband)
+00029448,Andako,Андако,transliterated,medium,G,46,medium,FMCG and tobacco distributor (believed British American Tobacco distributor)
+00046317,Gazprom Armenia,Газпром Армения,known_brand,high,D,35,high,"Natural gas import, distribution and supply; also power generation"
+00048123,Avers,Аверс,transliterated,low,,,,Activity not known to me
+00059635,Venda,Венда,transliterated,low,,,,activity not known
+00064445,Vikan,Викан,transliterated,low,,,,activity not known
+00064506,Tonus-Les,Тонус-Лес,known_brand,high,G,46,medium,Pharmaceutical importer and distributor
+00076315,Avangard Motors,Авангард Моторс,known_brand,high,G,45,high,Mercedes-Benz dealer
+00078569,International Energy Corporation,Международная энергетическая корпорация,translated,high,D,35,high,operates the Sevan-Hrazdan cascade of hydropower plants
+00094065,Ecoprof,Экопроф,known_brand,medium,,,,activity not known
+00096001,GNC-Alfa,ДжиЭнСи-Альфа,known_brand,high,J,61,high,fixed-line telecom and internet operator (ex Rostelecom Armenia brand)
+00112776,Elmarket,Элмаркет,known_brand,medium,G,,low,trade judged by name only
+00159949,Kabarko,Кабарко,transliterated,low,,,,Activity not known to me
+00163695,Inteco Energo,Интеко Энерго,transliterated,low,,,,energy-related by name; exact activity not known
+00178968,Shinvector,Шинвектор,transliterated,medium,F,,medium,construction company (shin = construction)
+00196864,Premium Machinery AM,Премиум Машинери АМ,known_brand,medium,G,46,medium,Machinery dealer per the name
+00212299,Best Properties,Бест Пропертис,known_brand,medium,L,,low,real estate judged by name only
+00230008,Aerodynamics,Аэродинамикс,known_brand,medium,,,,activity not known
+00232621,Carolina International,Каролина Интернешнл,known_brand,low,,,,activity not known
+00239053,PV-Yerevan,ПВ-Ереван,transliterated,low,,,,activity not known
+00250339,A.A.B. Project,А.А.Б. Проект,known_brand,medium,F,,medium,Construction contractor
+00257698,Goldshin,Голдшин,transliterated,low,,,,Ending -shin may hint at construction; activity not known to me
+00400222,VTB Bank (Armenia),Банк ВТБ (Армения),known_brand,high,K,64,high,Commercial bank
+00403857,Erebouni Medical Center,Медицинский центр Эребуни,translated,high,Q,86,high,Hospital
+00430814,Huys-Motor,Уйс-Мотор,transliterated,medium,G,45,low,motor vehicle trade or service judged by name
+00440378,Aparazh,Апараж,transliterated,medium,,,,activity not known
+00440583,Marseral,Марсерал,transliterated,medium,F,,low,construction company as far as I recall
+00446451,Marshal Land,Маршал Ленд,known_brand,low,,,,activity not known
+00448268,South Caucasus Railway,Южно-Кавказская железная дорога,translated,high,H,49,high,Concession operator of Armenian railways (Russian Railways subsidiary)
+00449313,Jako Avtodet,Джако Автодет,transliterated,low,G,45,medium,auto parts trade (avtodetal)
+00450096,Armbrok,Армброк,known_brand,high,K,66,high,investment company and securities broker; formerly Armenbrok
+00450303,Exterior Group,Экстерьер Групп,known_brand,medium,F,,low,construction company as far as I recall
+00450801,Bidek,Бидек,transliterated,low,F,,low,Weak recollection of a construction / developer company; not certain
+00454054,Philip Morris Armenia,Филип Моррис Армения,known_brand,high,G,46,high,Import and wholesale of tobacco products
+00465627,Ecoville,Эковиль,known_brand,medium,,,,possibly a residential developer; not sure
+00471216,Teopharma Import,Теофарма Импорт,known_brand,medium,G,46,medium,pharmaceutical importer
+00482547,Amper,Ампер,transliterated,low,,,,Lori company; name means Clouds; activity not known to me
+00489503,Mega Trade,Мега Трейд,known_brand,medium,G,,low,Label from the word Trade in the name only; actual goods not known
+00491246,E.K. Construction,Э.К. Констракшн,known_brand,medium,F,,medium,construction company by name; Syunik
+00496069,FLYONE Armenia,Флайуан Армения,known_brand,high,H,51,high,Passenger airline
+00531201,V Oil,В Ойл,known_brand,low,G,,low,fuel trade judged by name only
+00800135,Mikaelyan Institute of Surgery,Институт хирургии Микаелян,translated,high,Q,86,high,surgical hospital
+00807297,Coca-Cola HBC Armenia,Кока-Кола ЭйчБиСи Армения,known_brand,high,C,11,high,Soft drinks bottler
+00807555,Armenian Software,Армянские программы,translated,high,J,62,high,ArmSoft: accounting and banking software developer
+00841344,SPS Cigaronne,СПС Сигарон,known_brand,high,C,12,high,Cigarette manufacturer
+00841568,Piralyan,Пиралян,transliterated,high,,,,surname-based company name; activity not known
+00851011,Ready-Steady,Реди-Стеди,known_brand,medium,,,,activity not known
+00856548,Surb Grigor Lusavorich Medical Center,Медицинский центр Сурб Григор Лусаворич,translated,high,Q,86,high,large multi-profile hospital in Yerevan
+00858578,Asedl,Асэдл,transliterated,low,,,,Possibly an acronym; activity not known to me
+00862214,Autofan AC,Автофан Эй Си,known_brand,low,G,45,low,motor trade judged by name only
+00870486,ADA Tech,Эй Ди Эй Тек,known_brand,low,,,,activity not known
+00875439,Yerevan Bus,Ереванский автобус,translated,high,H,49,high,Municipal bus operator
+00877141,Isola,Исола,known_brand,low,,,,activity not known
+00878573,ZR Fashion Retail,ЗР Фэшн Ритейл,known_brand,low,G,47,medium,Fashion retail per the name; first element read as the letters Z R
+00893961,Drive Motors,Драйв Моторс,known_brand,high,G,45,medium,car dealership; formerly Emexavto
+00898339,Fora Premium,Фора Премиум,known_brand,high,G,45,medium,premium car dealership
+00906642,D&S Construction,Д и С Констракшн,known_brand,low,F,,low,Label from the word Construction in the name only; initials guessed
+00907104,Arsenal Ltd,Арсенал ЛТД,known_brand,medium,,,,LTD is part of the printed name; activity not known to me
+00912583,AG Group,Эй Джи Групп,known_brand,medium,,,,activity not known
+00921868,Shinart Group,Шинарт Групп,transliterated,medium,F,,medium,construction company (shin = construction)
+00930884,AEG-Service,Эй-И-Джи-Сервис,known_brand,medium,,,,subsidiary of Gazprom Armenia; exact service activity not known
+01002804,V.A. Fanarjian National Center of Oncology,Национальный центр онкологии имени В.А. Фанарджяна,translated,high,Q,86,high,state oncology hospital under the Ministry of Health
+01003256,Adamium,Адамиум,transliterated,medium,G,,low,Weak recollection of precious metals / jewellery trade; not certain
+01003642,RRR Mineral Water Factory,Завод минеральных вод РРР,translated,high,C,11,high,"bottler of mineral water (Bjni, Noy)"
+01021128,DD Trade,Ди-Ди-Трейд,known_brand,low,G,,low,Label from the word Trade in the name only; initials guessed
+01041888,GTB Steel,Джи Ти Би Стил,known_brand,medium,C,24,medium,steel plant in Ararat region
+01043531,Nevis,Невис,transliterated,low,,,,Activity not known to me
+01074953,Arkos Trade,Аркос Трейд,transliterated,low,G,,low,Label from the word Trade in the name only
+01205053,Oval Plastic,Овал Пластик,known_brand,medium,C,,low,plastic products judged by name only
+01210095,Concern-Energomash,Концерн-Энергомаш,known_brand,high,F,,low,former machinery works; now known mostly as a property developer I believe
+01214053,Cafe du Brazil,Кафе дю Бразил,known_brand,low,G,,low,coffee business; I think import and distribution
+01216144,Armaeronavigation,Армаэронавигация,translated,high,H,52,high,air traffic control and air navigation services
+01218536,Royal-Armenia,Роял-Армения,known_brand,high,C,10,medium,coffee roasting and tea packing; also importer
+01222567,Natali Pharm,Натали Фарм,known_brand,high,G,46,medium,Pharmaceutical importer and wholesaler with a pharmacy chain
+01222961,Gevmik,Гевмик,transliterated,medium,,,,activity not known
+01224623,Art Wine,Арт Вайн,known_brand,low,,,,Name suggests wine but I do not know the company; Latin spelling guessed
+01237057,Voske Aga,Воске Ага,transliterated,medium,,,,voske means gold; activity not known
+01238092,Zvartnots Handling,Звартноц Хендлинг,known_brand,high,H,52,high,Ground handling at Zvartnots airport
+01240274,Martin Star,Мартин Стар,known_brand,medium,G,46,medium,wholesale distributor (tobacco products as far as I recall)
+01241791,Pernod Ricard Armenia,Перно Рикар Армения,known_brand,high,G,46,medium,Distribution arm of Pernod Ricard (alcoholic beverages)
+01245672,Simonian Educational Foundation,Образовательный фонд Симонян,translated,high,P,85,high,foundation running the TUMO Center for Creative Technologies
+01264478,Picsart,Пиксарт,known_brand,high,J,62,high,Photo and video editing app developer
+01268239,Metal Group,Метал Групп,known_brand,medium,,,,metal-related by name; trade vs processing not known
+01271818,Pro Dynamic,Про Динамик,known_brand,low,,,,activity not known
+01273185,Arm Construct 1,Арм Констракт 1,known_brand,medium,F,,low,Label from the word Construct in the name only
+01273307,Duet Company,Дуэт Компани,known_brand,medium,,,,activity not known
+01282006,City,Сити,known_brand,high,G,47,high,Yerevan City supermarket chain
+01282185,Alex & Holding,Алекс энд Холдинг,known_brand,medium,G,46,medium,Importer and wholesaler of food commodities (sugar flour butter); Alex Holding group
+01284971,Best Fruits AM,Бест Фрутс АМ,known_brand,medium,G,,low,fruit trade judged by name only
+01289288,DataArt.am,ДатаАрт.ам,known_brand,high,J,62,high,software development services (DataArt)
+01289373,Autobuy,Автобай,known_brand,low,G,45,low,car trade judged by name only
+01291675,Luyser,Луйсер,transliterated,medium,,,,Name means Lights; activity not known to me
+01292507,Lex Tobacco Company,Лекс Тобакко Компани,known_brand,medium,C,,low,Tobacco per the name; unsure whether manufacturer (C) or trader (G)
+01293904,Balchug Capital,Балчуг Капитал,known_brand,high,K,,medium,Investment firm
+01297999,AC Design Engineering,Эй Си Дизайн Инжиниринг,known_brand,low,M,71,low,design and engineering judged by name only
+01304649,Vostan Wine Factory,Винный завод Востан,translated,medium,C,11,high,wine factory by name
+01308546,Energy Stock,Энерджи Сток,known_brand,medium,,,,activity not known
+01328198,Internet Projects,Интернет Проекты,translated,medium,J,,low,internet business judged by name only
+01500362,AMIO Bank,АМИО Банк,known_brand,high,K,64,high,Commercial bank; formerly Armbusinessbank
+01503448,Yerevan State Medical University named after Mkhitar Heratsi,Ереванский государственный медицинский университет имени Мхитара Гераци,translated,high,P,85,high,State medical university
+01504054,National Polytechnic University of Armenia,Национальный политехнический университет Армении,translated,high,P,85,high,university
+01505323,Byblos Bank Armenia,Библос Банк Армения,known_brand,high,K,64,high,commercial bank
+01506928,Yerevan State University,Ереванский государственный университет,translated,high,P,85,high,State university
+01511187,American University of Armenia,Американский университет Армении,translated,high,P,85,high,university
+01520882,Electric Networks of Armenia,Электрические сети Армении,translated,high,D,35,high,Electricity distribution network
+01522459,High Voltage Electric Networks,Высоковольтные электрические сети,translated,high,D,35,high,Electricity transmission grid operator
+01523512,Yeryak,Ерьяк,transliterated,medium,,,,name means trio; activity not known
+01523821,Arkada Construction,Аркада Констракшн,known_brand,medium,F,,medium,construction company by name
+01530525,GPM Gold,ГПМ Голд,known_brand,high,B,07,high,Gold mining and processing (Sotk mine); formerly GeoProMining Gold
+01533411,Artsakhbank,Арцахбанк,known_brand,high,K,64,high,commercial bank
+01536316,Vaga-Pharm,Вага-Фарм,known_brand,high,G,46,medium,Pharmaceutical importer and wholesaler
+01540062,Public Television Company of Armenia,Общественная телекомпания Армении,translated,high,J,60,high,public TV broadcaster
+01551651,Viva Armenia,Вива Армения,known_brand,high,J,61,high,Mobile operator; formerly MTS Armenia / VivaCell-MTS
+01551891,Alfa Food Service,Альфа Фуд Сервис,known_brand,medium,G,,low,food distribution for HoReCa as far as I recall
+01557589,Toyota Yerevan,Тойота Ереван,known_brand,high,G,45,high,Toyota dealer
+01557735,Father and Son Yeremyans,Отец и сын Еремяны,translated,medium,I,56,medium,Yeremyan Projects restaurant group; also dairy production
+01561662,Arndane,Арндане,transliterated,low,,,,Activity not known to me
+01801901,Apaven,Апавен,known_brand,high,H,52,high,"freight forwarding, customs terminal and logistics"
+01802172,Beer of Yerevan,Пиво Еревана,translated,high,C,11,high,Brewery (Kilikia brand)
+01802388,Yerevan Brandy Company,Ереванский коньячный завод,translated,high,C,11,high,Brandy producer (ArArAt); owned by Pernod Ricard
+01804633,Ohanyan Brandy Company,Оганян Бренди Компани,known_brand,high,C,11,high,brandy and spirits producer; formerly Mush
+01808789,Flash,Флеш,known_brand,high,G,,high,Motor fuel importer and filling station network
+01815543,Dustr Marianna,Дустр Марианна,transliterated,high,C,10,high,Dairy producer (Marianna brand)
+01817333,Ruben and Brothers,Рубен и братья,translated,medium,,,,activity not known
+01823463,Slav Group,Слав Груп,known_brand,medium,G,46,low,Believed food and beverage importer and distributor
+01829451,Pretty Way,Претти Вей,known_brand,medium,,,,Latin spelling restored from phonetics; activity not known to me
+01831375,Prof Al,Проф Ал,known_brand,medium,C,,medium,aluminium profile manufacturer
+01836706,C&F Co,Си энд Эф Ко,known_brand,medium,G,46,medium,consumer goods distributor as far as I recall
+01837957,Euromax,Евромакс,known_brand,medium,,,,activity not known
+01839755,Arge Business,Арге Бизнес,transliterated,medium,G,46,low,Believed FMCG / food importer and distributor
+01846339,Aparazh Mining,Апараж Майнинг,transliterated,medium,B,,low,mining judged by name only
+01848326,HA Group,Эйч Эй Групп,known_brand,medium,,,,activity not known; formerly Chimeg
+01850138,Mobile Centre Art,Мобайл Центр Арт,known_brand,high,G,,high,Mobile phone and electronics retailer and wholesaler (Mobile Centre chain); large phone re-export
+02200317,Metroshin,Метрошин,transliterated,high,F,42,medium,metro and tunnel construction; formerly Metroshinveranorogum
+02201405,Armeconombank,Армэкономбанк,known_brand,high,K,64,high,Commercial bank
+02205028,Yerevan Thermal Power Plant,Ереванская ТЭЦ,translated,high,D,35,high,state-owned gas-fired power plant
+02216066,Grand Tobacco,Гранд Тобако,known_brand,high,C,12,high,Cigarette manufacturer
+02224769,Sahakyanshin,Саакяншин,transliterated,high,F,,medium,construction company (shin = construction)
+02226764,Grand Candy,Гранд Кенди,known_brand,high,C,10,high,Confectionery manufacturer
+02228898,Spayka,Спайка,known_brand,high,G,46,medium,"Fresh produce exporter with own greenhouses, processing and truck fleet"
+02230504,Barsis,Барсис,transliterated,medium,G,46,low,Believed food products importer and distributor
+02232715,Snart,Снарт,transliterated,low,,,,activity not known
+02235463,VLV Center,ВЛВ Центр,known_brand,medium,G,47,medium,Electronics and home appliance retailer (VLV Electronics)
+02236362,Synopsys Armenia,Синопсис Армения,known_brand,high,J,62,high,EDA software R&D centre of Synopsys
+02237048,Mi & Ga,Ми энд Га,transliterated,medium,,,,activity not known
+02239171,Mehrabyan and Sons,Меграбян и сыновья,translated,high,G,46,medium,food and consumer goods importer and distributor
+02241851,Yerevan Mall,Ереван Молл,known_brand,high,L,68,high,shopping mall owner and operator; formerly Shin-Tavr
+02247256,Oasis Computer,Оазис Компьютер,known_brand,high,G,46,medium,IT hardware distributor and integrator
+02249768,Elcore Distribution,Элкор Дистрибьюшн,known_brand,medium,G,46,medium,IT hardware and software distributor
+02251606,Fast Bank,Фаст Банк,known_brand,high,K,64,high,Commercial bank; formerly Fast Credit Capital credit organisation
+02252609,Premier Foods,Премьер Фудс,known_brand,medium,G,,low,food distribution judged mostly by name
+02259006,EPAM Systems,ЭПАМ Системз,known_brand,high,J,62,high,Software engineering services
+02263234,Grain Alco,Грейн Алко,known_brand,medium,C,,low,Name suggests grain spirit / alcohol production; not confirmed
+02269566,KDV ARMN,КДВ АРМН,transliterated,low,,,,Possibly linked to the Russian KDV snack group; activity not known to me
+02274309,RideTech AM,РайдТех АМ,known_brand,medium,J,,low,Believed Armenian entity of the Yandex Go ride-hailing platform; could also be classed under H
+02279851,Royal Oil,Роял Ойл,known_brand,medium,G,,low,Name suggests fuel or oil products trade; not confirmed
+02283016,Good Soft,Гуд Софт,known_brand,medium,J,,low,software judged by name only
+02292634,Meta,Мета,transliterated,low,,,,activity not known
+02305683,Imagine Live,Имеджин Лайв,known_brand,high,R,92,medium,live-dealer casino game studio
+02315694,Kapavor,Капавор,transliterated,high,F,42,medium,road construction contractor
+02500028,Derzhava-S,Держава-С,known_brand,high,G,46,high,FMCG importer and distributor
+02500052,Telecom Armenia,Телеком Армения,known_brand,high,J,61,high,Telecom operator (Team brand); formerly VEON Armenia / Beeline
+02500164,Zigzag,Зигзаг,known_brand,high,G,47,high,Electronics and home appliance retail chain
+02500518,Araratbank,Араратбанк,known_brand,high,K,64,high,Commercial bank
+02501718,Mellat Bank,Меллат Банк,known_brand,high,K,64,high,commercial bank (Iranian-owned)
+02502212,Ameriabank,Америабанк,known_brand,high,K,64,high,Commercial bank
+02507464,HayPost,Айпост,known_brand,high,H,53,high,National postal operator
+02508131,Nairi Medical Center,Медицинский центр Наири,translated,high,Q,86,high,hospital in Yerevan
+02514855,Ardshininvestbank,Ардшининвестбанк,known_brand,high,K,64,high,Commercial bank; formerly HSBC Bank Armenia
+02518512,Inecobank,Инекобанк,known_brand,high,K,64,high,Commercial bank
+02520007,ACBA Bank,АКБА Банк,known_brand,high,K,64,high,Commercial bank; formerly ACBA-Credit Agricole Bank
+02520308,Aeroflot - Russian Airlines Representative Office in Yerevan,Представительство Аэрофлот - российские авиалинии в Ереване,translated,high,H,51,high,Yerevan representative office of the Russian airline
+02522053,Central Bank of the Republic of Armenia,Центральный банк Республики Армения,translated,high,K,64,high,central bank
+02538542,SAS Group,САС Груп,known_brand,high,G,47,high,SAS supermarket chain
+02550253,English Trade House,Инглиш Трейд Хаус,known_brand,medium,G,,low,trade judged by name only
+02556388,Nor Zovq,Нор Зовк,transliterated,high,G,47,high,Supermarket chain
+02559077,Unibank,Юнибанк,known_brand,high,K,64,high,Commercial bank
+02560091,Renco Armestate,Ренко Армэстейт,known_brand,high,L,68,medium,real estate arm of Italian group Renco in Armenia; also construction
+02562664,Armenia International Airports,Международные аэропорты Армения,translated,high,H,52,high,Concession operator of Zvartnots and Shirak airports
+02566295,Arins Group,Аринс Груп,transliterated,low,,,,Activity not known to me
+02566492,Ardshinbank,Ардшинбанк,known_brand,high,K,64,high,Commercial bank
+02567479,Konvekt,Конвект,transliterated,low,,,,Activity not known to me
+02567702,ACBA Leasing,АКБА Лизинг,known_brand,high,K,64,high,Financial leasing credit organisation
+02569362,ML Mining,МЛ Майнинг,known_brand,medium,B,,low,mining by name; I think metal ore mining but not sure
+02574955,Armswissbank,Армсвисбанк,known_brand,high,K,64,high,Commercial bank
+02578482,Zeppelin Armenia,Цеппелин Армения,known_brand,high,G,46,high,Caterpillar machinery dealer
+02581899,Aregak UCO,Арегак УКО,known_brand,high,K,64,high,microfinance universal credit organisation
+02583611,Decora-Group,Декора-Груп,known_brand,medium,G,47,low,Building and finishing materials retail; group also does property development
+02585367,Energize Global Services,Энерджайз Глобал Сервисиз,known_brand,high,J,62,high,software development and IT services
+02585633,Gritti,Гритти,known_brand,medium,,,,activity not known
+02585881,Davaro,Даваро,transliterated,low,,,,activity not known
+02588245,Idram,Идрам,known_brand,high,K,66,high,payment system and e-wallet operator
+02589994,Adobe Development ARM,Адоб Девелопмент АРМ,known_brand,high,J,62,high,Adobe software development centre; formerly Workfront Armenia
+02599869,IN-VI,ИН-ВИ,transliterated,low,,,,activity not known
+02602337,VMware Eastern Europe,ВиЭмвэр Истерн Юроп,known_brand,high,J,62,high,VMware software development centre
+02604633,IKO Machinery,ИКО Машинери,known_brand,medium,G,46,medium,Construction and mining machinery dealer
+02606482,Alfa-Pharm Import,Альфа-Фарм Импорт,known_brand,high,G,46,high,Pharmaceutical importer and wholesaler (Alfa-Pharm pharmacy group)
+02619957,ContourGlobal Hydro Cascade,КонтурГлобал Гидро Каскад,known_brand,high,D,35,high,Vorotan hydropower cascade
+02627043,LC Waikiki Retail AR,ЛС Вайкики Ритейл АР,known_brand,high,G,47,high,Armenian arm of Turkish clothing retailer LC Waikiki
+02627448,Digitain,Диджитейн,known_brand,high,R,92,medium,iGaming software group; the Armenian entity is believed to run the TotoGaming betting brand
+02629374,JTI Armenia,Джей Ти Ай Армения,known_brand,high,G,46,high,Import and wholesale of tobacco products (Japan Tobacco International)
+02629813,SoftConstruct,СофтКонстракт,known_brand,high,J,62,medium,Software developer (BetConstruct gaming platform); group also has betting operations
+02637595,Bayazet Construction,Баязет Констракшн,known_brand,medium,F,,medium,construction company by name
+02637973,S&A Mining,Эс энд Эй Майнинг,known_brand,low,B,,low,Label from the word Mining in the name only; initials guessed
+02652141,ArmPower,АрмПауэр,known_brand,high,D,35,high,Renco/Siemens combined-cycle gas power plant in Yerevan
+02652493,Atlant Group,Атлант Групп,known_brand,medium,,,,activity not known
+02655115,Veolia Djur,Веолия Джур,known_brand,high,E,36,high,National water supply and wastewater operator
+02657619,Cube Invest,Куб Инвест,known_brand,medium,K,,medium,Investment company
+02662703,Max Oil,Макс Ойл,known_brand,medium,G,,medium,Motor fuel importer and filling stations (Max Petrol)
+02669023,BD Retail Group,БД Ритейл Групп,known_brand,medium,G,47,medium,"retail chain operator, judged mostly by name"
+02672027,Tunnel Sadd Ariana Armenian Branch,Армянский филиал Туннель Садд Ариана,known_brand,medium,F,42,high,Iranian contractor building a North-South road corridor section in Syunik
+02673501,Apple Distribution International,Эппл Дистрибьюшн Интернэшнл,known_brand,high,J,,low,non-resident Apple entity; taxed on digital services (App Store etc.)
+02681198,Wildberries,Вайлдберриз,known_brand,high,G,47,high,Armenian entity of the Russian online marketplace
+02685638,Power Energy,Пауэр Энерджи,known_brand,medium,,,,energy-related by name; exact activity not known
+02687332,Ecochemsintez,Экохимсинтез,transliterated,low,C,,low,chemical production judged by name only
+02688953,ServiceTitan East,СервисТайтан Восток,known_brand,medium,J,62,high,Armenian development centre of ServiceTitan; the last word is Armenian for East (Arevelk)
+02697146,Notebook Store,Ноутбук Стор,known_brand,medium,G,47,medium,computer and electronics retail by name
+02700078,Mega Food,Мега Фуд,known_brand,medium,,,,name suggests food business; manufacture vs trade vs catering not known
+02700773,Teghout,Техут,transliterated,high,B,07,high,Copper-molybdenum mine in Lori
+02701038,Dalma Invest,Далма Инвест,known_brand,high,L,68,medium,owner or developer linked to Dalma Garden Mall
+02701587,Fastfood,Фастфуд,known_brand,medium,I,56,low,fast food restaurants judged by name only
+02703102,Tel-Cell,Тел-Селл,known_brand,high,K,66,medium,Payment terminals and e-wallet operator (Telcell)
+02703196,OMD,О-Эм-Ди,known_brand,low,,,,activity not known
+02704414,Vega World,Вега Уорлд,known_brand,high,G,47,high,Electronics and home appliance retail chain (VEGA)
+02708397,Home for Youth Refinancing Credit Organization,Рефинансирующая кредитная организация Жилье молодым,translated,medium,K,64,high,mortgage refinancing credit organisation
+02710054,Lichkvaz,Личкваз,transliterated,high,B,07,medium,Gold mining (Lichkvaz-Tey deposit in Syunik)
+02800538,ASCE Group,АСКЕ Груп,known_brand,medium,C,24,medium,Steel smelting and rebar plant in Charentsavan
+02819226,Greening and Environmental Protection,Озеленение и охрана окружающей среды,translated,high,N,81,high,Yerevan municipal landscaping and green-space maintenance body
+02822992,Evolution Studio AM,Эволюшн Студио ЭйЭм,known_brand,high,R,92,medium,live casino studio of Evolution
+02842758,Domus,Домус,known_brand,medium,G,,low,A Domus home improvement / building materials retail chain exists; not certain this is that entity
+02847546,CPS Energy Group,Си Пи Эс Энерджи Груп,known_brand,high,G,,high,Motor fuel importer and filling station network
+02849661,Freedom Finance Armenia,Фридом Финанс Армения,known_brand,high,K,66,high,Securities brokerage / investment company
+02854335,Nor Kyanq,Нор Кянк,transliterated,medium,,,,Name means New Life; activity not known to me
+02854567,GD AM,Джи-Ди Эй-Эм,known_brand,low,J,,low,possibly Grid Dynamics Armenia (software services); guess
+02856125,Opt-Vision,Опт-Вижн,known_brand,low,,,,activity not known
+02857994,Align Technology,Элайн Текнолоджи,known_brand,medium,J,62,medium,Believed Yerevan R&D centre of Align Technology
+02859355,Nexters Studio Armenia,Некстерс Студио Армения,known_brand,high,J,62,high,video game developer (Nexters / GDEV)
+02861974,BostonGene Technologies,БостонДжин Текнолоджис,known_brand,high,J,62,medium,software and bioinformatics development for US biomedical company BostonGene
+02871135,Apricot Capital,Априкот Капитал,known_brand,high,K,,medium,Investment company
+02874778,Karat Trade,Карат Трейд,known_brand,medium,G,,low,"trade, probably precious metals or jewellery by name"
+02895371,Internet Solutions,Интернет Решения,known_brand,medium,G,47,medium,probably the non-resident legal entity of the Ozon online marketplace
+02899159,IMVBAM,ИМВБАМ,transliterated,low,R,,low,Weak recollection that this is the operator of the VBET betting brand in Armenia; not certain
+02901285,AIM High Technology AM,Эйм Хай Текнолоджи ЭйЭм,known_brand,low,J,,low,technology company by name; Armenian name mixes a Latin word with Armenian 'bardzr' (high)
+02905475,Ararat Coffee,Арарат Кофе,known_brand,medium,,,,coffee business by name; production vs trade vs cafes not known
+03019924,Steel Concern,Стил Концерн,known_brand,medium,C,,low,Name suggests steel; Kotayk; activity not confirmed
+03302375,Proshyan Brandy Factory,Прошянский коньячный завод,translated,high,C,11,high,Brandy and wine producer
+03313458,Sun Food,Сан Фуд,known_brand,low,,,,name suggests food business; manufacture vs trade not known
+03317278,Effect Group,Эффект Груп,known_brand,medium,F,,low,Weak recollection of a construction contractor; not certain
+03500472,Bacon Product,Бекон Продукт,known_brand,high,C,10,high,meat processing and sausage producer in Kotayk
+03506865,Armen-Hamik Brothers,Братья Армен-Амик,translated,medium,,,,activity not known; source name carries a joint-venture suffix
+03520262,Gazprom Armenia Transgaz,Газпром Армения Трансгаз,known_brand,high,H,49,medium,Gas transmission and underground storage subsidiary of Gazprom Armenia (pipeline transport)
+03523673,Kamoil,Камойл,transliterated,low,G,,low,Name suggests oil or fuel trade; not confirmed
+03535604,Onira Club,Онира Клаб,known_brand,medium,R,92,medium,Believed casino operator (Shangri La casino outside Yerevan)
+03547155,Ilenia,Иления,transliterated,low,,,,activity not known
+03803122,Grand Master,Гранд Мастер,known_brand,medium,,,,Possibly a Grand Holding (tobacco group) affiliate in Masis; actual activity not known to me
+04000255,Araratcement,Араратцемент,known_brand,high,C,23,high,Cement manufacturer
+04102865,Modus Granum,Модус Гранум,known_brand,medium,C,,low,Granum means grain; believed grain processing / flour milling; not certain
+04113397,Vedi-Alco,Веди-Алко,known_brand,high,C,11,high,wine and brandy producer
+04215053,International Masis Tabak,Интернейшнл Масис Табак,known_brand,high,C,12,high,Cigarette manufacturer (Grand Holding group)
+04231806,Shincement,Шинцемент,transliterated,medium,,,,cement or building materials by name; production vs trade not known
+04401874,Armenian Nuclear Power Plant,Армянская атомная электростанция,translated,high,D,35,high,Nuclear power generation (Metsamor)
+04412536,ANPP Construction,Строительство ААЭС,translated,medium,F,,medium,Construction contractor of the Armenian Nuclear Power Plant
+04428338,Baghramyan,Баграмян,transliterated,medium,,,,Armavir region company named after a place or person; activity not known to me
+04446844,Significant,Сигнификант,known_brand,medium,,,,activity not known
+04710526,Arax Poultry Factory,Птицефабрика Аракс,translated,high,A,01,high,poultry farm in Armavir region
+04718656,Printarm Danvest,Принтарм Данвест,transliterated,medium,C,,low,printing or packaging judged by name only
+05502433,Gyumri-Beer,Гюмри-Пиво,translated,medium,C,11,high,"brewery in Gyumri (Gyumri, Ararat, Aleksandrapol beer)"
+05507136,Alfa-Pharm,Альфа-Фарм,known_brand,high,G,,high,pharmaceutical importer and pharmacy chain
+05558321,Bagario Gold,Багарио Голд,transliterated,low,,,,name suggests gold or jewellery; activity not known
+06805072,Ost-Shin,Ост-Шин,transliterated,medium,F,,medium,construction company in Lori (shin = construction)
+06944807,Gloria Sewing Factory,Швейная фабрика Глория,translated,high,C,14,high,garment factory in Vanadzor
+07613905,Farm Sisar,Фарм Сисар,transliterated,low,,,,could be farm or pharma; activity not known
+08218849,Synergia,Синергия,known_brand,low,,,,activity not known
+08227074,Arktera AM,Арктера АМ,known_brand,low,J,62,high,Software development; formerly Tinkoff Software Development Centre / FTech Soft
+08230283,KEH Armenia,КЕХ Армения,known_brand,medium,J,62,low,Believed development office of Avito (KEH eCommerce); not certain
+08236308,Tech Services,Тех Сервисес,known_brand,medium,,,,activity not known
+08258445,Nork Home Retail,Норк Хоум Ритейл,known_brand,low,G,47,low,Label from the words Home Retail in the name only
+08622233,Ptghatu Aygi,Птхату Айги,transliterated,medium,A,,low,name means fruit-bearing orchard; actual activity not known
+08909273,Metal Steel Yerevan Steel Pipe Plant,Ереванский завод стальных труб Метал Стил,translated,high,C,24,high,steel pipe manufacturing
+09001005,Jermuk Group,Джермук Групп,known_brand,high,C,11,high,Mineral water bottler
+09104016,Jermuk International Pepsi-Cola Bottler,Джермук Интернейшнл Пепси-Кола Боттлер,known_brand,high,C,11,high,Soft drinks bottler
+09200646,Arantsk,Аранцк,transliterated,medium,,,,name means axis; activity not known
+09209297,Arpaniv,Арпанив,transliterated,low,,,,Activity not known to me
+09400818,Zangezur Copper Molybdenum Combine,Зангезурский медно-молибденовый комбинат,translated,high,B,07,high,Copper and molybdenum mine and concentrator in Kajaran
+09416902,Kapan Mining and Processing Company,Капанский горно-обогатительный комбинат,translated,high,B,07,high,Polymetallic (gold copper zinc) mine in Kapan; formerly Chaarat Kapan
+09425679,Azhdanak,Ажданак,transliterated,medium,,,,Syunik company; activity not known to me
+09426423,AG Impex,АГ Импекс,known_brand,low,,,,Syunik company; activity not known to me
+09426956,Arkat,Аркат,transliterated,low,,,,Syunik company; activity not known to me
+09427365,MIG Technical Maintenance,МИГ Техобслуживание,translated,low,,,,name means technical servicing; object of servicing not known; source spelling has a typo
+09700039,Agarak Copper-Molybdenum Combine,Агаракский медно-молибденовый комбинат,translated,high,B,07,high,Copper and molybdenum mine and concentrator in Agarak
+09704751,Lia-K Group,Лиа-К Груп,transliterated,low,,,,Activity not known to me
+72966983,Gohar Sahakyan Razmiki,Гоар Саакян Размиковна,transliterated,high,,,,individual (surname with patronymic); activity not known

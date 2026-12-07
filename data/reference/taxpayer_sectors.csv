@@ -1,0 +1,301 @@
+tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
+00000291,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Converse Bank"" CJSC"
+00000592,F,,web_source,https://www.spyur.am/ru/companies/lusatechnik/199,low,false,"OJSC est. 1955, former experimental lighting-engineering plant; spyur now classifies it under building construction; single classification, not confirmed elsewhere; read via search-index extract (site refuses direct fetch)"
+00001182,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""EVOCABANK"" OJSC"
+00003206,F,42,model_knowledge,,medium,false,tunnel and hydraulic construction company
+00005409,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""ID Bank"" CJSC"
+00006487,C,10,model_knowledge,,medium,false,meat products manufacturer
+00014348,F,,name_keyword,,medium,false,construction company
+00014742,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00024873,J,61,model_knowledge,,high,false,telecom operator
+00029448,G,46,model_knowledge,,low,false,importer and distributor of spirits and tobacco
+00046317,D,35,model_knowledge,,high,false,natural gas supply and distribution
+00048123,G,46,web_source,https://www.spyur.am/en/companies/avers/83906,medium,false,"import of tobacco products per the spyur.am listing of AVERS CJSC, Yerevan; read via search-index extract"
+00059635,G,46,web_source,https://spyur.am/am/companies/32573,medium,false,"importer of tea and coffee; LLC, Yerevan, Raffi 111/34, est. 2004; listing URL is the top result of the exact-name query, not confirmed by direct fetch; read via search-index extract (site refuses direct fetch)"
+00064445,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00064506,G,46,model_knowledge,,medium,false,timber and wood panel importer
+00076315,G,45,name_keyword,,high,false,Mercedes-Benz dealer
+00078569,D,35,model_knowledge,,high,false,Sevan-Hrazdan hydropower cascade
+00094065,C,22,web_source,https://spyur.am/am/companies/ekoprof/30370,medium,false,"manufacture and sale of plastic building products (corner profiles, door trim); Yerevan, Shengavit; read via search-index extract (site refuses direct fetch)"
+00096001,J,61,model_knowledge,,high,false,telecom operator (Rostelecom Armenia)
+00112776,G,47,model_knowledge,,low,false,electronics retailer
+00159949,R,92,web_source,https://www.ripe.net/membership/member-support/list-of-members/am/cabarco/,medium,false,"RIPE NCC member record of Cabarco LLC, Yerevan, with a contact address at adjarabet.am, an online betting operator; read via search-index extract"
+00163695,D,35,state_register,,medium,false,activity code 35.11.9 declared in the State Register (snapshot of 2023-11-22)
+00178968,F,,model_knowledge,,low,false,construction company
+00196864,G,46,model_knowledge,,low,false,machinery dealer
+00212299,F,43,state_register,,low,false,activity code 43.39.0 declared in the State Register (snapshot of 2023-11-22); both model passes read the name as real estate (L68)
+00230008,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00232621,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00239053,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00250339,F,41,model_knowledge,,high,false,residential developer and builder
+00257698,C,,web_source,https://arka.am/en/news/business/goldshin_company_to_invest_23_billion_drams_in_production_and_be_exempted_from_customs_duties/,medium,false,"manufacture of metal roofing sheets, drainage systems, sandwich panels, plasterboard profiles; plant in Kotayk; division 24 vs 25 not settled; read via search-index extract (site refuses direct fetch)"
+00400222,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""VTB Bank (Armenia)"" CJSC"
+00403857,Q,86,name_keyword,,high,false,hospital
+00430814,G,45,model_knowledge,,medium,false,car dealer
+00440378,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section F, but the match is not firm: https://www.spyur.am/am/yellow_pages/yp/alpha/478/"
+00440583,G,46,web_source,https://www.spyur.am/en/companies/6742,medium,false,"importer of coffee and chocolate products; LLC, Yerevan, Shengavit, est. 2003; listing URL taken from the result list of the extract, not confirmed by direct fetch; read via search-index extract (site refuses direct fetch)"
+00446451,G,45,web_source,https://www.spyur.am/en/companies/tire-world-firm-shop/6532,medium,false,"Import, wholesale and retail of automobile tires and wheel discs since 1994; spyur.am listing matched by distinctive name and Yerevan; read via search-index extract"
+00448268,H,49,name_keyword,,high,false,railway operator
+00449313,G,45,model_knowledge,,low,false,car parts trader
+00450096,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,"Central Bank list: investment_company ""ROQ Capital"" OJSC"
+00450303,G,,web_source,https://www.staff.am/en/company/exterior-group-llc,medium,false,"Retail and wholesale of construction materials, eleven stores; staff.am company profile matched by exact name; read via search-index extract"
+00450801,F,,model_knowledge,,medium,false,construction company
+00454054,G,46,model_knowledge,,high,false,tobacco importer and distributor
+00465627,F,43,web_source,https://spyur.am/ecoville,medium,false,"Supply, installation and maintenance of solar photovoltaic and water-heating systems; spyur.am listing matched by name and Yerevan; read via search-index extract"
+00471216,G,,state_register,,high,false,"activity code 47.73.0 declared in the State Register (snapshot of 2023-11-22); known as: pharmaceutical importer, which points to division 46"
+00482547,C,27,state_register,,high,false,"activity code 27.32.0 declared in the State Register (snapshot of 2023-11-22); confirmed by https://www.spyur.am/en/companies/58594 (cable and wire manufacturing, Tashir, Lori)"
+00489503,G,,web_source,https://hetq.am/en/article/178925,medium,false,"runs the Ran Oil filling stations and imports petrol, per Hetq citing SRC; matched by name; read via search-index extract"
+00491246,F,,name_keyword,,medium,false,construction company
+00496069,H,51,state_register,,high,false,activity code 51.10.0 declared in the State Register (snapshot of 2023-11-22); known as: airline
+00531201,G,,model_knowledge,,low,false,fuel trader by its name
+00800135,Q,86,name_keyword,,high,false,surgical hospital
+00807297,C,11,model_knowledge,,high,false,soft drinks bottler
+00807555,J,62,model_knowledge,,high,false,accounting and banking software developer
+00841344,C,12,name_keyword,,high,false,cigarette manufacturer
+00841568,C,,web_source,https://www.spyur.am/am/companies/piralyan/28091,low,false,"manufacture of shoes per a 2016 gov.am news item (gov.am/en/news/item/8531, now 404 on direct fetch); spyur lists the LLC at Griboyedov 25/5, Yerevan; read via search-index extract (site refuses direct fetch)"
+00851011,I,56,web_source,https://www.spyur.am/am/companies/art-catering/47061,medium,false,"Catering services (buffets, banquets, coffee breaks, corporate lunches) under the Art Catering brand; spyur.am listing names this LLC, Yerevan; read via search-index extract"
+00856548,Q,86,name_keyword,,high,false,hospital
+00858578,G,46,web_source,https://www.spyur.am/am/companies/asedl/5866,medium,false,"Import and sale of glass, profiles and facade equipment, official brand representative; spyur.am listing matched by distinctive name and Yerevan; read via search-index extract"
+00862214,G,,web_source,https://spyur.am/autofan,medium,false,"import and sale of motor oils, lubricants, filters and car spare parts, with own shop; Yerevan; division 45 vs 46 not settled; read via search-index extract (site refuses direct fetch)"
+00870486,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section F, but the match is not firm: https://www.spyur.am/en/companies/ada-tech/29509"
+00875439,H,49,name_keyword,,high,false,municipal bus operator
+00877141,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00878573,G,,state_register,,high,false,"activity code 46.77.9 declared in the State Register (snapshot of 2023-11-22); known as: clothing retailer, which points to division 47"
+00893961,G,45,name_keyword,,medium,false,car dealer
+00898339,G,45,state_register,,medium,false,activity code 45.11.2 declared in the State Register (snapshot of 2023-11-22); known as: car dealer
+00906642,F,43,state_register,,high,false,activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22); known as: construction company
+00907104,C,25,web_source,https://arka.am/en/news/business/arsenal_ltd_to_invest_6_1_million_in_production_of_weapons_and_ammunition/,medium,false,manufacture of weapons and ammunition; 2019 government customs relief; in Yerevan since 2017; matched by name; read via search-index extract (site refuses direct fetch)
+00912583,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+00921868,F,41,state_register,,medium,false,activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22); known as: construction company by its name
+00930884,F,43,web_source,https://armenia.gazprom.com/press/news/2025/02/272,medium,false,"Gazprom Armenia subsidiary: technical servicing of subscribers' gas-consumption systems, gas equipment installation (NACE 43.22; could be classed under 35.22); parent site timed out on fetch, read via search-index extract (site refuses direct fetch)"
+01002804,Q,86,name_keyword,,high,false,oncology hospital
+01003256,G,46,web_source,https://www.spyur.am/en/companies/adamium/80801/,medium,false,"import and wholesale/retail of alcoholic drinks, beverages, confectionery; official brand representative; also own shops; Yerevan; read via search-index extract (site refuses direct fetch)"
+01003642,C,11,name_keyword,,high,false,mineral water bottler
+01021128,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01041888,C,24,state_register,,medium,false,activity code 24.45.0 declared in the State Register (snapshot of 2023-11-22); known as: steel producer
+01043531,G,46,state_register,,medium,false,activity code 46.35.0 declared in the State Register (snapshot of 2023-11-22)
+01074953,,,unknown,,,false,not in the State Register snapshot; no other evidence found
+01205053,C,22,model_knowledge,,medium,false,plastic packaging manufacturer; the declared code 95.11.0 does not fit
+01210095,G,46,web_source,https://www.spyur.am/am/business_directory/bd/40066/,medium,false,"Sale and servicing of medical, laboratory, analytical and educational equipment, stated in the full company name on spyur.am; matched by distinctive name and CJSC form; read via search-index extract"
+01214053,G,46,model_knowledge,,low,false,coffee importer
+01216144,H,52,model_knowledge,,high,false,air navigation services
+01218536,C,10,model_knowledge,,medium,false,coffee roaster and packer
+01222567,G,,model_knowledge,,high,false,pharmacy chain and pharmaceutical wholesaler
+01222961,F,41,web_source,https://www.spyur.am/ru/companies/gevmik/30974,medium,false,"construction firm: building construction and construction-installation works; Yerevan, Ajapnyak; read via search-index extract (site refuses direct fetch)"
+01224623,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01237057,G,47,web_source,https://cbonds.pl/company/628281/,medium,false,"FMCG retail through the URARTU chain of stores; Cbonds issuer profile matched by exact name, Armenia and bond issue; read via search-index extract"
+01238092,H,52,model_knowledge,,high,false,ground handling at Zvartnots airport
+01240274,C,10,web_source,https://www.spyur.am/en/companies/martin-star/7297,medium,false,"Production of chips, sunflower seeds and canned goods; spyur.am listing matched by distinctive name and Yerevan; read via search-index extract"
+01241791,G,46,model_knowledge,,high,false,importer and distributor of spirits
+01245672,P,85,model_knowledge,,high,false,runs the TUMO educational centres; the declared code 56.10.1 does not fit
+01264478,J,62,state_register,,high,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); known as: photo editing app developer
+01268239,G,46,state_register,,medium,false,activity code 46.73.9 declared in the State Register (snapshot of 2023-11-22)
+01271818,G,46,web_source,https://www.spyur.am/am/companies/pro-dynamic/41976,medium,false,"Import and sale of construction, warehouse, freight-handling and cleaning machinery, official representative of SDLG, HANGCHA, ZOOMLION; spyur.am listing matched by exact name and Yerevan; read via search-index extract"
+01273185,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01273307,C,10,state_register,,medium,false,activity code 10.83.0 declared in the State Register (snapshot of 2023-11-22)
+01282006,G,47,model_knowledge,,high,false,Yerevan City supermarket chain
+01282185,G,46,model_knowledge,,medium,false,"importer of sugar, flour and other food staples"
+01284971,G,46,model_knowledge,,medium,false,fruit importer
+01289288,J,62,state_register,,high,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22); known as: software developer
+01289373,G,45,state_register,,high,false,activity code 45.20.1 declared in the State Register (snapshot of 2023-11-22); known as: car importer
+01291675,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01292507,C,12,name_keyword,,medium,false,tobacco company; maker or importer not confirmed
+01293904,K,,model_knowledge,,medium,false,investment firm
+01297999,M,71,state_register,,medium,false,activity code 71.12.9 declared in the State Register (snapshot of 2023-11-22)
+01304649,C,11,name_keyword,,high,false,winery
+01308546,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01328198,J,62,state_register,,medium,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22)
+01500362,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""AMIO BANK"" CJSC"
+01503448,P,85,name_keyword,,high,false,university
+01504054,P,85,name_keyword,,high,false,university
+01505323,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Byblos Bank Armenia"" CJSC"
+01506928,P,85,name_keyword,,high,false,university
+01511187,P,85,name_keyword,,high,false,university
+01520882,D,35,name_keyword,,high,false,electricity distribution
+01522459,D,35,name_keyword,,high,false,electricity transmission
+01523512,G,,web_source,https://www.spyur.am/en/companies/eriak/4917,medium,false,"Distribution of lubricants and filters, plus car service stations in Yerevan; spyur.am listing matched by name and Yerevan; division 45 or 46 not settled; read via search-index extract"
+01523821,F,,name_keyword,,medium,false,construction company
+01530525,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+01533411,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Artsakhbank"" CJSC"
+01536316,G,46,model_knowledge,,high,false,pharmaceutical importer and wholesaler
+01540062,J,60,name_keyword,,high,false,public broadcaster
+01551651,J,61,model_knowledge,,high,false,mobile operator
+01551891,G,46,model_knowledge,,medium,false,food and beverage distributor
+01557589,G,45,model_knowledge,,high,false,Toyota dealer
+01557735,I,56,model_knowledge,,medium,false,restaurant group with its own farm
+01561662,G,46,web_source,https://www.spyur.am/en/companies/arndane/29526,medium,false,"import and sale of veterinary medicines and feed additives with a wholesale depot and shops, per spyur.am; read via search-index extract"
+01801901,H,52,model_knowledge,,medium,false,freight forwarder and customs broker
+01802172,C,11,name_keyword,,high,false,brewery
+01802388,C,11,name_keyword,,high,false,brandy producer
+01804633,C,11,name_keyword,,high,false,brandy producer
+01808789,G,,model_knowledge,,high,false,fuel importer and filling stations
+01815543,C,10,model_knowledge,,high,false,dairy producer
+01817333,G,47,web_source,https://www.spyur.am/am/companies/ruben-building-materials-shop/85708,medium,false,"""Ruben"" building materials shop and warehouse run by this LLC; Yerevan, Sebastia 37/6 and Sherami 100; may also sell wholesale; read via search-index extract (site refuses direct fetch)"
+01823463,G,46,web_source,https://www.spyur.am/en/companies/slav-group/29280,medium,false,"import of food and household chemicals; CJSC, Yerevan, est. 1998; read via search-index extract (site refuses direct fetch)"
+01829451,G,47,web_source,https://www.spyur.am/en/companies/vesta-salon/3230,medium,false,legal name behind the VESTA shop and service centre chain per the spyur.am listing; read via search-index extract
+01831375,C,,model_knowledge,,medium,false,aluminium and PVC profile manufacturer
+01836706,G,46,model_knowledge,,medium,false,consumer goods distributor
+01837957,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section G, but the match is not firm: https://www.spyur.am/en/companies/83491"
+01839755,G,46,web_source,https://www.spyur.am/en/companies/arge-business/5681,medium,false,"distribution of household chemicals, hygiene goods, food and motor oils imported from manufacturers, per spyur.am; read via search-index extract"
+01846339,B,,name_keyword,,medium,false,mining company by its name
+01848326,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+01850138,G,46,model_knowledge,,medium,false,importer and wholesaler of mobile phones and electronics
+02200317,F,42,model_knowledge,,medium,false,metro and tunnel construction company
+02201405,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""ARMECONOMBANK"" OJSC"
+02205028,D,35,name_keyword,,high,false,thermal power plant
+02216066,C,12,name_keyword,,high,false,cigarette manufacturer
+02224769,F,,model_knowledge,,medium,false,road construction company
+02226764,C,10,model_knowledge,,high,false,confectionery manufacturer
+02228898,G,46,model_knowledge,,medium,false,exporter of fresh fruit and vegetables with its own truck fleet
+02230504,G,46,model_knowledge,,medium,false,consumer goods importer and distributor
+02232715,F,,web_source,https://www.spyur.am/en/companies/snart-construction-company/5989,medium,false,Construction company established 2003; spyur.am listing matched by distinctive name and Yerevan; read via search-index extract
+02235463,G,47,model_knowledge,,high,false,electronics retail chain
+02236362,J,62,model_knowledge,,high,false,electronic design automation software
+02237048,G,,web_source,https://spyur.am/am/companies/48151,medium,false,Lamito furniture-accessories shops with several showrooms in Yerevan; spyur.am listing names this LLC as the legal entity; read via search-index extract
+02239171,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02241851,L,68,model_knowledge,,high,false,shopping mall operator
+02247256,G,47,model_knowledge,,low,false,computer retailer
+02249768,G,46,model_knowledge,,medium,false,IT equipment distributor
+02251606,K,64,name_keyword,,high,false,bank
+02252609,G,46,state_register,,high,false,"activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22); confirmed by https://www.spyur.am/am/companies/premier-foods/28536 (import and distribution of coffee, chocolate, baby food, beer, snacks)"
+02259006,J,62,model_knowledge,,high,false,software developer
+02263234,C,11,model_knowledge,,medium,false,ethyl alcohol and spirits producer
+02269566,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02274309,H,49,state_register,,medium,false,activity code 49.32.1 declared in the State Register (snapshot of 2023-11-22); known as: ride-hailing platform; the NACE section is debatable (H or J)
+02279851,G,46,state_register,,high,false,activity code 46.71.4 declared in the State Register (snapshot of 2023-11-22); known as: fuel importer and filling stations
+02283016,R,,state_register,,high,false,activity code 93.29.9 declared in the State Register (snapshot of 2023-11-22); confirmed by https://www.spyur.am/am/companies/good-soft/26457/ (bookmaker: accepting bets on sports and other events (GoodWin betting offices))
+02292634,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section G, but the match is not firm: https://www.spyur.am/en/companies/meta/55641"
+02305683,J,62,state_register,,low,false,"activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); the company runs live casino studios, which both model passes put under R92"
+02315694,F,,model_knowledge,,medium,false,road construction company
+02500028,G,46,model_knowledge,,high,false,consumer goods importer and distributor
+02500052,J,61,model_knowledge,,high,false,telecom operator
+02500164,G,47,model_knowledge,,high,false,electronics retail chain
+02500518,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""ARARATBANK"" OJSC"
+02501718,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Mellat Bank"" CJSC"
+02502212,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Ameriabank"" CJSC"
+02507464,H,53,model_knowledge,,high,false,national postal operator
+02508131,Q,86,name_keyword,,high,false,hospital
+02514855,K,64,name_keyword,,high,false,"bank, formerly HSBC Bank Armenia"
+02518512,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""InecoBank"" CJSC"
+02520007,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""ACBA BANK"" OJSC"
+02520308,H,51,model_knowledge,,high,false,airline representative office
+02522053,K,64,name_keyword,,high,false,central bank
+02538542,G,,state_register,,high,false,"activity code 46.17.0 declared in the State Register (snapshot of 2023-11-22); known as: supermarket chain, which points to division 47"
+02550253,G,46,model_knowledge,,low,false,importer of alcoholic drinks
+02556388,G,47,model_knowledge,,high,false,supermarket chain
+02559077,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""UniBank"" OJSC"
+02560091,L,68,model_knowledge,,low,false,real estate arm of the Renco group
+02562664,H,52,name_keyword,,high,false,operator of Zvartnots and Shirak airports
+02566295,K,64,web_source,https://ardshinbank.am/api/files/documents/CG-repor-2024-en-1.pdf,medium,false,"financial holding: parent of Ardshinbank (about 98.7%); also Armenia Insurance, Arins Capital Fund; matched by name; PDF text read via search-index extract"
+02566492,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""Ardshinbank"" OJSC"
+02567479,G,46,web_source,https://www.spyur.am/en/companies/convect/7402/,medium,false,"confectionery importer; CJSC, Yerevan, est. 2003; only company of this name found; read via search-index extract (site refuses direct fetch)"
+02567702,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""ACBA LEASING"" Universal credit organization CJSC"
+02569362,B,,name_keyword,,medium,false,mining company by its name
+02574955,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""ArmSwissBank"" CJSC"
+02578482,G,46,model_knowledge,,high,false,construction machinery dealer
+02581899,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""AREGAK"" Universal credit organization CJSC"
+02583611,G,,model_knowledge,,medium,false,building and finishing materials trader
+02585367,J,62,model_knowledge,,high,false,software developer
+02585633,G,,web_source,https://village.ai/company/lagalleria,low,false,"Operates the LaGalleria luxury fashion boutique chain, official representative of fashion brands; third-party directory matched by name and Armenia; read via search-index extract"
+02585881,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02588245,K,66,model_knowledge,,high,false,payment system; the Central Bank list of payment organisations prints it without a TIN; the declared code 53.20.0 does not fit
+02589994,J,62,model_knowledge,,high,false,software developer
+02599869,C,32,state_register,,medium,false,activity code 32.99.9 declared in the State Register (snapshot of 2023-11-22)
+02602337,J,62,model_knowledge,,high,false,software developer
+02604633,F,43,state_register,,low,false,activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22); both model passes read the name as a construction machinery dealer (G46)
+02606482,G,46,model_knowledge,,high,false,pharmaceutical importer and wholesaler
+02619957,D,35,name_keyword,,high,false,Vorotan hydropower cascade; declares 71.12.2 in the State Register
+02627043,G,47,name_keyword,,high,false,clothing retail chain
+02627448,R,92,state_register,,medium,false,activity code 92.00.5 declared in the State Register (snapshot of 2023-11-22); the company is also known as a developer of betting software (J62)
+02629374,G,46,model_knowledge,,high,false,tobacco importer and distributor
+02629813,J,62,model_knowledge,,high,false,software developer
+02637595,F,41,state_register,,high,false,activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22); known as: construction company
+02637973,B,09,state_register,,high,false,activity code 09.90.0 declared in the State Register (snapshot of 2023-11-22); known as: mining contractor
+02652141,D,35,model_knowledge,,high,false,gas-fired power plant in Yerevan; declares engineering (71.12.3)
+02652493,F,,web_source,https://www.spyur.am/en/companies/55334,low,false,"spyur keyword is building construction; Yerevan, Rostomi 30; an older snapshot carried a freight-transport keyword; read via search-index extract (site refuses direct fetch)"
+02655115,E,36,model_knowledge,,high,false,water supply and sewerage operator; the declared code 81.10.0 does not fit
+02657619,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,"Central Bank list: investment_company ""Cube Invest"" CJSC"
+02662703,G,,model_knowledge,,high,false,fuel importer and filling stations
+02669023,G,47,name_keyword,,medium,false,retail group
+02672027,F,42,model_knowledge,,high,false,road and tunnel contractor of the North-South corridor
+02673501,J,,web_source,https://developer.apple.com/support/downloads/terms/exhibits/Exhibits-to-Schedule-2-and-3-English-UK.pdf,low,false,"Apple entity appointed as commissionaire for App Store marketing and end-user download of apps, Armenia appears in the exhibit region lists; matched by unmistakable name; section J versus G not settled; read via search-index extract"
+02681198,G,47,model_knowledge,,high,false,online marketplace
+02685638,F,43,state_register,,medium,false,activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22)
+02687332,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02688953,J,62,state_register,,high,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22); known as: software developer
+02697146,G,47,model_knowledge,,medium,false,computer retailer
+02700078,G,46,state_register,,medium,false,activity code 46.17.0 declared in the State Register (snapshot of 2023-11-22)
+02700773,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+02701038,L,68,model_knowledge,,medium,false,owner of the Dalma Garden Mall
+02701587,I,56,model_knowledge,,medium,false,fast food restaurant franchisee
+02703102,K,66,model_knowledge,,high,false,payment terminals and payment services
+02703196,J,62,web_source,https://spyur.am/am/companies/83795,medium,false,Software development and IT; spyur.am listing matched by distinctive hyphenated name and Yerevan; read via search-index extract
+02704414,G,47,model_knowledge,,high,false,electronics retail chain
+02708397,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""Home for youth"" Refinancing credit organization CJSC"
+02710054,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+02800538,C,24,model_knowledge,,high,false,steel mill in Charentsavan
+02819226,N,81,state_register,,high,false,activity code 81.30.0 declared in the State Register (snapshot of 2023-11-22); known as: municipal landscaping organisation of Yerevan
+02822992,R,92,model_knowledge,,medium,false,live casino studio
+02842758,G,47,model_knowledge,,medium,false,home improvement and furniture retailer
+02847546,G,46,state_register,,high,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22); known as: fuel importer and wholesaler
+02849661,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,"Central Bank list: investment_company ""Freedom Finance Armenia"" LTD"
+02854335,G,46,state_register,,low,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
+02854567,J,62,state_register,,medium,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22); known as: software developer (Grid Dynamics)
+02856125,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02857994,J,62,state_register,,high,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); known as: research and development centre of Align Technology
+02859355,J,62,state_register,,high,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); known as: video game developer
+02861974,J,62,state_register,,high,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22); known as: biomedical software developer
+02871135,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,"Central Bank list: investment_company ""APRICOT CAPITAL"" CJSC"
+02874778,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+02895371,G,47,model_knowledge,,medium,false,non-resident online marketplace (Ozon)
+02899159,,,unknown,,,false,not in the State Register snapshot; no other evidence found
+02901285,,,unknown,,,false,not in the State Register snapshot; no other evidence found
+02905475,,,unknown,,,false,"not in the State Register snapshot; a page that may describe this taxpayer points to section C, but the match is not firm: https://job.am/company/ararat-coffee-34359"
+03019924,C,25,state_register,,medium,false,activity code 25.92.0 declared in the State Register (snapshot of 2023-11-22)
+03302375,C,11,name_keyword,,high,false,brandy producer
+03313458,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section C, but the match is not firm: https://www.spyur.am/en/companies/sun-food/26673"
+03317278,F,,model_knowledge,,high,false,road and civil construction company; declares non-specialised wholesale (46.90.0)
+03500472,C,10,model_knowledge,,high,false,meat products manufacturer
+03506865,G,,web_source,https://hetq.am/en/article/168660,low,false,"Food import and trade (poultry, oil, cereals, meat) plus own coffee, tea and stew production; Hetq article matched by name, Kotayk and taxpayer rank; main activity between G and C not settled"
+03520262,H,49,model_knowledge,,medium,false,gas transmission pipelines and storage of Gazprom Armenia; the declared code 06.20.0 (extraction of natural gas) does not fit
+03523673,G,47,web_source,https://www.spyur.am/en/companies/kamoil/40044,medium,false,"filling stations and motor oil trade, legal address in Kotayk as the TIN prefix suggests, per spyur.am; read via search-index extract"
+03535604,R,92,model_knowledge,,high,false,casino operator
+03547155,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+03803122,C,,web_source,https://www.spyur.am/ru/companies/grand-master/3455,medium,false,"packaging (corrugated board, cartons, paper bags) and offset/label printing, Masis, Ararat; division 17 vs 18 not settled; read via search-index extract (site refuses direct fetch)"
+04000255,C,23,name_keyword,,high,false,cement plant
+04102865,C,10,model_knowledge,,medium,false,flour mill
+04113397,C,11,state_register,,high,false,activity code 11.02.0 declared in the State Register (snapshot of 2023-11-22); known as: wine and spirits producer
+04215053,C,12,name_keyword,,high,false,cigarette manufacturer
+04231806,C,23,state_register,,medium,false,activity code 23.51.0 declared in the State Register (snapshot of 2023-11-22)
+04401874,D,35,name_keyword,,high,false,nuclear power plant
+04412536,F,,name_keyword,,medium,false,construction works for the nuclear power plant
+04428338,C,10,state_register,,medium,false,activity code 10.61.1 declared in the State Register (snapshot of 2023-11-22)
+04446844,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+04710526,A,01,name_keyword,,high,false,poultry farm
+04718656,C,18,web_source,https://www.spyur.am/en/yellow_pages-8/yp/351,medium,false,"Printing house; spyur.am listing gives Tairov village, Armavir marz, matching tax region; read via search-index extract"
+05502433,C,11,name_keyword,,high,false,brewery
+05507136,G,47,model_knowledge,,high,false,pharmacy chain
+05558321,G,46,state_register,,low,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
+06805072,F,,model_knowledge,,medium,false,construction company
+06944807,C,14,name_keyword,,high,false,garment factory
+07613905,G,46,web_source,https://www.spyur.am/en/companies/23214,medium,false,"Import of medicines; spyur.am listing gives Parakar village, Armavir marz, matching tax region; read via search-index extract"
+08218849,G,46,state_register,,low,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
+08227074,J,62,state_register,,medium,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22)
+08230283,J,62,state_register,,high,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22); known as: development office of the Avito classifieds group
+08236308,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found
+08258445,G,47,state_register,,high,false,activity code 47.52.0 declared in the State Register (snapshot of 2023-11-22); known as: home goods retailer
+08622233,A,01,state_register,,medium,false,activity code 01.25.9 declared in the State Register (snapshot of 2023-11-22)
+08909273,C,24,model_knowledge,,medium,false,steel pipe plant
+09001005,C,11,model_knowledge,,high,false,mineral water producer
+09104016,C,11,state_register,,high,false,activity code 11.07.1 declared in the State Register (snapshot of 2023-11-22); known as: soft drinks bottler
+09200646,C,,web_source,https://www.spyur.am/en/companies/arantsk/7428,medium,false,"Manufacture of roofing and roof fittings, with factory and shop in Yerevan; spyur.am listing matched by distinctive name; read via search-index extract"
+09209297,F,,model_knowledge,,low,false,construction company
+09400818,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+09416902,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+09425679,F,,state_register,,high,false,"activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22); confirmed by https://www.spyur.am/am/companies/47043 (construction of dams, reservoirs, roads, industrial and hydropower facilities, water pipelines)"
+09426423,G,46,state_register,,low,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
+09426956,G,46,state_register,,medium,false,activity code 46.73.9 declared in the State Register (snapshot of 2023-11-22)
+09427365,G,45,state_register,,medium,false,activity code 45.20.1 declared in the State Register (snapshot of 2023-11-22)
+09700039,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
+09704751,G,,web_source,https://spyur.am/en/companies/lia-k-group/4712,medium,false,"food distributor (oils, rice, instant noodles) that also runs the LIA Ceramics shops, per spyur.am; read via search-index extract"
+72966983,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found

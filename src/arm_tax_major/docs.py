@@ -6,9 +6,10 @@ from . import config
 
 log = logging.getLogger(__name__)
 PREFIXES = [
-    ("meta_", "Metadata and provenance"), ("dim_", "Dimensions"), ("raw_", "Lossless source cells"),
-    ("list_", "Taxpayer lists"), ("major_", "Major taxpayer payments"), ("mining_", "Mining reports"),
+    ("meta_", "Metadata and provenance"), ("dim_", "Dimensions"), ("raw_", "Source cells and layout"),
+    ("list_", "Taxpayer lists"), ("registry_", "Registry lists"), ("major_", "Major taxpayer payments"), ("mining_", "Mining reports"),
     ("inspection_", "Inspection data"), ("summary_", "Summary statistics"), ("source_", "Source notes"),
+    ("reference_", "Generated reference data"),
     ("translation", "Translations"), ("qc_", "Data quality"), ("v_", "Views"),
 ]
 TEXT = {
@@ -46,6 +47,16 @@ FAMILY_DESCRIPTIONS = {
     "mining_payments": {"hy": "Հարկեր, վճարումներ և պետական տուրքեր", "ru": "Налоги, платежи и государственные пошлины"},
     "inspections": {"hy": "Ստուգումների ամփոփում և մանրամասն տվյալներ", "ru": "Сводка и детализация проверок"},
     "electronic_reporting": {"hy": "Էլեկտրոնային հաշվետվության վիճակագրություն", "ru": "Статистика электронной отчётности"},
+    "microenterprise": {"hy": "Միկրոձեռնարկատիրության հայտարարություն ներկայացրածների տարեկան կցորդ-ցանկեր՝ կարգավիճակի սկզբով և ավարտով",
+                        "ru": "Годовые списки-вложения подавших заявление о микропредпринимательстве, с началом и окончанием статуса"},
+    "deregistration": {"hy": "Հաշվառումից հանման ենթակա հարկ վճարողների կցորդ-ցանկեր՝ մեկ ցանկ ամեն հիմքի համար",
+                       "ru": "Списки-вложения налогоплательщиков, подлежащих снятию с учёта, по одному списку на основание"},
+    "cash_register_deregistration": {"hy": "Պահանջներին չհամապատասխանող հսկիչ դրամարկղային մեքենաների կցորդ-ցանկ՝ մեկ տող ամեն սարքի համար",
+                                     "ru": "Список-вложение не соответствующих требованиям контрольно-кассовых машин: одна строка на устройство"},
+    "liquidated_taxpayers": {"hy": "2017 թվականի օրենքով լուծարված հարկ վճարողների կցորդ-ցանկ՝ գրանցման համարներով և հասցեներով",
+                             "ru": "Список-вложение налогоплательщиков, ликвидированных по закону 2017 года, с номерами регистрации и адресами"},
+    "diplomatic_missions": {"hy": "Հավատարմագրված դիվանագիտական ներկայացուցչությունների PDF ցանկեր և փոփոխություններ. կատալոգավորված են, չեն վերլուծվում",
+                            "ru": "PDF-списки аккредитованных дипломатических представительств и изменения к ним; каталогизированы, не разбираются"},
 }
 
 
@@ -83,7 +94,7 @@ def write_inventory(connection) -> None:
             file_id, family, hy, en, ru, year, month, archive, recalculated, sheets, cells, size_bytes, title_hy, title_en, title_ru, url = record
             family_name = {"hy": hy, "en": en, "ru": ru}[lang]
             title = {"hy": title_hy, "en": title_en, "ru": title_ru}[lang] or title_hy
-            period = f"{year}-{month:02d}" if month else str(year)
+            period = f"{year}-{month:02d}" if month else str(year or "")
             status = f"{text['archive'] if archive else text['current']}; {text['recalculated'] if recalculated else text['original']}"
             lines.append(row([f"[{file_id}]({url})", family_name, period, status, sheets, cells,
                               round((size_bytes or 0) / 1024), title]))

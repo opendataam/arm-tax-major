@@ -16,6 +16,26 @@ MONTHS_RU = [None, "январь", "февраль", "март", "апрель",
 BAD_OUTPUT = ("What is the meaning", "How can we", "What can we learn", "I'm not sure")
 
 
+DIPLOMATIC_LIST_EN = ("diplomatic missions and consular posts accredited in the Republic of Armenia "
+                      "and of international organizations equated to them")
+DIPLOMATIC_LIST_RU = ("аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, "
+                      "а также приравненных к ним международных организаций")
+
+
+def diplomatic_title(title: str, year: int) -> tuple[str | None, str | None]:
+    """Translate the three title shapes used for the diplomatic-mission PDF lists and their amendments."""
+    as_of = re.match(r"(\d{2}\.\d{2}\.(?:19|20)\d{2})թ\. դրությամբ", title)
+    if as_of:
+        return (f"List of {DIPLOMATIC_LIST_EN} as of {as_of.group(1)}",
+                f"Список {DIPLOMATIC_LIST_RU} по состоянию на {as_of.group(1)}")
+    amendment = re.match(r"Փոփոխություն(?:-(\d+))?՝", title)
+    if amendment:
+        number = f" {amendment.group(1)}" if amendment.group(1) else ""
+        return (f"Amendment{number} to the {year} list of {DIPLOMATIC_LIST_EN}",
+                f"Изменение{number} в список {DIPLOMATIC_LIST_RU} на {year} год")
+    return None, None
+
+
 def structured_titles(connection) -> dict[str, dict]:
     files = connection.execute("""
         SELECT family, title_hy, reference_year, reference_month, is_recalculated, original_filename FROM meta_file
@@ -58,6 +78,16 @@ def structured_titles(connection) -> dict[str, dict]:
         elif family == "electronic_reporting":
             en = "Information note on electronic report filers in Q3 2018"
             ru = "Справка о подающих отчётность в электронной форме в III квартале 2018 года"
+        elif family == "microenterprise":
+            en = f"List of taxpayers that filed a declaration to be treated as a microenterprise entity for {year}"
+            ru = f"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на {year} год"
+        elif family == "liquidated_taxpayers":
+            en = (f"List of taxpayers liquidated (removed from state registration) under the {year} RA law on liquidating "
+                  "organizations that failed to file tax reports and deregistering individual entrepreneurs")
+            ru = (f"Список налогоплательщиков, ликвидированных (снятых с государственного учёта) по закону РА {year} года "
+                  "о ликвидации организаций, не представивших налоговую отчётность, и снятии с учёта индивидуальных предпринимателей")
+        elif family == "diplomatic_missions":
+            en, ru = diplomatic_title(title, year)
         elif family == "inspections":
             quarter = 2 if "_II_" in filename else 1
             en = f"Information note on thematic inspections, studies and operational investigative measures completed in Q{quarter} {year}"
@@ -89,11 +119,11 @@ def clean_nllb_output(source: str, target: str) -> str:
 
 
 def translate_local(model_dir: str | Path) -> None:
-    try:
-        import ctranslate2
-        import sentencepiece as spm
-    except ImportError as error:
-        raise RuntimeError("Install the optional local translation dependencies with `uv pip install -e '.[local]'`") from error
+    """Refresh structured titles/notes and address transliteration, then translate what is left with NLLB.
+
+    The first part is deterministic and needs no model; the optional dependencies are imported only
+    when some text still has no translation.
+    """
     model_dir = Path(model_dir)
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
     locations = {row[0] for row in connection.execute("SELECT name_hy FROM dim_location").fetchall()}
@@ -132,6 +162,14 @@ def translate_local(model_dir: str | Path) -> None:
              len(pending), len(locations), len(titles), len(structured_notes))
     if not pending:
         return
+    try:
+        import ctranslate2
+        import sentencepiece as spm
+    except ImportError as error:
+        raise RuntimeError(
+            f"{len(pending)} texts still need machine translation. Install the optional local translation "
+            "dependencies with `uv pip install -e '.[local]'`, or run `make translate`."
+        ) from error
     if not (model_dir / "model.bin").exists():
         raise FileNotFoundError(f"NLLB model not found in {model_dir}; see docs/en/maintenance.md")
     sp = spm.SentencePieceProcessor(model_file=str(model_dir / "sentencepiece.bpe.model"))

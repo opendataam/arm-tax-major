@@ -4,14 +4,16 @@ from itertools import islice
 
 import duckdb
 
-from . import config
+from . import config, reference
+from .address_translation import translate_address
 from .parsers import parse_sheet
 from .parsers.common import FAMILY_NAMES, MAJOR_METRICS, UNITS
 from .translations import localize, translated, translation_map
 from .utils import clean_text, read_json, sha256_file
-from .workbook import open_workbook
+from .workbook import open_workbook, range_bounds
 
 log = logging.getLogger(__name__)
+WORKBOOK_EXTENSIONS = {"xlsx", "xlsm", "xls"}
 
 
 def insert(connection, table: str, records, batch_size: int = 5000) -> int:
@@ -55,6 +57,14 @@ def load_static_dimensions(connection) -> None:
     ])
 
 
+def load_reference(connection) -> None:
+    """Load the NACE sections and the generated names and sectors; the files are validated while they are read."""
+    sectors, names, labels = reference.database_records()
+    insert(connection, "dim_sector", sectors)
+    insert(connection, "reference_taxpayer_name", names)
+    insert(connection, "reference_taxpayer_sector", labels)
+
+
 def load_metadata(connection, translations) -> list[dict]:
     for table, filename in (("meta_page", "pages.json"), ("meta_section", "sections.json"), ("meta_file", "files.json")):
         records = read_json(config.CATALOG_DIR / filename, [])
@@ -74,13 +84,30 @@ def raw_record(file_id: str, sheet_index: int, cell) -> dict:
         "value_text": cell.value if isinstance(cell.value, str) else None,
         "value_number": float(cell.value) if numeric else None,
         "value_bool": cell.value if isinstance(cell.value, bool) else None,
-        "formula": cell.formula,
+        "formula": cell.formula, "number_format": cell.number_format,
     }
 
 
-def insert_result(connection, result, translations) -> None:
+def transliterate_addresses(records: list[dict], cache: dict) -> None:
+    """Fill address_en and address_ru by rule.
+
+    The registry lists hold tens of thousands of addresses; the transliteration is deterministic,
+    so it is computed at build time instead of being stored in the translation memory.
+    """
+    for record in records:
+        source = record.get("address_hy")
+        if not source:
+            continue
+        if source not in cache:
+            cache[source] = {lang: translate_address(source, lang) or None for lang in ("en", "ru")}
+        record["address_en"], record["address_ru"] = cache[source]["en"], cache[source]["ru"]
+
+
+def insert_result(connection, result, translations, addresses: dict) -> None:
+    transliterate_addresses(result.registry_entries, addresses)
     targets = (
         ("entries", "list_entry"), ("major_payments", "major_payment"),
+        ("registry_entries", "registry_entry"),
         ("exports", "mining_export"), ("export_countries", "mining_export_country"),
         ("mining_reports", "mining_report"), ("mining_tax_payments", "mining_tax_payment"),
         ("mining_state_duties", "mining_state_duty"), ("inspection_events", "inspection_event"),
@@ -92,7 +119,7 @@ def insert_result(connection, result, translations) -> None:
         insert(connection, table, records)
 
 
-def process_file(connection, file: dict, translations, locations: dict) -> None:
+def process_file(connection, file: dict, translations, locations: dict, addresses: dict) -> None:
     path = config.ROOT / file["local_path"]
     if not path.exists():
         raise FileNotFoundError(path)
@@ -100,6 +127,8 @@ def process_file(connection, file: dict, translations, locations: dict) -> None:
         raise ValueError(f"Size changed for {path}")
     if file.get("sha256") and sha256_file(path) != file["sha256"]:
         raise ValueError(f"SHA-256 changed for {path}")
+    if file["ext"] not in WORKBOOK_EXTENSIONS:
+        return  # documents such as PDF are catalogued and checksummed, not parsed
     with open_workbook(path) as workbook:
         for sheet in workbook.sheets:
             rows = defaultdict(dict)
@@ -121,14 +150,20 @@ def process_file(connection, file: dict, translations, locations: dict) -> None:
                         numeric[cell.row, cell.col] = float(cell.value)
             if raw_batch:
                 insert(connection, "raw_cell", raw_batch)
+            insert(connection, "raw_merged_range", [
+                dict(zip(("first_row", "first_col", "last_row", "last_col"), range_bounds(ref)),
+                     file_id=file["file_id"], sheet_index=sheet["index"], range_ref=ref)
+                for ref in dict.fromkeys(sheet.get("merged_ranges") or [])
+            ])
             result = parse_sheet(file, sheet, rows)
-            insert_result(connection, result, translations)
+            insert_result(connection, result, translations, addresses)
             for record in result.locations:
                 locations[record["location_id"]] = record
             unmapped = [
                 {"file_id": file["file_id"], "sheet_index": sheet["index"], "row_num": row, "col_num": col,
                  "value": value, "reason": "auxiliary_formula" if (row, col) in formula_coords else f"not_consumed_by_{file['family']}_parser"}
-                for (row, col), value in numeric.items() if (row, col) not in result.consumed_numeric
+                for (row, col), value in numeric.items()
+                if result.parse_status == "parsed" and (row, col) not in result.consumed_numeric
             ]
             insert(connection, "qc_unmapped_numeric_cell", unmapped)
             title_hy = None if file["family"] == "mining_payments" else clean_text(sheet["name"])
@@ -137,7 +172,7 @@ def process_file(connection, file: dict, translations, locations: dict) -> None:
                 "sheet_state": sheet["state"], "sheet_type": result.sheet_type, "title_hy": title_hy,
                 "title_en": translated(translations, title_hy, "en"), "title_ru": translated(translations, title_hy, "ru"),
                 "source_rows": len(rows), "n_cells": n_cells, "numeric_cells": len(numeric),
-                "parsed_rows": result.parsed_rows, "target_table": result.target_table, "parse_status": "parsed",
+                "parsed_rows": result.parsed_rows, "target_table": result.target_table, "parse_status": result.parse_status,
             }])
 
 
@@ -148,6 +183,7 @@ def build() -> None:
     connection = duckdb.connect(str(temporary))
     translations = translation_map()
     locations = {}
+    addresses = {}
     try:
         connection.execute("PRAGMA disable_progress_bar")
         connection.execute((config.SQL_DIR / "schema.sql").read_text(encoding="utf-8"))
@@ -156,7 +192,7 @@ def build() -> None:
         if not files:
             raise RuntimeError("The source catalogue is empty")
         for index, file in enumerate(files, 1):
-            process_file(connection, file, translations, locations)
+            process_file(connection, file, translations, locations, addresses)
             log.info("[%d/%d] parsed %s", index, len(files), file["file_id"])
         localized_locations = list(locations.values())
         localize(localized_locations, translations)
@@ -167,7 +203,9 @@ def build() -> None:
              "reviewed": boolean(record.get("reviewed"))}
             for source_text, record in sorted(translations.items())
         ])
+        load_reference(connection)
         connection.execute((config.SQL_DIR / "views.sql").read_text(encoding="utf-8"))
+        connection.execute((config.SQL_DIR / "taxpayers.sql").read_text(encoding="utf-8"))
         connection.execute((config.SQL_DIR / "qc.sql").read_text(encoding="utf-8"))
         counts = dict(connection.execute("SELECT check_name, details FROM qc_summary").fetchall())
         errors = connection.execute("SELECT check_name, details FROM qc_summary WHERE status = 'ERROR'").fetchall()
