@@ -87,13 +87,23 @@ SELECT e.entry_id, e.file_id, f.content_id, f.source_order, f.reference_year, f.
        e.taxpayer_tin, e.taxpayer_name_hy, l.name_hy AS location_hy, l.name_en AS location_en, l.name_ru AS location_ru,
        p.total_1000_amd, p.tax_authority_1000_amd, p.customs_1000_amd, p.profit_tax_1000_amd,
        p.income_tax_1000_amd, p.vat_1000_amd, p.excise_tax_1000_amd, p.other_taxes_1000_amd,
-       p.vat_excise_refund_1000_amd
+       p.vat_excise_refund_1000_amd,
+       n.name_en AS taxpayer_name_en, n.name_ru AS taxpayer_name_ru, n.method AS taxpayer_name_method,
+       s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
+       s.basis AS sector_basis
 FROM list_entry e
 JOIN meta_file f USING (file_id)
 LEFT JOIN dim_location l USING (location_id)
 JOIN payments p USING (entry_id)
+LEFT JOIN reference_taxpayer_name n ON n.taxpayer_tin = e.taxpayer_tin
+LEFT JOIN reference_taxpayer_sector s ON s.taxpayer_tin = e.taxpayer_tin
+LEFT JOIN dim_sector d ON d.nace_section = s.nace_section
 WHERE e.family = 'major_taxpayers';
-COMMENT ON VIEW v_major_taxpayer IS 'One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit.';
+COMMENT ON VIEW v_major_taxpayer IS 'One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit. The English and Russian names and the sector are generated reference data keyed by TIN, not SRC data; they are NULL for taxpayers outside the reference files.';
+COMMENT ON COLUMN v_major_taxpayer.taxpayer_name_en IS 'English name from reference_taxpayer_name; NULL when the TIN has no reference row.';
+COMMENT ON COLUMN v_major_taxpayer.taxpayer_name_method IS 'How the English and Russian names were obtained: official, known_brand, translated or transliterated.';
+COMMENT ON COLUMN v_major_taxpayer.nace_section IS 'NACE Rev. 2 section of the main activity from reference_taxpayer_sector; NULL when unknown or not classified.';
+COMMENT ON COLUMN v_major_taxpayer.sector_basis IS 'Evidence behind the sector; unknown means the taxpayer was examined and deliberately left without a label.';
 
 CREATE VIEW v_major_taxpayer_latest AS
 SELECT v.*
@@ -101,6 +111,38 @@ FROM v_major_taxpayer v
 JOIN v_file_edition p USING (file_id)
 WHERE p.edition_rank = 1;
 COMMENT ON VIEW v_major_taxpayer_latest IS 'One complete preferred workbook edition per year-to-date period; recalculated editions take precedence and editions are never mixed.';
+
+CREATE VIEW v_taxpayer AS
+SELECT t.taxpayer_tin, t.name_hy, n.name_en, n.name_ru, n.method AS name_method, n.source_url AS name_source_url,
+       n.reviewed AS name_reviewed, t.n_spellings, t.n_entries, t.first_year, t.last_year, t.in_major_ranking,
+       s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
+       s.basis AS sector_basis, s.confidence AS sector_confidence, s.source_url AS sector_source_url,
+       s.reviewed AS sector_reviewed
+FROM dim_taxpayer t
+LEFT JOIN reference_taxpayer_name n USING (taxpayer_tin)
+LEFT JOIN reference_taxpayer_sector s USING (taxpayer_tin)
+LEFT JOIN dim_sector d USING (nace_section);
+COMMENT ON VIEW v_taxpayer IS 'Taxpayer dimension keyed by TIN: canonical Armenian name with the generated English and Russian names and NACE sector. Names and sectors are reference data, not SRC data, and cover only the taxpayers of the reference files.';
+
+CREATE VIEW v_sector_tax_mix_check AS
+WITH annual AS (
+    SELECT taxpayer_tin, taxpayer_name_hy, reference_year, rank_no, total_1000_amd,
+           coalesce(excise_tax_1000_amd, 0) / total_1000_amd AS excise_share,
+           coalesce(customs_1000_amd, 0) / total_1000_amd AS customs_share
+    FROM v_major_taxpayer_latest
+    WHERE reference_month = 12 AND total_1000_amd > 0
+      AND reference_year = (SELECT max(reference_year) FROM v_major_taxpayer_latest WHERE reference_month = 12)
+), flagged AS (
+    SELECT a.*, s.nace_section, s.nace_division, s.basis,
+           CASE
+               WHEN s.nace_section <> 'B' AND a.taxpayer_tin IN (SELECT taxpayer_tin FROM mining_report) THEN 'files a mining report but is not labelled as mining'
+               WHEN a.excise_share >= 0.2 AND s.nace_section NOT IN ('C', 'G') THEN 'excise tax is 20% or more of payments, yet the label is neither manufacturing nor trade'
+               WHEN a.customs_share >= 0.5 AND s.nace_section NOT IN ('B', 'C', 'G') THEN 'customs payments are 50% or more of payments, yet the label is neither mining, manufacturing nor trade'
+           END AS reason
+    FROM annual a JOIN reference_taxpayer_sector s USING (taxpayer_tin)
+)
+SELECT * FROM flagged WHERE reason IS NOT NULL;
+COMMENT ON VIEW v_sector_tax_mix_check IS 'Sector labels that look odd against the tax mix of the latest annual ranking. A cross-check for reviewers only: the tax mix is never the basis of a label.';
 
 CREATE VIEW v_mining_export AS
 SELECT x.*, f.url, f.title_hy AS source_title_hy, f.title_en AS source_title_en, f.title_ru AS source_title_ru

@@ -138,6 +138,46 @@ Tax payment measures in the first-1000-major-taxpayer workbooks.
 | `name_ru` | VARCHAR |  |
 | `unit_code` | VARCHAR |  |
 
+### `dim_sector` (table, 21 rows)
+
+Sections of NACE Rev. 2, the classification of economic activities used by Armstat, with trilingual titles. Curated in the code, not published by SRC.
+
+| column | type | description |
+|---|---|---|
+| `nace_section` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+| `first_division` | INTEGER | First two-digit NACE division of the section. |
+| `last_division` | INTEGER | Last two-digit NACE division of the section. |
+
+### `dim_taxpayer` (table, 42,055 rows)
+
+One row per TIN of list_entry. SRC prints the same taxpayer under several spellings (quotation marks, legal form, renames), so a taxpayer is identified by TIN and never by its name.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR | Canonical Armenian name: the spelling of the latest period; within a period a major-taxpayer ranking and its preferred edition win. |
+| `n_spellings` | INTEGER | Number of distinct spellings published for the TIN; they are listed in dim_taxpayer_name. |
+| `n_entries` | INTEGER |  |
+| `first_year` | INTEGER |  |
+| `last_year` | INTEGER |  |
+| `in_major_ranking` | BOOLEAN | TRUE when the TIN appears in a preferred edition of a first-1000 major-taxpayer ranking (v_major_taxpayer_latest). |
+
+### `dim_taxpayer_name` (table, 47,566 rows)
+
+Every spelling of a taxpayer name published in list_entry, with the years it was used; is_canonical marks the one copied to dim_taxpayer.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `n_entries` | INTEGER |  |
+| `first_year` | INTEGER |  |
+| `last_year` | INTEGER |  |
+| `is_canonical` | BOOLEAN |  |
+
 ### `dim_unit` (table, 5 rows)
 
 Published units of measure. Numeric values are stored without scaling.
@@ -431,6 +471,38 @@ Trilingual titles, table headers, methodology and explanatory notes. Taxpayer pr
 | `note_en` | VARCHAR |  |
 | `note_ru` | VARCHAR |  |
 
+## Generated reference data
+
+### `reference_taxpayer_name` (table, 300 rows)
+
+English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv. Generated reference data, not published by SRC; a row is not human-reviewed unless reviewed is true.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR | Armenian spelling the row was written for; dim_taxpayer.name_hy is the current canonical spelling. |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+| `method` | VARCHAR | official: printed by the State Register of Legal Entities, the Central Bank licence lists or another authoritative source named in source_url; known_brand: a Latin brand restored from its phonetic Armenian spelling; translated: a meaningful Armenian phrase; transliterated: a personal or coined name. When the two languages differ, the weaker method is recorded and note explains. |
+| `source_url` | VARCHAR | Page that prints the name; always filled for method official. |
+| `reviewed` | BOOLEAN | True only when a person has checked the row and set the flag in the CSV file. No generator sets it. |
+| `note` | VARCHAR |  |
+
+### `reference_taxpayer_sector` (table, 300 rows)
+
+Main economic activity of a taxpayer loaded from data/reference/taxpayer_sectors.csv. Generated reference data: SRC publishes no industry; a row is not human-reviewed unless reviewed is true.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `nace_section` | VARCHAR | NACE Rev. 2 section letter of the main activity; NULL when basis is unknown. |
+| `nace_division` | VARCHAR | Two-digit NACE Rev. 2 division, filled only where the evidence is firm. |
+| `basis` | VARCHAR | mining_register: the TIN files a mining report (mining_report); licence_register: an official licence list named in source_url; state_register: the activity code the company declared in the State Register of Legal Entities, quoted in note; name_keyword: an activity word in the name; web_source: the page in source_url; model_knowledge: general knowledge of the language model that drafted the row; unknown: no label. |
+| `source_url` | VARCHAR |  |
+| `confidence` | VARCHAR | high, medium or low; NULL when basis is unknown. |
+| `reviewed` | BOOLEAN | True only when a person has checked the row and set the flag in the CSV file. No generator sets it. |
+| `note` | VARCHAR |  |
+
 ## Translations
 
 ### `translation` (table, 2,121 rows)
@@ -448,7 +520,7 @@ Persistent Armenian-English-Russian translation memory. A translation is not hum
 
 ## Data quality
 
-### `qc_summary` (table, 31 rows)
+### `qc_summary` (table, 40 rows)
 
 Data quality checks executed during every build.
 
@@ -578,7 +650,7 @@ Long-format major-taxpayer payments with trilingual metrics, units and source-ce
 
 ### `v_major_taxpayer` (view, 43,000 rows)
 
-One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit.
+One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit. The English and Russian names and the sector are generated reference data keyed by TIN, not SRC data; they are NULL for taxpayers outside the reference files.
 
 | column | type | description |
 |---|---|---|
@@ -608,6 +680,15 @@ One wide row per published major-taxpayer rank; all monetary columns retain the 
 | `excise_tax_1000_amd` | DOUBLE |  |
 | `other_taxes_1000_amd` | DOUBLE |  |
 | `vat_excise_refund_1000_amd` | DOUBLE |  |
+| `taxpayer_name_en` | VARCHAR | English name from reference_taxpayer_name; NULL when the TIN has no reference row. |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `taxpayer_name_method` | VARCHAR | How the English and Russian names were obtained: official, known_brand, translated or transliterated. |
+| `nace_section` | VARCHAR | NACE Rev. 2 section of the main activity from reference_taxpayer_sector; NULL when unknown or not classified. |
+| `nace_division` | VARCHAR |  |
+| `sector_hy` | VARCHAR |  |
+| `sector_en` | VARCHAR |  |
+| `sector_ru` | VARCHAR |  |
+| `sector_basis` | VARCHAR | Evidence behind the sector; unknown means the taxpayer was examined and deliberately left without a label. |
 
 ### `v_major_taxpayer_latest` (view, 35,000 rows)
 
@@ -641,6 +722,15 @@ One complete preferred workbook edition per year-to-date period; recalculated ed
 | `excise_tax_1000_amd` | DOUBLE |  |
 | `other_taxes_1000_amd` | DOUBLE |  |
 | `vat_excise_refund_1000_amd` | DOUBLE |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `taxpayer_name_method` | VARCHAR |  |
+| `nace_section` | VARCHAR |  |
+| `nace_division` | VARCHAR |  |
+| `sector_hy` | VARCHAR |  |
+| `sector_en` | VARCHAR |  |
+| `sector_ru` | VARCHAR |  |
+| `sector_basis` | VARCHAR |  |
 
 ### `v_mining_export` (view, 99 rows)
 
@@ -852,6 +942,24 @@ Registry lists with trilingual family names and the title of the source list, wh
 | `period_start` | DATE |  |
 | `period_end` | DATE |  |
 
+### `v_sector_tax_mix_check` (view, 0 rows)
+
+Sector labels that look odd against the tax mix of the latest annual ranking. A cross-check for reviewers only: the tax mix is never the basis of a label.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `taxpayer_name_hy` | VARCHAR |  |
+| `reference_year` | INTEGER |  |
+| `rank_no` | INTEGER |  |
+| `total_1000_amd` | DOUBLE |  |
+| `excise_share` | DOUBLE |  |
+| `customs_share` | DOUBLE |  |
+| `nace_section` | VARCHAR |  |
+| `nace_division` | VARCHAR |  |
+| `basis` | VARCHAR |  |
+| `reason` | VARCHAR |  |
+
 ### `v_sources` (view, 160 rows)
 
 Complete source inventory with trilingual family and document labels.
@@ -918,3 +1026,31 @@ Trilingual long-format summary statistics with units and source-cell lineage.
 | `unit_hy` | VARCHAR |  |
 | `unit_en` | VARCHAR |  |
 | `unit_ru` | VARCHAR |  |
+
+### `v_taxpayer` (view, 42,055 rows)
+
+Taxpayer dimension keyed by TIN: canonical Armenian name with the generated English and Russian names and NACE sector. Names and sectors are reference data, not SRC data, and cover only the taxpayers of the reference files.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+| `name_method` | VARCHAR |  |
+| `name_source_url` | VARCHAR |  |
+| `name_reviewed` | BOOLEAN |  |
+| `n_spellings` | INTEGER |  |
+| `n_entries` | INTEGER |  |
+| `first_year` | INTEGER |  |
+| `last_year` | INTEGER |  |
+| `in_major_ranking` | BOOLEAN |  |
+| `nace_section` | VARCHAR |  |
+| `nace_division` | VARCHAR |  |
+| `sector_hy` | VARCHAR |  |
+| `sector_en` | VARCHAR |  |
+| `sector_ru` | VARCHAR |  |
+| `sector_basis` | VARCHAR |  |
+| `sector_confidence` | VARCHAR |  |
+| `sector_source_url` | VARCHAR |  |
+| `sector_reviewed` | BOOLEAN |  |

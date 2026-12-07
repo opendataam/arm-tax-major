@@ -3,7 +3,7 @@ import unittest
 
 import duckdb
 
-from arm_tax_major import config, translations
+from arm_tax_major import config, licences, reference, register, translations
 from arm_tax_major.utils import read_json
 
 ARMENIAN = "[Ա-֏]"
@@ -168,6 +168,119 @@ class DatabaseTest(unittest.TestCase):
         marked = {row["hy"] for row in overrides if row.get("reviewed") == "true"}
         self.assertEqual({row[0] for row in self.query("SELECT hy FROM translation WHERE reviewed")}, marked)
         self.assertEqual(self.query("SELECT count(*) FROM translation WHERE method = 'manual_override'"), [(len(overrides),)])
+
+    def test_taxpayer_dimension_is_keyed_by_tin(self):
+        self.assertEqual(self.query("SELECT count(*) FROM dim_taxpayer"), self.query("SELECT count(DISTINCT taxpayer_tin) FROM list_entry"))
+        self.assertEqual(self.query("""
+            SELECT taxpayer_tin FROM dim_taxpayer_name GROUP BY taxpayer_tin HAVING count(*) FILTER (WHERE is_canonical) <> 1
+        """), [])
+        self.assertEqual(self.query("""
+            SELECT t.taxpayer_tin FROM dim_taxpayer t
+            WHERE t.n_spellings <> (SELECT count(*) FROM dim_taxpayer_name n WHERE n.taxpayer_tin = t.taxpayer_tin)
+               OR t.n_entries <> (SELECT count(*) FROM list_entry e WHERE e.taxpayer_tin = t.taxpayer_tin)
+        """), [])
+        # HSBC Bank Armenia was renamed: one taxpayer, the latest spelling is the canonical one.
+        self.assertEqual(self.query("SELECT name_hy FROM dim_taxpayer WHERE taxpayer_tin = '02514855'"), [("ԱՐԴՇԻՆԻՆՎԵՍՏԲԱՆԿ",)])
+        self.assertIn(("ԷՅՉ-ԷՍ-ԲԻ-ՍԻ ԲԱՆԿ ՀԱՅԱՍՏԱՆ",), self.query("""
+            SELECT name_hy FROM dim_taxpayer_name WHERE taxpayer_tin = '02514855' AND NOT is_canonical
+        """))
+
+    def test_major_view_keeps_its_columns_and_rows(self):
+        columns = [name for (name,) in self.query("""
+            SELECT column_name FROM information_schema.columns WHERE table_name = 'v_major_taxpayer' ORDER BY ordinal_position
+        """)]
+        added = ["taxpayer_name_en", "taxpayer_name_ru", "taxpayer_name_method", "nace_section", "nace_division",
+                 "sector_hy", "sector_en", "sector_ru", "sector_basis"]
+        before = ["entry_id", "file_id", "content_id", "source_order", "reference_year", "reference_month", "is_archive",
+                  "is_recalculated", "url", "sheet_index", "row_num", "rank_no", "taxpayer_tin", "taxpayer_name_hy",
+                  "location_hy", "location_en", "location_ru", "total_1000_amd", "tax_authority_1000_amd", "customs_1000_amd",
+                  "profit_tax_1000_amd", "income_tax_1000_amd", "vat_1000_amd", "excise_tax_1000_amd", "other_taxes_1000_amd",
+                  "vat_excise_refund_1000_amd"]
+        self.assertEqual(columns, before + added)
+        for view in ("v_major_taxpayer", "v_major_taxpayer_latest"):
+            with self.subTest(view=view):
+                (rows, keys), = self.query(f"SELECT count(*), count(DISTINCT (file_id, sheet_index, row_num)) FROM {view}")
+                self.assertEqual(rows, keys)
+        self.assertEqual(self.query("SELECT count(*) FROM v_major_taxpayer"),
+                         self.query("SELECT count(*) FROM list_entry WHERE family = 'major_taxpayers'"))
+
+    def test_reference_files_cover_the_pilot(self):
+        pilot = register.pilot_tins(self.connection, register.PILOT_YEAR, register.PILOT_SIZE)
+        self.assertEqual(len(set(pilot)), register.PILOT_SIZE)
+        named = {tin for (tin,) in self.query("SELECT taxpayer_tin FROM reference_taxpayer_name")}
+        labelled = {tin for (tin,) in self.query("SELECT taxpayer_tin FROM reference_taxpayer_sector")}
+        self.assertEqual(set(pilot) - named, set())
+        self.assertEqual(set(pilot) - labelled, set())
+        (rows, names_en, names_ru, bases), = self.query(f"""
+            SELECT count(*), count(taxpayer_name_en), count(taxpayer_name_ru), count(sector_basis)
+            FROM v_major_taxpayer_latest
+            WHERE reference_year = {register.PILOT_YEAR} AND reference_month = 12 AND rank_no <= {register.PILOT_SIZE}
+        """)
+        self.assertEqual((rows, names_en, names_ru, bases), (register.PILOT_SIZE,) * 4)
+        # A taxpayer outside the files stays without a name or a sector instead of getting a guess.
+        self.assertEqual(self.query("""
+            SELECT count(*) FROM v_major_taxpayer
+            WHERE taxpayer_tin NOT IN (SELECT taxpayer_tin FROM reference_taxpayer_name) AND taxpayer_name_en IS NOT NULL
+        """), [(0,)])
+
+    def test_reference_rows_mirror_the_files(self):
+        names, sectors = reference.read_names(), reference.read_sectors()
+        self.assertEqual(set(self.query("SELECT taxpayer_tin, name_en, name_ru, method, reviewed FROM reference_taxpayer_name")),
+                         {(row["tin"], row["name_en"], row["name_ru"], row["method"], reference.boolean(row["reviewed"])) for row in names})
+        self.assertEqual(
+            set(self.query("SELECT taxpayer_tin, coalesce(nace_section, ''), coalesce(nace_division, ''), basis, reviewed FROM reference_taxpayer_sector")),
+            {(row["tin"], row["nace_section"], row["nace_division"], row["basis"], reference.boolean(row["reviewed"])) for row in sectors})
+        self.assertEqual(self.query("SELECT count(*) FROM dim_sector"), [(21,)])
+
+    def test_reference_names_use_the_right_script(self):
+        self.assertEqual(self.query(f"""
+            SELECT taxpayer_tin FROM reference_taxpayer_name
+            WHERE regexp_matches(name_en || name_ru, '{ARMENIAN}') OR regexp_matches(name_en, '[А-Яа-яЁё]')
+        """), [])
+
+    def test_official_names_are_the_printed_ones(self):
+        cache = register.read_cache()
+        official = [row for row in reference.read_names() if row["method"] == "official"]
+        self.assertTrue(official)
+        for row in official:
+            with self.subTest(tin=row["tin"]):
+                if not row["source_url"].startswith(register.BASE_URL):
+                    self.assertIn(row["tin"], licences.by_tin(licences.read_cache()), "an official name outside the State Register needs a licence record")
+                    continue
+                record = cache[row["tin"]]
+                self.assertEqual(record["status"], "found")
+                self.assertTrue(row["source_url"].endswith("/companies/" + record["register_id"]))
+                self.assertEqual((row["name_en"], row["name_ru"]),
+                                 (reference.official_name(record["listed_en"]), reference.official_name(record["listed_ru"])))
+
+    def test_sector_bases_can_be_verified(self):
+        mining = {tin for (tin,) in self.query("SELECT DISTINCT taxpayer_tin FROM mining_report")}
+        licensed = licences.by_tin(licences.read_cache())
+        snapshot = register.read_snapshot()
+        sectors = reference.read_sectors()
+        for row in sectors:
+            with self.subTest(tin=row["tin"]):
+                if row["basis"] == "mining_register":
+                    self.assertIn(row["tin"], mining)
+                    self.assertEqual(row["nace_section"], "B")
+                elif row["basis"] == "licence_register":
+                    licence = licensed[row["tin"]]
+                    self.assertEqual((row["nace_section"], row["nace_division"]), reference.LICENCE_SECTORS[licence["licence_type"]])
+                    self.assertEqual(row["source_url"], licence["source_url"])
+                elif row["basis"] == "state_register":
+                    section, division, code = reference.declared_sector(snapshot[row["tin"]])
+                    self.assertEqual(row["nace_section"], section)
+                    self.assertIn(row["nace_division"], ("", division))
+                    self.assertIn(code, row["note"])
+                elif row["basis"] == "name_keyword":
+                    (name_hy,), = self.query(f"SELECT name_hy FROM dim_taxpayer WHERE taxpayer_tin = '{row['tin']}'")
+                    self.assertEqual(reference.sector_by_keyword(name_hy)[:2], (row["nace_section"], row["nace_division"]))
+        # The registers outrank every other basis.
+        for row in sectors:
+            if row["tin"] in mining:
+                self.assertEqual(row["basis"], "mining_register", row["tin"])
+            elif row["tin"] in licensed:
+                self.assertEqual(row["basis"], "licence_register", row["tin"])
 
 
 if __name__ == "__main__":

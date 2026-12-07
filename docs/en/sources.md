@@ -67,4 +67,16 @@ SRC prints one mining-payments link under each annual heading, but the link unde
 
 The second file is a later re-upload and is the preferred edition. No 2023 workbook is published, so the database has no mining payments for 2023. Both files are retained; `v_mining_tax_payment` and `v_mining_state_duty` flag them with `is_preferred_edition`, and the `*_latest` views return one workbook per reporting year.
 
+## Registers behind the reference names and sectors
+
+These sources are not SRC publications. They back the generated reference data in `data/reference/` and were read only for the 300 pilot taxpayers.
+
+| source | read | gives | result |
+|---|---|---|---|
+| State Register of Legal Entities, <https://e-register.moj.am> | 6–7 December 2026, search by TIN | registered English and Russian names | 296 of 300 found; 123 with a name in both languages, 135 with an English name |
+| Snapshot of the same register from the `arm-eregister` project | records as of 22 November 2023 | names and the declared activity code | 291 of 300 present; 96 with a specific activity code, 195 with a placeholder |
+| Central Bank of Armenia, lists of licensed organisations, <https://www.cba.am/en> | 6 December 2026 | licence type and English name by TIN | 23 pilot taxpayers; names of 16 banks, the Russian ones from the archived list at `old.cba.am` |
+
+The State Register allows every path in `robots.txt` and shows no CAPTCHA; its entries are public and each `official` name carries the address of its page in `source_url`. Three pilot TINs are not in the register (the Central Bank and two non-residents) and one is shared by two legal entities. The snapshot holds 2,978 of the 3,137 ranked TINs: 1,742 with names in both languages and 1,192 with a specific activity code.
+
 See the generated [complete source inventory](inventory.md) for every URL, title, period, edition, sheet count and cell count.

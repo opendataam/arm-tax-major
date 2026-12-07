@@ -35,6 +35,10 @@ Quality controls are part of every build and are stored in `qc_summary`. Run `ma
 | files listed under the heading of another year | **1** (`1359_9d49c39897361acf`), warning, documented below |
 | preferred mining editions | one workbook per reporting year, OK |
 | translations still containing Armenian letters | **0**, OK |
+| taxpayer dimension | **42,055** TINs, 4,957 with more than one published spelling, OK |
+| reference names | **300** taxpayers paying 77.6% of the 2025 annual list; no Armenian letters, every TIN known, OK |
+| reference sectors | **268** labelled (73.3% of the list) and 32 left `unknown`, OK; no label flagged by the tax mix |
+| reference rows checked by a person | **0** of 600 |
 
 `qc_unmapped_numeric_cell` provides the coordinates and values of unconsumed cells. Any non-formula non-zero unconsumed value is fatal. This check caught layout changes during development and remains in place for future publications.
 
@@ -72,6 +76,18 @@ Translation coverage is a completeness check, not a claim of human review. `tran
 The local NLLB model is not used for standalone geographic names because validation showed hallucinations. Addresses instead use deterministic transliteration with translations of generic address terms and a dictionary for common Armenian locations. Document titles use structured templates based on verified file metadata. Mining notes about a terminated or annulled subsoil-use right are translated clause by clause: dates, order numbers and amounts are taken from the Armenian text, and a note with an unrecognized clause gets no rule-based translation and is left to machine translation. Countries, export products, legal forms and key tax terms have overrides. Before the dictionary lookup the transliterator folds the three spellings of the Armenian ligature `և` (`և`, `եւ`, `ԵՒ`) into one, and the `translation_source_script` check warns when an English or Russian value still contains Armenian letters.
 
 Official taxpayer names are not machine-translated. English company names in `mining_report` come directly from the source. Addresses are translated/transliterated as printed and are not validated against a postal registry. Users should consult Armenian originals for legal or official use.
+
+## Generated names and sectors
+
+The English and Russian taxpayer names and the sector labels are reference data produced for this project, not SRC data. They cover 300 taxpayers — 9.6% of the 3,137 TINs of the major-taxpayer rankings, paying 77.6% of the 2025 annual list — and no row has been reviewed by a person. Treat them as a draft:
+
+- 139 names are `official`: printed by the State Register in both languages (123) or by the Central Bank (16). The other 161 were drafted by a language model as `known_brand`, `translated` or `transliterated`; the spelling of a proper name may differ from the one the company uses.
+- 29 sector labels rest on firm register evidence (mining reports, Central Bank licences). 54 rest on the activity code declared in the State Register as of 22 November 2023. That code is self-declared: 195 of the 291 pilot taxpayers found in the snapshot carry a placeholder, and of the 72 specific codes that could be compared with an independent label 12 contradicted it, about one in six. A declared code standing alone gets `medium` confidence at most.
+- 44 labels rest on a web page. Business directories refused direct requests, so most pages were read through search-engine extracts; these rows have `medium` confidence at most. Six pages that matched a taxpayer by name alone were not used: those rows stay `unknown`, with the page in `note`.
+- 96 labels are `model_knowledge`, with no page read. 32 taxpayers, paying 4.3% of the list, are `unknown`. Confidence is `high` in 141 rows, `medium` in 103 and `low` in 24.
+- `review_queue.csv` lists 175 unresolved disagreements with the independent second draft: 107 about names and 68 about sectors.
+
+The build checks what can be checked mechanically. `reference_unknown_tin`, `reference_name_script` and `reference_sector_codes` are errors: a TIN absent from the taxpayer lists, an empty name, Armenian letters in `name_en` or `name_ru`, Cyrillic letters in `name_en`, a code outside NACE Rev. 2. `reference_name_coverage` and `reference_sector_coverage` report coverage by TIN count and by payment share, `reference_reviewed` counts the rows checked by a person, `reference_name_spelling` warns when the Armenian spelling a row was written for is no longer published, and `reference_sector_tax_mix` warns about labels that look odd against the tax mix (`v_sector_tax_mix_check`); it currently flags none.
 
 ## Known source limitations
 

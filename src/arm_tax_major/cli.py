@@ -4,10 +4,13 @@ import logging
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="arm-tax-major")
-    parser.add_argument("command", choices=("catalog", "fetch", "build", "translate", "translate-local", "docs", "qc"))
+    parser.add_argument("command", choices=("catalog", "fetch", "build", "translate", "translate-local", "register", "snapshot", "reference", "docs", "qc"))
     parser.add_argument("--offline", action="store_true", help="catalog: rebuild manifests from the saved pages; translate: refresh the manifest without network requests")
     parser.add_argument("--refresh", action="store_true", help="fetch: request every listed file again and replace those whose content changed under the same URL")
     parser.add_argument("--model-dir", default="data/models/nllb", help="Local CTranslate2 NLLB model directory")
+    parser.add_argument("--year", type=int, default=2025, help="register, snapshot, reference: year of the annual ranking that selects the taxpayers")
+    parser.add_argument("--top", type=int, default=300, help="register, snapshot, reference: number of taxpayers taken from the top of that ranking")
+    parser.add_argument("--path", help="snapshot: Parquet snapshot of the State Register of Legal Entities")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s")
@@ -27,6 +30,19 @@ def main() -> None:
     elif args.command == "translate-local":
         from .local_translation import translate_local
         translate_local(args.model_dir)
+    elif args.command == "register":
+        from .licences import fetch_lists
+        from .register import fetch_names
+        fetch_lists()
+        fetch_names(args.year, args.top)
+    elif args.command == "snapshot":
+        from .register import extract_snapshot
+        if not args.path:
+            parser.error("snapshot needs --path with the Parquet snapshot of the State Register")
+        extract_snapshot(args.path, args.year, args.top)
+    elif args.command == "reference":
+        from .reference import update
+        update(args.year, args.top)
     elif args.command == "docs":
         from .docs import generate
         generate()

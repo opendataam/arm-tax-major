@@ -160,6 +160,76 @@ CREATE TABLE dim_major_metric (
 );
 COMMENT ON TABLE dim_major_metric IS 'Tax payment measures in the first-1000-major-taxpayer workbooks.';
 
+CREATE TABLE dim_sector (
+    nace_section VARCHAR PRIMARY KEY,
+    name_hy VARCHAR NOT NULL,
+    name_en VARCHAR NOT NULL,
+    name_ru VARCHAR NOT NULL,
+    first_division INTEGER NOT NULL,
+    last_division INTEGER NOT NULL
+);
+COMMENT ON TABLE dim_sector IS 'Sections of NACE Rev. 2, the classification of economic activities used by Armstat, with trilingual titles. Curated in the code, not published by SRC.';
+COMMENT ON COLUMN dim_sector.first_division IS 'First two-digit NACE division of the section.';
+COMMENT ON COLUMN dim_sector.last_division IS 'Last two-digit NACE division of the section.';
+
+CREATE TABLE dim_taxpayer (
+    taxpayer_tin VARCHAR PRIMARY KEY,
+    name_hy VARCHAR NOT NULL,
+    n_spellings INTEGER NOT NULL,
+    n_entries INTEGER NOT NULL,
+    first_year INTEGER,
+    last_year INTEGER,
+    in_major_ranking BOOLEAN NOT NULL
+);
+COMMENT ON TABLE dim_taxpayer IS 'One row per TIN of list_entry. SRC prints the same taxpayer under several spellings (quotation marks, legal form, renames), so a taxpayer is identified by TIN and never by its name.';
+COMMENT ON COLUMN dim_taxpayer.name_hy IS 'Canonical Armenian name: the spelling of the latest period; within a period a major-taxpayer ranking and its preferred edition win.';
+COMMENT ON COLUMN dim_taxpayer.n_spellings IS 'Number of distinct spellings published for the TIN; they are listed in dim_taxpayer_name.';
+COMMENT ON COLUMN dim_taxpayer.in_major_ranking IS 'TRUE when the TIN appears in a preferred edition of a first-1000 major-taxpayer ranking (v_major_taxpayer_latest).';
+
+CREATE TABLE dim_taxpayer_name (
+    taxpayer_tin VARCHAR NOT NULL,
+    name_hy VARCHAR NOT NULL,
+    n_entries INTEGER NOT NULL,
+    first_year INTEGER,
+    last_year INTEGER,
+    is_canonical BOOLEAN NOT NULL,
+    PRIMARY KEY (taxpayer_tin, name_hy)
+);
+COMMENT ON TABLE dim_taxpayer_name IS 'Every spelling of a taxpayer name published in list_entry, with the years it was used; is_canonical marks the one copied to dim_taxpayer.';
+
+CREATE TABLE reference_taxpayer_name (
+    taxpayer_tin VARCHAR PRIMARY KEY,
+    name_hy VARCHAR,
+    name_en VARCHAR NOT NULL,
+    name_ru VARCHAR NOT NULL,
+    method VARCHAR NOT NULL,
+    source_url VARCHAR,
+    reviewed BOOLEAN NOT NULL DEFAULT FALSE,
+    note VARCHAR
+);
+COMMENT ON TABLE reference_taxpayer_name IS 'English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv. Generated reference data, not published by SRC; a row is not human-reviewed unless reviewed is true.';
+COMMENT ON COLUMN reference_taxpayer_name.name_hy IS 'Armenian spelling the row was written for; dim_taxpayer.name_hy is the current canonical spelling.';
+COMMENT ON COLUMN reference_taxpayer_name.method IS 'official: printed by the State Register of Legal Entities, the Central Bank licence lists or another authoritative source named in source_url; known_brand: a Latin brand restored from its phonetic Armenian spelling; translated: a meaningful Armenian phrase; transliterated: a personal or coined name. When the two languages differ, the weaker method is recorded and note explains.';
+COMMENT ON COLUMN reference_taxpayer_name.source_url IS 'Page that prints the name; always filled for method official.';
+COMMENT ON COLUMN reference_taxpayer_name.reviewed IS 'True only when a person has checked the row and set the flag in the CSV file. No generator sets it.';
+
+CREATE TABLE reference_taxpayer_sector (
+    taxpayer_tin VARCHAR PRIMARY KEY,
+    nace_section VARCHAR,
+    nace_division VARCHAR,
+    basis VARCHAR NOT NULL,
+    source_url VARCHAR,
+    confidence VARCHAR,
+    reviewed BOOLEAN NOT NULL DEFAULT FALSE,
+    note VARCHAR
+);
+COMMENT ON TABLE reference_taxpayer_sector IS 'Main economic activity of a taxpayer loaded from data/reference/taxpayer_sectors.csv. Generated reference data: SRC publishes no industry; a row is not human-reviewed unless reviewed is true.';
+COMMENT ON COLUMN reference_taxpayer_sector.nace_section IS 'NACE Rev. 2 section letter of the main activity; NULL when basis is unknown.';
+COMMENT ON COLUMN reference_taxpayer_sector.nace_division IS 'Two-digit NACE Rev. 2 division, filled only where the evidence is firm.';
+COMMENT ON COLUMN reference_taxpayer_sector.basis IS 'mining_register: the TIN files a mining report (mining_report); licence_register: an official licence list named in source_url; state_register: the activity code the company declared in the State Register of Legal Entities, quoted in note; name_keyword: an activity word in the name; web_source: the page in source_url; model_knowledge: general knowledge of the language model that drafted the row; unknown: no label.';
+COMMENT ON COLUMN reference_taxpayer_sector.confidence IS 'high, medium or low; NULL when basis is unknown.';
+COMMENT ON COLUMN reference_taxpayer_sector.reviewed IS 'True only when a person has checked the row and set the flag in the CSV file. No generator sets it.';
+
 CREATE TABLE list_entry (
     entry_id VARCHAR PRIMARY KEY,
     file_id VARCHAR NOT NULL,

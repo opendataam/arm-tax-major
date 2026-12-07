@@ -4,7 +4,7 @@ from itertools import islice
 
 import duckdb
 
-from . import config
+from . import config, reference
 from .address_translation import translate_address
 from .parsers import parse_sheet
 from .parsers.common import FAMILY_NAMES, MAJOR_METRICS, UNITS
@@ -55,6 +55,14 @@ def load_static_dimensions(connection) -> None:
          "name_ru": names[3], "unit_code": "thousand_amd"}
         for col, names in MAJOR_METRICS.items()
     ])
+
+
+def load_reference(connection) -> None:
+    """Load the NACE sections and the generated names and sectors; the files are validated while they are read."""
+    sectors, names, labels = reference.database_records()
+    insert(connection, "dim_sector", sectors)
+    insert(connection, "reference_taxpayer_name", names)
+    insert(connection, "reference_taxpayer_sector", labels)
 
 
 def load_metadata(connection, translations) -> list[dict]:
@@ -195,7 +203,9 @@ def build() -> None:
              "reviewed": boolean(record.get("reviewed"))}
             for source_text, record in sorted(translations.items())
         ])
+        load_reference(connection)
         connection.execute((config.SQL_DIR / "views.sql").read_text(encoding="utf-8"))
+        connection.execute((config.SQL_DIR / "taxpayers.sql").read_text(encoding="utf-8"))
         connection.execute((config.SQL_DIR / "qc.sql").read_text(encoding="utf-8"))
         counts = dict(connection.execute("SELECT check_name, details FROM qc_summary").fetchall())
         errors = connection.execute("SELECT check_name, details FROM qc_summary WHERE status = 'ERROR'").fetchall()

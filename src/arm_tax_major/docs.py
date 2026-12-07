@@ -9,6 +9,7 @@ PREFIXES = [
     ("meta_", "Metadata and provenance"), ("dim_", "Dimensions"), ("raw_", "Source cells and layout"),
     ("list_", "Taxpayer lists"), ("registry_", "Registry lists"), ("major_", "Major taxpayer payments"), ("mining_", "Mining reports"),
     ("inspection_", "Inspection data"), ("summary_", "Summary statistics"), ("source_", "Source notes"),
+    ("reference_", "Generated reference data"),
     ("translation", "Translations"), ("qc_", "Data quality"), ("v_", "Views"),
 ]
 TEXT = {

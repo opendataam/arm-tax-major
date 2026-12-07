@@ -226,3 +226,85 @@ INSERT INTO qc_summary
 SELECT 'export_country_split', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
        count(*) || ' unsplit Netherlands/China source artifacts'
 FROM mining_export_country WHERE country_hy = 'Նիդերլանդներ Չինաստան';
+
+INSERT INTO qc_summary
+SELECT 'taxpayer_dimension',
+       CASE WHEN count(*) > 0 AND count(*) = (SELECT count(DISTINCT taxpayer_tin) FROM list_entry) THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' taxpayers keyed by TIN; ' || count(*) FILTER (WHERE n_spellings > 1)
+           || ' are published under more than one spelling; ' || count(*) FILTER (WHERE in_major_ranking) || ' appear in the rankings'
+FROM dim_taxpayer;
+
+INSERT INTO qc_summary
+SELECT 'reference_unknown_tin', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' rows of the reference name and sector files whose TIN is in no taxpayer list'
+           || coalesce(' (' || string_agg(DISTINCT taxpayer_tin, ', ' ORDER BY taxpayer_tin) || ')', '')
+FROM (SELECT taxpayer_tin FROM reference_taxpayer_name UNION ALL SELECT taxpayer_tin FROM reference_taxpayer_sector) r
+WHERE NOT EXISTS (SELECT 1 FROM dim_taxpayer t WHERE t.taxpayer_tin = r.taxpayer_tin);
+
+INSERT INTO qc_summary
+SELECT 'reference_name_script', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' reference names that are empty, still contain Armenian letters or put Cyrillic letters in the English name'
+           || coalesce(' (' || string_agg(taxpayer_tin, ', ' ORDER BY taxpayer_tin) || ')', '')
+FROM reference_taxpayer_name
+WHERE trim(name_en) = '' OR trim(name_ru) = '' OR regexp_matches(name_en, '[Ա-֏]') OR regexp_matches(name_ru, '[Ա-֏]')
+   OR regexp_matches(name_en, '[А-Яа-яЁё]');
+
+INSERT INTO qc_summary
+SELECT 'reference_name_spelling', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' reference names written for an Armenian spelling that SRC has not published for that TIN'
+FROM reference_taxpayer_name r
+WHERE r.name_hy IS NOT NULL
+  AND NOT EXISTS (SELECT 1 FROM dim_taxpayer_name n WHERE n.taxpayer_tin = r.taxpayer_tin AND n.name_hy = r.name_hy);
+
+INSERT INTO qc_summary
+SELECT 'reference_sector_codes', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' sector rows with a section outside NACE Rev. 2, a division outside its section, an unknown sector that carries a code, or a mining_register basis for a TIN without a mining report'
+           || coalesce(' (' || string_agg(s.taxpayer_tin, ', ' ORDER BY s.taxpayer_tin) || ')', '')
+FROM reference_taxpayer_sector s
+LEFT JOIN dim_sector d USING (nace_section)
+WHERE (s.basis = 'unknown') <> (s.nace_section IS NULL)
+   OR (s.nace_section IS NOT NULL AND d.nace_section IS NULL)
+   OR (s.nace_division IS NOT NULL AND (d.nace_section IS NULL OR NOT regexp_matches(s.nace_division, '^[0-9]{2}$')
+       OR NOT CAST(s.nace_division AS INTEGER) BETWEEN d.first_division AND d.last_division))
+   OR (s.basis = 'mining_register' AND s.taxpayer_tin NOT IN (SELECT taxpayer_tin FROM mining_report));
+
+INSERT INTO qc_summary
+WITH annual AS (
+    SELECT taxpayer_tin, total_1000_amd, reference_year FROM v_major_taxpayer_latest
+    WHERE reference_month = 12
+      AND reference_year = (SELECT max(reference_year) FROM v_major_taxpayer_latest WHERE reference_month = 12)
+), covered AS (
+    SELECT (SELECT count(*) FROM reference_taxpayer_name) AS named,
+           (SELECT count(*) FROM reference_taxpayer_sector WHERE nace_section IS NOT NULL) AS labelled,
+           (SELECT count(*) FROM reference_taxpayer_sector WHERE nace_section IS NULL) AS unknown,
+           (SELECT count(*) FROM dim_taxpayer WHERE in_major_ranking) AS ranked,
+           max(a.reference_year) AS year,
+           coalesce(sum(a.total_1000_amd) FILTER (WHERE a.taxpayer_tin IN (SELECT taxpayer_tin FROM reference_taxpayer_name)), 0)
+               / sum(a.total_1000_amd) AS named_share,
+           coalesce(sum(a.total_1000_amd) FILTER (WHERE a.taxpayer_tin IN (SELECT taxpayer_tin FROM reference_taxpayer_sector WHERE nace_section IS NOT NULL)), 0)
+               / sum(a.total_1000_amd) AS labelled_share
+    FROM annual a
+)
+SELECT * FROM (
+    SELECT 'reference_name_coverage', CASE WHEN named > 0 THEN 'OK' ELSE 'WARN' END,
+           named || ' taxpayers have an English and a Russian name: ' || round(100.0 * named / ranked, 1) || '% of the ' || ranked
+               || ' ranked taxpayers, paying ' || round(100 * named_share, 1) || '% of the ' || year || ' annual ranking'
+    FROM covered
+    UNION ALL
+    SELECT 'reference_sector_coverage', CASE WHEN labelled > 0 THEN 'OK' ELSE 'WARN' END,
+           labelled || ' taxpayers have a NACE section: ' || round(100.0 * labelled / ranked, 1) || '% of the ' || ranked
+               || ' ranked taxpayers, paying ' || round(100 * labelled_share, 1) || '% of the ' || year || ' annual ranking; '
+               || unknown || ' more were examined and left unknown'
+    FROM covered
+);
+
+INSERT INTO qc_summary
+SELECT 'reference_reviewed', 'OK',
+       (SELECT count(*) FILTER (WHERE reviewed) || ' of ' || count(*) FROM reference_taxpayer_name) || ' name rows and '
+           || (SELECT count(*) FILTER (WHERE reviewed) || ' of ' || count(*) FROM reference_taxpayer_sector)
+           || ' sector rows are marked as checked by a person; the rest is unreviewed generated data';
+
+INSERT INTO qc_summary
+SELECT 'reference_sector_tax_mix', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' sector labels look odd against the tax mix of the latest annual ranking; see v_sector_tax_mix_check'
+FROM v_sector_tax_mix_check;

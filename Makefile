@@ -3,7 +3,7 @@ PY ?= $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_tax_major
 
-.PHONY: help install notebooks all catalog fetch build final-build translate translate-local docs qc lint test release-pack clean
+.PHONY: help install notebooks all catalog fetch build final-build translate translate-local register snapshot reference docs qc lint test release-pack clean
 
 help:
 	@echo "make install   create $(VENV) and install the package with notebook dependencies"
@@ -14,6 +14,9 @@ help:
 	@echo "make build     rebuild data/arm_tax_major.duckdb from local raw data"
 	@echo "make translate update the persistent hy/en/ru translation memory"
 	@echo "make translate-local refresh rule-based translations; the optional local NLLB model fills the rest"
+	@echo "make register  read official names and licence lists for the largest taxpayers (State Register, Central Bank)"
+	@echo "make snapshot  copy the records of those taxpayers from a register snapshot: make snapshot SNAPSHOT=path/to/eregister.parquet"
+	@echo "make reference refresh the generated names and sectors in data/reference from those registers"
 	@echo "make docs      generate inventories and the data dictionary"
 	@echo "make qc        run database quality checks"
 	@echo "make lint      run ruff"
@@ -51,6 +54,15 @@ translate:
 
 translate-local:
 	$(RUN) translate-local --model-dir data/models/nllb
+
+register:
+	$(RUN) register
+
+snapshot:
+	$(RUN) snapshot --path "$(SNAPSHOT)"
+
+reference:
+	$(RUN) reference
 
 docs:
 	$(RUN) docs

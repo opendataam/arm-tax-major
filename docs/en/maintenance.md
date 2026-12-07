@@ -9,6 +9,9 @@ make fetch            # validate/download every catalogued workbook and document
 make build            # atomic local DuckDB rebuild
 make translate        # fill missing translations through online services
 make translate-local  # rule-based titles and addresses; optional local NLLB for the rest
+make register         # read official names and licence lists for the largest taxpayers (State Register, Central Bank)
+make snapshot         # copy the records of those taxpayers from a register snapshot (SNAPSHOT=path/to/eregister.parquet)
+make reference        # refresh the generated names and sectors in data/reference
 make docs             # regenerate trilingual inventories and the data dictionary
 make qc               # print database quality checks; fail on ERROR
 make lint             # Ruff static checks
@@ -81,6 +84,16 @@ The local translator uses three safeguards:
 - overrides for countries, products, acronyms, legal forms and tax terminology. NLLB handles the remaining multiword phrases, and likely hallucination markers abort the run for review.
 
 Methods are recorded separately for each language. The model can be deleted after completion; retain `labels.csv` and `overrides.csv`.
+
+## Reference names and sectors
+
+The files in `data/reference/` are refreshed by three commands that are not part of `make all`; a build only loads `taxpayer_names.csv` and `taxpayer_sectors.csv`. Each command takes `--year` and `--top` (2025 and 300 by default), which select the taxpayers from the top of an annual ranking.
+
+- `make register` asks the State Register of Legal Entities (<https://e-register.moj.am>) for each TIN and saves the printed English and Russian names in `register_names.csv`; it also reads the Central Bank licence lists into `cba_licences.csv`. The register allows every path in `robots.txt` and its search shows no CAPTCHA. The collector sends two requests per TIN, one page every 2.5 seconds, with a neutral User-Agent, and never asks again for a TIN that is in the cache. A branch or an institution that prints the TIN of its company is skipped; a TIN shared by two legal entities stays `ambiguous`.
+- `make snapshot SNAPSHOT=path/to/eregister.parquet` copies the records of the same taxpayers from an offline snapshot of the register into `register_snapshot.csv`: register id, names and the declared activity code. The snapshot itself stays outside the repository, and names of sole proprietors are not copied.
+- `make reference` rewrites the two reference files from these caches. It adds `official` names and the `mining_register`, `licence_register`, `state_register` and `name_keyword` sectors, then regenerates `review_queue.csv`, `review_sample.csv` and `uncertain_rows.csv`. A row marked `reviewed` is never replaced, and a hand-written row gives way only to stronger evidence: an official name, or a register-based sector for an `unknown`.
+
+The other rows are written by hand or drafted with a language model; do not use NLLB or an online translator for names. After a person has checked a row, set `reviewed` to `true` in the CSV file: no command sets the flag. To extend the coverage, raise `--top` in all three commands, draft the missing rows, then run `make build && make test && make qc`.
 
 ## Documentation and release checks
 
