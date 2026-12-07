@@ -473,7 +473,7 @@ Trilingual titles, table headers, methodology and explanatory notes. Taxpayer pr
 
 ## Generated reference data
 
-### `reference_taxpayer_name` (table, 300 rows)
+### `reference_taxpayer_name` (table, 3,137 rows)
 
 English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv. Generated reference data, not published by SRC; a row is not human-reviewed unless reviewed is true.
 
@@ -488,7 +488,7 @@ English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv
 | `reviewed` | BOOLEAN | True only when a person has checked the row and set the flag in the CSV file. No generator sets it. |
 | `note` | VARCHAR |  |
 
-### `reference_taxpayer_sector` (table, 300 rows)
+### `reference_taxpayer_sector` (table, 3,137 rows)
 
 Main economic activity of a taxpayer loaded from data/reference/taxpayer_sectors.csv. Generated reference data: SRC publishes no industry; a row is not human-reviewed unless reviewed is true.
 
@@ -942,7 +942,7 @@ Registry lists with trilingual family names and the title of the source list, wh
 | `period_start` | DATE |  |
 | `period_end` | DATE |  |
 
-### `v_sector_tax_mix_check` (view, 0 rows)
+### `v_sector_tax_mix_check` (view, 12 rows)
 
 Sector labels that look odd against the tax mix of the latest annual ranking. A cross-check for reviewers only: the tax mix is never the basis of a label.
 

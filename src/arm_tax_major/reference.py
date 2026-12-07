@@ -36,7 +36,7 @@ TRUE = ("1", "true", "yes")
 SAMPLE_FIELDS = ("sample", "rank", "tin", "name_hy", "name_en", "name_ru", "method", "name_source_url", "name_note",
                  "nace_section", "nace_division", "basis", "confidence", "sector_source_url", "sector_note")
 UNCERTAIN_FIELDS = ("rank", "tin", "name_hy", "field", "value", "reason")
-# The hand check starts with the top of the ranking and a fixed random draw from the rest of the pilot.
+# The hand check starts with the top of the selection and a fixed random draw from the rest of it.
 SAMPLE_TOP = 100
 SAMPLE_RANDOM = 100
 SAMPLE_SEED = 2025
@@ -129,6 +129,19 @@ QUOTES = str.maketrans("", "", "\"«»“”„‟՚՛ՙ")
 LEGAL_FORMS = {"llc", "ltd", "cjsc", "ojsc", "jsc", "sp", "snco", "cnco", "fund", "fcbr",
                "ооо", "зао", "оао", "ао", "ип", "гнко", "мно", "фонд"}
 LEGAL_FORM = re.compile(r"(?:^|\s)([A-Za-z]{2,5}|[А-Яа-я]{2,4})$")
+# Legal forms of the register snapshot as the register site prints them after an English and a Russian name.
+SNAPSHOT_FORMS = {"ՍՊԸ": ("LLC", "ООО"), "ՓԲԸ": ("CJSC", "ЗАО"), "ԲԲԸ": ("OJSC", "ОАО"), "ՀՄԴ": ("Fund", "Фонд"),
+                  "ՊՈԱԿ": ("SNCO", "ГНКО"), "ՀՈԱԿ": ("CNCO", "МНО")}
+# How a registered name states its legal form when it does not use the abbreviation.
+STATED_FORMS = {
+    "LLC": "limited liability company", "CJSC": "closed joint[- ]stock company", "OJSC": "open joint[- ]stock company",
+    "Fund": "foundation|fund", "SNCO": "state non-?commercial organi[sz]ation", "CNCO": "community non-?commercial organi[sz]ation",
+    "ООО": "общество с ограниченной ответственностью", "ЗАО": "закрытое акционерное общество",
+    "ОАО": "открытое акционерное общество", "Фонд": "фонд", "ГНКО": "государственная некоммерческая организация|гно",
+    "МНО": "общинная некоммерческая организация",
+}
+ARMENIAN_FORMS = re.compile(r"\b(?:սպը|փբը|բբը|պոակ|հոակ|հիմնադրամ|հկ)\b")
+CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 
 
 def fold(value: str) -> str:
@@ -160,6 +173,21 @@ def legal_form(listed: str | None) -> str | None:
     """The legal form a register prints after the name ("LLC", "ЗАО"), also when the name itself is missing."""
     match = LEGAL_FORM.search(clean_text(UNAVAILABLE.sub("", listed or "")) or "")
     return match.group(1) if match and match.group(1).casefold() in LEGAL_FORMS else None
+
+
+def with_form(name: str, form: str) -> str:
+    """Put a legal form after a name unless the name states it already, as an abbreviation or spelled out."""
+    if not form:
+        return name
+    stated = rf"(?:^|\W)(?:{re.escape(form)}|{STATED_FORMS.get(form, re.escape(form))})(?:\W|$)"
+    return name if re.search(stated, name, re.IGNORECASE) else f"{name} {form}"
+
+
+def same_armenian_name(first: str | None, second: str | None) -> bool:
+    """Whether two Armenian spellings name the same thing once quotation marks, legal form and punctuation are dropped."""
+    def key(value):
+        return re.sub(r"[^\w]+", "", ARMENIAN_FORMS.sub(" ", fold(value or "").translate(QUOTES)))
+    return bool(key(first)) and key(first) == key(second)
 
 
 def name_key(value: str | None) -> str:
@@ -282,19 +310,23 @@ def database_records() -> tuple[list[dict], list[dict], list[dict]]:
     return sectors, names, labels
 
 
-def pilot_taxpayers(connection, year: int, size: int) -> list[dict]:
-    """The pilot taxpayers with their canonical name, in the order of the annual ranking."""
-    tins = register.pilot_tins(connection, year, size)
+def selected_taxpayers(connection, year: int, size: int) -> list[dict]:
+    """The selected taxpayers with their canonical name, in the order of the selection."""
+    tins = register.selected_tins(connection, year, size)
     names = dict(connection.execute("SELECT taxpayer_tin, name_hy FROM dim_taxpayer").fetchall())
     mining = {tin for (tin,) in connection.execute("SELECT DISTINCT taxpayer_tin FROM mining_report").fetchall()}
-    return [{"tin": tin, "name_hy": names[tin], "mining": tin in mining} for tin in tins]
+    spellings = register.published_spellings(connection)
+    return [{"tin": tin, "name_hy": names[tin], "mining": tin in mining, "spellings": spellings.get(tin, [names[tin]])} for tin in tins]
 
 
 def official_row(taxpayer: dict, record: dict | None, archived: dict | None = None) -> dict | None:
     """A names row backed by the State Register, when it prints the name in both languages.
 
     The page of the register read for this TIN is the fresher source. The snapshot of the register stands
-    in only for a TIN that was never requested: it prints the name without the legal form and may be older.
+    in only for a TIN that was never requested, and only when its Armenian name is one that SRC published
+    for the TIN: a renamed company or an institution that shares the TIN of its founder would otherwise lend
+    its name. The snapshot keeps the legal form apart from the name; it is added the way the register site prints it,
+    unless the registered name states the form itself.
     """
     row = {"tin": taxpayer["tin"], "name_hy": taxpayer["name_hy"], "method": "official", "reviewed": "false", "note": ""}
     if record:
@@ -303,12 +335,17 @@ def official_row(taxpayer: dict, record: dict | None, archived: dict | None = No
             return None
     elif archived and archived.get("register_id"):
         name_en, name_ru = official_name(archived.get("name_en")), official_name(archived.get("name_ru"))
-        if not name_en or not name_ru:
+        published = taxpayer.get("spellings") or [taxpayer["name_hy"]]
+        if not name_en or not name_ru or not any(same_armenian_name(archived.get("name_hy"), name) for name in published):
             return None
+        form_en, form_ru = SNAPSHOT_FORMS.get(archived.get("legal_form_hy") or "", ("", ""))
+        name_en, name_ru = with_form(name_en, form_en), with_form(name_ru, form_ru)
         record = archived
-        row["note"] = f"as registered on {archived['snapshot_date']} (register snapshot); the legal form is not part of that record"
+        row["note"] = f"name and legal form as registered on {archived['snapshot_date']} (register snapshot)"
     else:
         return None
+    if CYRILLIC.search(name_en):
+        return None                                 # the register holds a Russian name in the English field
     return {**row, "name_en": name_en, "name_ru": name_ru, "source_url": f"{register.BASE_URL}/en/companies/{record['register_id']}"}
 
 
@@ -362,10 +399,10 @@ def keep(existing: dict | None, generated: dict | None, weak: tuple) -> dict | N
     return generated or existing
 
 
-def update(year: int = register.PILOT_YEAR, size: int = register.PILOT_SIZE) -> None:
+def update(year: int = register.RANKING_YEAR, size: int = register.ALL_RANKED) -> None:
     """Refresh the two reference files from the register caches without touching reviewed or hand-written rows."""
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
-    taxpayers = pilot_taxpayers(connection, year, size)
+    taxpayers = selected_taxpayers(connection, year, size)
     connection.close()
     cache = register.read_cache()
     snapshot = register.read_snapshot()
@@ -384,7 +421,7 @@ def update(year: int = register.PILOT_YEAR, size: int = register.PILOT_SIZE) -> 
     write_rows(SECTORS_PATH, SECTOR_FIELDS, [sectors[tin] for tin in sorted(sectors)])
     missing = [taxpayer["tin"] for taxpayer in taxpayers if taxpayer["tin"] not in names]
     unlabelled = [taxpayer["tin"] for taxpayer in taxpayers if taxpayer["tin"] not in sectors]
-    log.info("Reference files: %d names (%d pilot taxpayers without one), %d sectors (%d without one)",
+    log.info("Reference files: %d names (%d selected taxpayers without one), %d sectors (%d without one)",
              len(names), len(missing), len(sectors), len(unlabelled))
     write_review()
     write_rows(SAMPLE_PATH, SAMPLE_FIELDS, sample_rows(taxpayers, names, sectors))
@@ -436,6 +473,8 @@ def review_rows(names: list[dict], sectors: list[dict], second_pass: list[dict])
     for row in names:
         other = second.get(row["tin"])
         for field in ("name_en", "name_ru") if other else ():
+            if not other[field]:
+                continue                            # the second pass was not asked for a name the register prints
             kind = difference(row[field], other[field])
             if kind:
                 rows.append({"tin": row["tin"], "name_hy": row["name_hy"], "field": field, "value": row[field],

@@ -204,19 +204,30 @@ class DatabaseTest(unittest.TestCase):
         self.assertEqual(self.query("SELECT count(*) FROM v_major_taxpayer"),
                          self.query("SELECT count(*) FROM list_entry WHERE family = 'major_taxpayers'"))
 
-    def test_reference_files_cover_the_pilot(self):
-        pilot = register.pilot_tins(self.connection, register.PILOT_YEAR, register.PILOT_SIZE)
-        self.assertEqual(len(set(pilot)), register.PILOT_SIZE)
+    def test_reference_files_follow_the_ranked_taxpayers(self):
+        ranked = register.selected_tins(self.connection)
+        self.assertEqual(len(ranked), len(set(ranked)))
+        self.assertEqual(self.query("SELECT count(*) FROM dim_taxpayer WHERE in_major_ranking"), [(len(ranked),)])
+        annual = [tin for (tin,) in self.query(f"""
+            SELECT taxpayer_tin FROM v_major_taxpayer_latest
+            WHERE reference_year = {register.RANKING_YEAR} AND reference_month = 12 ORDER BY total_1000_amd DESC, taxpayer_tin
+        """)]
+        self.assertEqual(ranked[:len(annual)], annual)
+        # A ranking published later may bring a taxpayer that the files do not hold yet: the build goes on and the
+        # coverage checks warn, so the gap is reported and not hidden.
         named = {tin for (tin,) in self.query("SELECT taxpayer_tin FROM reference_taxpayer_name")}
-        labelled = {tin for (tin,) in self.query("SELECT taxpayer_tin FROM reference_taxpayer_sector")}
-        self.assertEqual(set(pilot) - named, set())
-        self.assertEqual(set(pilot) - labelled, set())
-        (rows, names_en, names_ru, bases), = self.query(f"""
-            SELECT count(*), count(taxpayer_name_en), count(taxpayer_name_ru), count(sector_basis)
+        examined = {tin for (tin,) in self.query("SELECT taxpayer_tin FROM reference_taxpayer_sector")}
+        status = dict(self.query("SELECT check_name, status FROM qc_summary WHERE check_name LIKE 'reference_%_coverage'"))
+        self.assertEqual(status, {"reference_name_coverage": "OK" if set(ranked) <= named else "WARN",
+                                  "reference_sector_coverage": "OK" if set(ranked) <= examined else "WARN"})
+        (rows, names_en, names_ru, bases, with_name, with_sector), = self.query("""
+            SELECT count(*), count(taxpayer_name_en), count(taxpayer_name_ru), count(sector_basis),
+                   count(*) FILTER (WHERE taxpayer_tin IN (SELECT taxpayer_tin FROM reference_taxpayer_name)),
+                   count(*) FILTER (WHERE taxpayer_tin IN (SELECT taxpayer_tin FROM reference_taxpayer_sector))
             FROM v_major_taxpayer_latest
-            WHERE reference_year = {register.PILOT_YEAR} AND reference_month = 12 AND rank_no <= {register.PILOT_SIZE}
         """)
-        self.assertEqual((rows, names_en, names_ru, bases), (register.PILOT_SIZE,) * 4)
+        self.assertEqual((names_en, names_ru, bases), (with_name, with_name, with_sector))
+        self.assertGreater(with_name, 0.9 * rows)
         # A taxpayer outside the files stays without a name or a sector instead of getting a guess.
         self.assertEqual(self.query("""
             SELECT count(*) FROM v_major_taxpayer
@@ -239,7 +250,8 @@ class DatabaseTest(unittest.TestCase):
         """), [])
 
     def test_official_names_are_the_printed_ones(self):
-        cache = register.read_cache()
+        cache, snapshot = register.read_cache(), register.read_snapshot()
+        spellings = register.published_spellings(self.connection)
         official = [row for row in reference.read_names() if row["method"] == "official"]
         self.assertTrue(official)
         for row in official:
@@ -247,11 +259,24 @@ class DatabaseTest(unittest.TestCase):
                 if not row["source_url"].startswith(register.BASE_URL):
                     self.assertIn(row["tin"], licences.by_tin(licences.read_cache()), "an official name outside the State Register needs a licence record")
                     continue
-                record = cache[row["tin"]]
-                self.assertEqual(record["status"], "found")
-                self.assertTrue(row["source_url"].endswith("/companies/" + record["register_id"]))
-                self.assertEqual((row["name_en"], row["name_ru"]),
-                                 (reference.official_name(record["listed_en"]), reference.official_name(record["listed_ru"])))
+                taxpayer = {"tin": row["tin"], "name_hy": row["name_hy"], "spellings": spellings[row["tin"]]}
+                printed = reference.official_row(taxpayer, cache.get(row["tin"]), snapshot.get(row["tin"]))
+                self.assertIsNotNone(printed, "no register record prints this name in both languages")
+                self.assertEqual((row["name_en"], row["name_ru"], row["source_url"]),
+                                 (printed["name_en"], printed["name_ru"], printed["source_url"]))
+
+    def test_review_files_follow_the_reference_files(self):
+        taxpayers = reference.selected_taxpayers(self.connection, register.RANKING_YEAR, register.ALL_RANKED)
+        names = {row["tin"]: row for row in reference.read_names()}
+        sectors = {row["tin"]: row for row in reference.read_sectors()}
+        for path, fields, expected in (
+                (reference.SAMPLE_PATH, reference.SAMPLE_FIELDS, reference.sample_rows(taxpayers, names, sectors)),
+                (reference.UNCERTAIN_PATH, reference.UNCERTAIN_FIELDS, reference.uncertain_rows(taxpayers, names, sectors))):
+            with self.subTest(file=path.name):
+                with path.open(encoding="utf-8", newline="") as stream:
+                    stored = list(csv.DictReader(stream))
+                self.assertEqual(stored, [{field: str(row[field]) for field in fields} for row in expected])
+        self.assertEqual(len(reference.sample_rows(taxpayers, names, sectors)), reference.SAMPLE_TOP + reference.SAMPLE_RANDOM)
 
     def test_sector_bases_can_be_verified(self):
         mining = {tin for (tin,) in self.query("SELECT DISTINCT taxpayer_tin FROM mining_report")}

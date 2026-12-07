@@ -61,34 +61,34 @@ The cash-register list has one row per device, so a TIN repeats. The three dereg
 
 `dim_taxpayer` has one row per TIN of `list_entry`: 42,055 taxpayers. SRC prints the same taxpayer under several spellings (quotation marks, legal form, renames), so a taxpayer is identified by TIN and never by the name string. `name_hy` is the spelling of the latest period, `dim_taxpayer_name` lists every published spelling with the years it was used, and 4,957 TINs have more than one.
 
-English and Russian names and the industry are **generated reference data, not official SRC data**: SRC publishes Armenian names only and no industry. They are loaded from two versioned files in `data/reference/` and cover a pilot of 300 taxpayers: ranks 1–300 of the 2025 annual ranking in its preferred edition (`v_major_taxpayer_latest` with `reference_year = 2025` and `reference_month = 12`, ordered by `total_1000_amd` descending, then by TIN). These taxpayers paid 77.6% of the total of that list. No row has been checked by a person: `reviewed` is `false` everywhere, and only a person may set it to `true`.
+English and Russian names and the industry are **generated reference data, not official SRC data**: SRC publishes Armenian names only and no industry. They are loaded from two versioned files in `data/reference/` and cover every taxpayer of the major-taxpayer rankings: 3,137 TINs. The taxpayers are taken in one order: first the 2025 annual ranking in its preferred edition (`v_major_taxpayer_latest` with `reference_year = 2025` and `reference_month = 12`, ordered by `total_1000_amd` descending, then by TIN), then every other ranked TIN by its latest period. Ranks 1–300 of that ranking, which paid 77.6% of its total, were the pilot and were examined most closely. No row has been checked by a person: `reviewed` is `false` everywhere, and only a person may set it to `true`.
 
 `reference_taxpayer_name` (file `taxpayer_names.csv`) holds `name_en`, `name_ru` and one `method` per row:
 
 | method | meaning | rows |
 |---|---|---:|
-| `official` | printed by the State Register of Legal Entities (123) or by the Central Bank (16); `source_url` names the page | 139 |
-| `known_brand` | an established brand, written the way the company itself writes it | 78 |
-| `translated` | a descriptive name translated by meaning | 38 |
-| `transliterated` | a proper name transcribed from the Armenian spelling | 45 |
+| `official` | printed by the State Register of Legal Entities (207 read on its site, 1,438 taken from its snapshot of 22 November 2023) or by the Central Bank (16); `source_url` names the page | 1,661 |
+| `known_brand` | an established brand, written the way the company itself writes it | 329 |
+| `translated` | a descriptive name translated by meaning | 287 |
+| `transliterated` | a proper name transcribed from the Armenian spelling | 860 |
 
-A Russian name of a Latin brand follows one rule: the Russian name registered in the State Register; failing that, the form the company itself uses in Russian; failing that, a Cyrillic transcription of the Armenian spelling (`ԴԻՋԻԹԵՅՆ` → `Диджитейн`), except for spellings long established in Russian (`Филип Моррис`, `Тойота`). `official` rows keep the printed wording without quotation marks; the other rows put the abbreviated legal form after the name (`LLC`, `ООО`).
+A Russian name of a Latin brand follows one rule: the Russian name registered in the State Register; failing that, the form the company itself uses in Russian; failing that, a Cyrillic transcription of the Armenian spelling (`ԴԻՋԻԹԵՅՆ` → `Диджитейн`), except for spellings long established in Russian (`Филип Моррис`, `Тойота`). `official` rows keep the printed wording without quotation marks; the other rows put the abbreviated legal form after the name (`LLC`, `ООО`). A name taken from the snapshot gets its legal form from the register's own field unless the registered name states it already, and a drafted name beyond the pilot gets the form the register records (`SP`, `ИП` for a sole proprietor); where the form has no settled abbreviation or the register has no record, the name stands without a form.
 
-`reference_taxpayer_sector` (file `taxpayer_sectors.csv`) holds the NACE Rev. 2 section of the main activity (`dim_sector`: 21 sections with trilingual titles), a two-digit division only where the evidence is firm (227 rows), a `confidence` and one `basis` per row:
+`reference_taxpayer_sector` (file `taxpayer_sectors.csv`) holds the NACE Rev. 2 section of the main activity (`dim_sector`: 21 sections with trilingual titles), a two-digit division only where the evidence is firm (1,533 rows), a `confidence` and one `basis` per row:
 
 | basis | evidence | rows |
 |---|---|---:|
-| `mining_register` | the TIN files the mining payments report of SRC (`mining_report`) | 6 |
-| `licence_register` | a licence list of the Central Bank, named in `source_url` | 23 |
-| `state_register` | the activity code the company declared in the State Register, quoted in `note` | 54 |
-| `name_keyword` | an unambiguous activity word in the Armenian name (bank, university, power plant) | 45 |
-| `web_source` | a page named in `source_url` | 44 |
-| `model_knowledge` | general knowledge of the language model that drafted the row; no page was read | 96 |
-| `unknown` | examined and deliberately left without a label | 32 |
+| `mining_register` | the TIN files the mining payments report of SRC (`mining_report`) | 15 |
+| `licence_register` | a licence list of the Central Bank, named in `source_url` | 47 |
+| `state_register` | the activity code the company declared in the State Register, quoted in `note` | 1,070 |
+| `name_keyword` | an unambiguous activity word in the Armenian name (bank, university, power plant) | 152 |
+| `web_source` | a page named in `source_url` | 113 |
+| `model_knowledge` | general knowledge of the language model that drafted the row; no page was read | 629 |
+| `unknown` | examined and deliberately left without a label | 1,111 |
 
-An `unknown` is preferred to a guess. A conglomerate gets its main activity and a note. The tax mix is never the basis of a label: `v_sector_tax_mix_check` only lists labels that look odd against it. `second_pass.csv` is an independent second draft of the names and sectors, and `review_queue.csv` lists every disagreement between the two drafts (175 rows) for a person to settle. `review_sample.csv` (ranks 1–100 and a fixed random draw of 100 from the rest) and `uncertain_rows.csv` (62 rows that mark themselves as doubtful: `unknown` or `low` sectors, unconfirmed spellings) show where a hand check should start. None of these four files is loaded into the database.
+An `unknown` is preferred to a guess. A conglomerate gets its main activity and a note. The tax mix is never the basis of a label: `v_sector_tax_mix_check` only lists labels that look odd against it. `second_pass.csv` is an independent second draft of the names and sectors, and `review_queue.csv` lists every disagreement between the two drafts (2,063 rows) for a person to settle. `review_sample.csv` (ranks 1–100 and a fixed random draw of 100 from the rest) and `uncertain_rows.csv` (1,682 rows that mark themselves as doubtful: `unknown` or `low` sectors, unconfirmed spellings) show where a hand check should start. None of these four files is loaded into the database.
 
-`v_major_taxpayer` and `v_major_taxpayer_latest` keep their columns and add `taxpayer_name_en`, `taxpayer_name_ru`, `taxpayer_name_method`, `nace_section`, `nace_division`, `sector_hy/en/ru` and `sector_basis`; they are null outside the pilot. `v_taxpayer` joins `dim_taxpayer` with both reference tables.
+`v_major_taxpayer` and `v_major_taxpayer_latest` keep their columns and add `taxpayer_name_en`, `taxpayer_name_ru`, `taxpayer_name_method`, `nace_section`, `nace_division`, `sector_hy/en/ru` and `sector_basis`; the name columns are filled for every taxpayer of the reference files, and `nace_section` is null where `sector_basis` is `unknown`. `v_taxpayer` joins `dim_taxpayer` with both reference tables.
 
 ## Mining data
 

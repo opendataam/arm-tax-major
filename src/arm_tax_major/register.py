@@ -27,8 +27,12 @@ CACHE_PATH = config.REFERENCE_DIR / "register_names.csv"
 FIELDS = ("tin", "register_id", "listed_en", "listed_ru", "status", "fetched_on")
 DELAY = 2.5
 MAX_CANDIDATES = 5
-PILOT_YEAR = 2025
-PILOT_SIZE = 300
+# The annual ranking that leads the selection, and the size that selects every ranked taxpayer.
+RANKING_YEAR = 2025
+ALL_RANKED = 0
+# The pilot: the register site was asked for each of these taxpayers. Further down the list it is asked only
+# for a taxpayer that the snapshot extract does not hold.
+LIVE_TOP = 300
 
 RESULT = re.compile(r'<a href="/\w+/companies/(\d+)">\s*<h4>(.*?)</h4>', re.DOTALL)
 TITLE = re.compile(r'company-title[^>]*>\s*<h4>(.*?)</h4>', re.DOTALL)
@@ -55,14 +59,38 @@ def parse_company(page: str) -> tuple[str | None, set[str]]:
     return (text(title.group(1)) if title else None), {value for value in DETAIL.findall(page) if value}
 
 
-def pilot_tins(connection, year: int = PILOT_YEAR, size: int = PILOT_SIZE) -> list[str]:
-    """The taxpayers with the largest total payments in the annual (January-December) ranking of a year."""
+def selected_tins(connection, year: int = RANKING_YEAR, size: int = ALL_RANKED) -> list[str]:
+    """The taxpayers of the major-taxpayer rankings, in a fixed order; ``size`` cuts the list, 0 keeps all of it.
+
+    First comes the annual (January-December) ranking of ``year`` by total payments. Every other taxpayer that
+    a preferred edition of a ranking has ever listed follows, by the latest period that lists it and its total there.
+    """
     rows = connection.execute("""
-        SELECT taxpayer_tin FROM v_major_taxpayer_latest
-        WHERE reference_year = ? AND reference_month = 12
-        ORDER BY total_1000_amd DESC, taxpayer_tin LIMIT ?
-    """, [year, size]).fetchall()
-    return [tin for (tin,) in rows]
+        WITH annual AS (
+            SELECT taxpayer_tin, total_1000_amd FROM v_major_taxpayer_latest
+            WHERE reference_year = ? AND reference_month = 12
+        ), last AS (
+            SELECT taxpayer_tin, reference_year * 100 + reference_month AS period, total_1000_amd,
+                   row_number() OVER (PARTITION BY taxpayer_tin ORDER BY reference_year DESC, reference_month DESC) AS position
+            FROM v_major_taxpayer_latest
+        )
+        SELECT l.taxpayer_tin
+        FROM last l LEFT JOIN annual a USING (taxpayer_tin)
+        WHERE l.position = 1
+        ORDER BY a.taxpayer_tin IS NULL, a.total_1000_amd DESC,
+                 CASE WHEN a.taxpayer_tin IS NULL THEN l.period END DESC,
+                 CASE WHEN a.taxpayer_tin IS NULL THEN l.total_1000_amd END DESC, l.taxpayer_tin
+    """, [year]).fetchall()
+    tins = [tin for (tin,) in rows]
+    return tins[:size] if size else tins
+
+
+def published_spellings(connection) -> dict[str, list[str]]:
+    """Every Armenian spelling SRC published for a TIN."""
+    spellings = {}
+    for tin, name in connection.execute("SELECT taxpayer_tin, name_hy FROM dim_taxpayer_name ORDER BY 1, 2").fetchall():
+        spellings.setdefault(tin, []).append(name)
+    return spellings
 
 
 def read_cache(path=None) -> dict[str, dict]:
@@ -157,10 +185,10 @@ def snapshot_records(connection, source, tins: list[str]) -> list[dict]:
     return records
 
 
-def extract_snapshot(source, year: int = PILOT_YEAR, size: int = PILOT_SIZE) -> None:
+def extract_snapshot(source, year: int = RANKING_YEAR, size: int = ALL_RANKED) -> None:
     """Copy the records of the selected taxpayers from a Parquet snapshot of the register into the CSV extract."""
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
-    tins = pilot_tins(connection, year, size)
+    tins = selected_tins(connection, year, size)
     connection.close()
     records = snapshot_records(duckdb.connect(), source, tins)
     SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -172,13 +200,28 @@ def extract_snapshot(source, year: int = PILOT_YEAR, size: int = PILOT_SIZE) -> 
              len(records), len(tins), sum(1 for record in records if record["industry_code"]))
 
 
-def fetch_names(year: int = PILOT_YEAR, size: int = PILOT_SIZE, client=None) -> None:
+def fetch_names(year: int = RANKING_YEAR, size: int = ALL_RANKED, client=None) -> None:
+    """Ask the register site for the top of the selection and for every taxpayer the snapshot extract cannot answer.
+
+    The snapshot cannot answer for a TIN it lacks and for a TIN it holds under an Armenian name that SRC never
+    published, which points to a rename or to another entity of the same TIN.
+    """
+    from .reference import same_armenian_name
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
-    tins = pilot_tins(connection, year, size)
+    tins = selected_tins(connection, year, size)
+    spellings = published_spellings(connection)
     connection.close()
-    records = read_cache()
-    pending = [tin for tin in tins if tin not in records]
-    log.info("State register: %d taxpayers selected, %d already cached, %d to request", len(tins), len(tins) - len(pending), len(pending))
+    records, snapshot = read_cache(), read_snapshot()
+
+    def answered(tin: str) -> bool:
+        archived = snapshot.get(tin)
+        if not archived:
+            return False
+        return not archived["name_hy"] or any(same_armenian_name(archived["name_hy"], name) for name in spellings.get(tin, []))
+
+    pending = [tin for index, tin in enumerate(tins) if tin not in records and (index < LIVE_TOP or not answered(tin))]
+    log.info("State register: %d taxpayers selected, %d answered by the cache or the snapshot, %d to request",
+             len(tins), len(tins) - len(pending), len(pending))
     client = client or Client(delay=DELAY, user_agent=config.NEUTRAL_USER_AGENT)
     try:
         for index, tin in enumerate(pending, 1):

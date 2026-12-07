@@ -278,6 +278,10 @@ WITH annual AS (
            (SELECT count(*) FROM reference_taxpayer_sector WHERE nace_section IS NOT NULL) AS labelled,
            (SELECT count(*) FROM reference_taxpayer_sector WHERE nace_section IS NULL) AS unknown,
            (SELECT count(*) FROM dim_taxpayer WHERE in_major_ranking) AS ranked,
+           (SELECT count(*) FROM dim_taxpayer WHERE in_major_ranking
+               AND taxpayer_tin NOT IN (SELECT taxpayer_tin FROM reference_taxpayer_name)) AS unnamed,
+           (SELECT count(*) FROM dim_taxpayer WHERE in_major_ranking
+               AND taxpayer_tin NOT IN (SELECT taxpayer_tin FROM reference_taxpayer_sector)) AS unexamined,
            max(a.reference_year) AS year,
            coalesce(sum(a.total_1000_amd) FILTER (WHERE a.taxpayer_tin IN (SELECT taxpayer_tin FROM reference_taxpayer_name)), 0)
                / sum(a.total_1000_amd) AS named_share,
@@ -286,15 +290,16 @@ WITH annual AS (
     FROM annual a
 )
 SELECT * FROM (
-    SELECT 'reference_name_coverage', CASE WHEN named > 0 THEN 'OK' ELSE 'WARN' END,
+    SELECT 'reference_name_coverage', CASE WHEN unnamed = 0 THEN 'OK' ELSE 'WARN' END,
            named || ' taxpayers have an English and a Russian name: ' || round(100.0 * named / ranked, 1) || '% of the ' || ranked
-               || ' ranked taxpayers, paying ' || round(100 * named_share, 1) || '% of the ' || year || ' annual ranking'
+               || ' ranked taxpayers, paying ' || round(100 * named_share, 1) || '% of the ' || year || ' annual ranking; '
+               || unnamed || ' ranked taxpayers have no name row'
     FROM covered
     UNION ALL
-    SELECT 'reference_sector_coverage', CASE WHEN labelled > 0 THEN 'OK' ELSE 'WARN' END,
+    SELECT 'reference_sector_coverage', CASE WHEN unexamined = 0 THEN 'OK' ELSE 'WARN' END,
            labelled || ' taxpayers have a NACE section: ' || round(100.0 * labelled / ranked, 1) || '% of the ' || ranked
                || ' ranked taxpayers, paying ' || round(100 * labelled_share, 1) || '% of the ' || year || ' annual ranking; '
-               || unknown || ' more were examined and left unknown'
+               || unknown || ' more were examined and left unknown; ' || unexamined || ' ranked taxpayers have no sector row'
     FROM covered
 );
 

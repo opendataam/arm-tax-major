@@ -97,6 +97,34 @@ class RegisterTest(unittest.TestCase):
         record = register.lookup(client, "02251606")
         self.assertEqual((record["status"], record["listed_en"]), ("ambiguous", ""))
 
+    def ranking(self):
+        connection = duckdb.connect()
+        connection.execute("CREATE TABLE v_major_taxpayer_latest (taxpayer_tin VARCHAR, reference_year INTEGER, reference_month INTEGER, total_1000_amd DOUBLE)")
+        connection.execute("CREATE TABLE dim_taxpayer_name (taxpayer_tin VARCHAR, name_hy VARCHAR)")
+        connection.execute("""INSERT INTO v_major_taxpayer_latest VALUES
+            ('00000001', 2025, 12, 50), ('00000002', 2025, 12, 90), ('00000002', 2026, 9, 5), ('00000003', 2026, 9, 70),
+            ('00000004', 2024, 12, 999), ('00000005', 2026, 9, 80), ('00000005', 2019, 3, 1)""")
+        connection.execute("""INSERT INTO dim_taxpayer_name VALUES ('00000001', '«ՄԵԿ»'), ('00000002', '«ԵՐԿՈՒ»'), ('00000003', '«ԵՐԵՔ»'),
+            ('00000004', '«ՉՈՐՍ»'), ('00000005', '«ՀԻՆԳ»')""")
+        return connection
+
+    def test_selection_starts_with_the_annual_ranking(self):
+        connection = self.ranking()
+        # The annual ranking of the year by total, then the others by the latest period that lists them and the total there.
+        self.assertEqual(register.selected_tins(connection, 2025), ["00000002", "00000001", "00000005", "00000003", "00000004"])
+        self.assertEqual(register.selected_tins(connection, 2025, 2), ["00000002", "00000001"])
+        self.assertEqual(register.published_spellings(connection)["00000003"], ["«ԵՐԵՔ»"])
+
+    def test_register_site_is_asked_only_where_the_snapshot_cannot_answer(self):
+        snapshot = {"00000001": {"name_hy": "«ՄԵԿ»"}, "00000005": {"name_hy": "«ՀԻՆԳ»"}, "00000003": {"name_hy": "«ԱՅԼ ԱՆՈՒՆ»"}}
+        client = FakeRegister({}, {})
+        with mock.patch.object(register.duckdb, "connect", return_value=self.ranking()), mock.patch.object(register, "LIVE_TOP", 1), \
+                mock.patch.object(register, "read_cache", return_value={}), mock.patch.object(register, "read_snapshot", return_value=snapshot), \
+                mock.patch.object(register, "write_cache") as written:
+            register.fetch_names(2025, client=client)
+        # 00000002 leads the selection; 00000003 is held under a name SRC never published; 00000004 is not in the snapshot.
+        self.assertEqual(sorted(written.call_args.args[0]), ["00000002", "00000003", "00000004"])
+
     def test_lookup_skips_branches_and_institutions_of_the_company(self):
         unavailable = " (The company name is not available in the current language.)"
         client = FakeRegister(
@@ -211,9 +239,11 @@ class NameTest(unittest.TestCase):
 
     def test_snapshot_names_stand_in_only_for_a_tin_that_was_never_requested(self):
         taxpayer = {"tin": "02216066", "name_hy": "«ԳՐԱՆԴ ՏՈԲԱԿՈ»", "mining": False}
-        archived = {"register_id": "37340274", "name_en": '"GRAND TOBACCO"', "name_ru": '"ГРАНД ТОБАКО"', "snapshot_date": "2023-11-22"}
+        archived = {"register_id": "37340274", "name_hy": "«ԳՐԱՆԴ ՏՈԲԱԿՈ»", "legal_form_hy": "ՍՊԸ", "name_en": '"GRAND TOBACCO"',
+                    "name_ru": '"ГРАНД ТОБАКО"', "snapshot_date": "2023-11-22"}
         row = reference.official_row(taxpayer, None, archived)
-        self.assertEqual((row["name_en"], row["name_ru"], row["method"]), ("GRAND TOBACCO", "ГРАНД ТОБАКО", "official"))
+        self.assertEqual((row["name_en"], row["name_ru"], row["method"]), ("GRAND TOBACCO LLC", "ГРАНД ТОБАКО ООО", "official"))
+        self.assertEqual(reference.official_row(taxpayer, None, {**archived, "legal_form_hy": "ՀԿ"})["name_en"], "GRAND TOBACCO")
         self.assertEqual(row["source_url"], "https://e-register.moj.am/en/companies/37340274")
         self.assertIn("2023-11-22", row["note"])
         # The page read today prints no Russian name: the older record does not overrule it.
@@ -221,6 +251,36 @@ class NameTest(unittest.TestCase):
         self.assertIsNone(reference.official_row(taxpayer, fresh, archived))
         self.assertIsNone(reference.official_row(taxpayer, None, {**archived, "name_ru": "«ԳՐԱՆԴ ՏՈԲԱԿՈ»"}))
         self.assertIsNone(reference.official_row(taxpayer, None, {**archived, "register_id": ""}))
+
+    def test_snapshot_name_must_be_one_that_src_published(self):
+        archived = {"register_id": "1", "name_hy": "«ԻՆՏԵՐԱ ԳՐՈՒՊ»", "legal_form_hy": "ՍՊԸ", "name_en": '"INTERA GROUP"',
+                    "name_ru": '"ИНТЕРА ГРУП"', "snapshot_date": "2023-11-22"}
+        renamed = {"tin": "02854809", "name_hy": "«ՇԱՐՄԱԽ»", "mining": False, "spellings": ["«ՇԱՐՄԱԽ»", "ՇԱՐՄԱԽ ՍՊԸ"]}
+        self.assertIsNone(reference.official_row(renamed, None, archived))
+        earlier = {**renamed, "spellings": ["«ՇԱՐՄԱԽ»", "ԻՆՏԵՐԱ ԳՐՈՒՊ ՍՊԸ"]}
+        self.assertEqual(reference.official_row(earlier, None, archived)["name_en"], "INTERA GROUP LLC")
+        self.assertTrue(reference.same_armenian_name("«ԳՐԱՆԴ ՏՈԲԱԿՈ» ՍՊԸ", "գրանդ տոբակո"))
+        self.assertFalse(reference.same_armenian_name("", ""))
+
+    def test_legal_form_is_not_repeated(self):
+        self.assertEqual(reference.with_form("NAT FOOD", "LLC"), "NAT FOOD LLC")
+        self.assertEqual(reference.with_form("A.V.A.S. LLC", "LLC"), "A.V.A.S. LLC")
+        self.assertEqual(reference.with_form("ООО А.В.А.С.", "ООО"), "ООО А.В.А.С.")
+        self.assertEqual(reference.with_form("Z GROUP LIMITED LIABILITY COMPANY", "LLC"), "Z GROUP LIMITED LIABILITY COMPANY")
+        self.assertEqual(reference.with_form("AYB LEARNING HUB FOUNDATION", "Fund"), "AYB LEARNING HUB FOUNDATION")
+        self.assertEqual(reference.with_form("ФОНД ЦЕНТР НАУЧНЫХ ИННОВАЦИЙ", "Фонд"), "ФОНД ЦЕНТР НАУЧНЫХ ИННОВАЦИЙ")
+        self.assertEqual(reference.with_form("ГНО ЦЕНТР МОНИТОРИНГА", "ГНКО"), "ГНО ЦЕНТР МОНИТОРИНГА")
+        # The form of the owner inside the name is not the form of the company itself.
+        self.assertEqual(reference.with_form("AEG SERVICE OF GAZPROM ARMENIA CLOSED JOINT STOCK COMPANY", "LLC"),
+                         "AEG SERVICE OF GAZPROM ARMENIA CLOSED JOINT STOCK COMPANY LLC")
+        self.assertEqual(reference.with_form("Branch of Renco", ""), "Branch of Renco")
+
+    def test_a_russian_name_in_the_english_field_is_not_official(self):
+        taxpayer = {"tin": "01326176", "name_hy": "«ԱՐԲԱՏ ՎՈՒԴ»", "mining": False}
+        archived = {"register_id": "1", "name_hy": "«ԱՐԲԱՏ ՎՈՒԴ»", "legal_form_hy": "ՍՊԸ", "name_en": '"ARBAT ВООD"',
+                    "name_ru": '"АРБАТ ВУД"', "snapshot_date": "2023-11-22"}
+        self.assertIsNone(reference.official_row(taxpayer, None, archived))
+        self.assertEqual(reference.official_row(taxpayer, None, {**archived, "name_en": '"ARBAT WOOD"'})["name_en"], "ARBAT WOOD LLC")
 
 
 class SectorTest(unittest.TestCase):
@@ -385,8 +445,12 @@ class FileTest(unittest.TestCase):
         names_path, sectors_path = self.directory / "taxpayer_names.csv", self.directory / "taxpayer_sectors.csv"
         with mock.patch.object(reference, "NAMES_PATH", names_path), mock.patch.object(reference, "SECTORS_PATH", sectors_path), \
                 mock.patch.object(reference, "SECOND_PASS_PATH", self.directory / "second_pass.csv"), \
-                mock.patch.object(reference, "pilot_taxpayers", return_value=taxpayers), \
+                mock.patch.object(reference, "REVIEW_PATH", self.directory / "review_queue.csv"), \
+                mock.patch.object(reference, "SAMPLE_PATH", self.directory / "review_sample.csv"), \
+                mock.patch.object(reference, "UNCERTAIN_PATH", self.directory / "uncertain_rows.csv"), \
+                mock.patch.object(reference, "selected_taxpayers", return_value=taxpayers), \
                 mock.patch.object(reference.register, "read_cache", return_value=cache), \
+                mock.patch.object(reference.register, "read_snapshot", return_value={}), \
                 mock.patch.object(reference.licences, "read_cache", return_value=[]), \
                 mock.patch.object(reference.duckdb, "connect"):
             reference.update()
@@ -413,7 +477,9 @@ class FileTest(unittest.TestCase):
             ("01850138", "nace", "division"), ("01282006", "nace", "one_unknown"),
         ])
         self.assertEqual(rows[0]["second_pass"], "Mobile Center Art")
-
+        # The second pass is not asked for a name the register prints: an empty name is no disagreement.
+        silent = [{**second[1], "name_en": "", "name_ru": ""}]
+        self.assertEqual([row["field"] for row in reference.review_rows(names, sectors, silent)], ["nace"])
 
     def test_sample_is_the_top_and_a_fixed_random_draw(self):
         taxpayers = [{"tin": f"{index:08d}", "name_hy": f"Ա{index}"} for index in range(1, 301)]

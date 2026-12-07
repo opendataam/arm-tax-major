@@ -69,14 +69,14 @@ The second file is a later re-upload and is the preferred edition. No 2023 workb
 
 ## Registers behind the reference names and sectors
 
-These sources are not SRC publications. They back the generated reference data in `data/reference/` and were read only for the 300 pilot taxpayers.
+These sources are not SRC publications. They back the generated reference data in `data/reference/` and were read only for the 3,137 taxpayers of the major-taxpayer rankings.
 
 | source | read | gives | result |
 |---|---|---|---|
-| State Register of Legal Entities, <https://e-register.moj.am> | 6–7 December 2026, search by TIN | registered English and Russian names | 296 of 300 found; 123 with a name in both languages, 135 with an English name |
-| Snapshot of the same register from the `arm-eregister` project | records as of 22 November 2023 | names and the declared activity code | 291 of 300 present; 96 with a specific activity code, 195 with a placeholder |
-| Central Bank of Armenia, lists of licensed organisations, <https://www.cba.am/en> | 6 December 2026 | licence type and English name by TIN | 23 pilot taxpayers; names of 16 banks, the Russian ones from the archived list at `old.cba.am` |
+| State Register of Legal Entities, <https://e-register.moj.am> | 6–7 December 2026, search by TIN | registered English and Russian names | asked for 486 TINs — the 300 of the pilot and 186 that the snapshot could not answer: 430 found, 41 not found, 15 shared by several legal entities; 207 `official` names |
+| Snapshot of the same register from the `arm-eregister` project | records as of 22 November 2023 | names, legal form and the declared activity code | 2,978 of 3,137 present; 1,805 with a name in both languages, 1,168 with a specific activity code, 1,810 with a placeholder; 1,438 `official` names |
+| Central Bank of Armenia, lists of licensed organisations, <https://www.cba.am/en> | 6–7 December 2026 | licence type and English name by TIN | 47 ranked taxpayers; names of 16 banks, the Russian ones from the archived list at `old.cba.am` |
 
-The State Register allows every path in `robots.txt` and shows no CAPTCHA; its entries are public and each `official` name carries the address of its page in `source_url`. Three pilot TINs are not in the register (the Central Bank and two non-residents) and one is shared by two legal entities. The snapshot holds 2,978 of the 3,137 ranked TINs: 1,742 with names in both languages and 1,192 with a specific activity code.
+The State Register allows every path in `robots.txt` and shows no CAPTCHA; its entries are public and each `official` name carries the address of its page in `source_url`. The snapshot is three years older than the site: a name from it is used only when the snapshot's Armenian name is a spelling SRC published for that TIN, and English names typed in Cyrillic are left out. Of the 3,137 ranked TINs 159 are not in the snapshot; the site was asked for them.
 
 See the generated [complete source inventory](inventory.md) for every URL, title, period, edition, sheet count and cell count.
