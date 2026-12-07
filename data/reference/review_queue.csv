@@ -941,6 +941,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00082634,«ԲԵՅՍԻԿ ՔՈՐՓՈՐԵՅՇՆ»,nace,G 47,state_register,unknown,,one_unknown
 00083019,ՄԵԳՆԱ,nace,G 45,web_source,unknown,,one_unknown
 00084003,«ՄԼԼ ՄՈԹՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown
+00084235,«ՄՈՒՐԱՆ»,nace,G 45,web_source,unknown,,one_unknown
 00089186,«ԷՐԻԶ»,nace,C 10,state_register,unknown,,one_unknown
 00090674,ՖՅՈՒՉՐ ԿԱՊԻՏԱԼ ՄԱՐԿԵՏ,nace,K 66,licence_register,unknown,,one_unknown
 00091573,«Ի ԷՅ ԷՆԵՐՋԻ ԸԴՎԱՅԶՈՐԻ»,nace,M,model_knowledge,unknown,,one_unknown
@@ -961,7 +962,9 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00110152,«ՅՈՒՆԻՔ» ԽՈՐՀՐԴԱՏՎԱԿԱՆ ԽՈՒՄԲ,nace,M 74,state_register,M 70,low,division
 00111086,«ՀՈՄԲԵՅՍ»,nace,G 46,state_register,unknown,,one_unknown
 00112424,«ՕՐԴ ԴԵՎԵԼՈՓՄԵՆԹ»,nace,F 41,state_register,unknown,,one_unknown
+00112845,«ԱՐԱՍ ՖՈՒԴ»,nace,G 46,web_source,unknown,,one_unknown
 00113728,«ԿԻԵՎՅԱՆ ՌԵԶԻԴԵՆՍ»,nace,F 42,state_register,unknown,,one_unknown
+00113821,«ՄԱՔՍ ՖԻՇ»,nace,A,web_source,unknown,,one_unknown
 00118583,ԱԿՕՌ,nace,L 68,state_register,unknown,,one_unknown
 00118721,«ԱՏ-ՄԵՏԱԼՍ»,nace,B 07,mining_register,unknown,,one_unknown
 00120171,«ՍԹՈՆՍ»,nace,B 08,state_register,unknown,,one_unknown
@@ -1059,6 +1062,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00235593,«ԿԱՎԿԱԶՈՒՍ ԹՐԵՅԴԻՆԳ ԳՐՈՒՊ»,nace,G 46,state_register,unknown,,one_unknown
 00235654,«ՅՈՒՆԱՅԹԵԴ ՏԵԽՆԻԿԱԼ ՍԵՐՎԻՍ»,nace,S 95,state_register,unknown,,one_unknown
 00237023,«ՈՍԿԵ ԿԱԹ»,nace,C 10,state_register,unknown,,one_unknown
+00238146,ՌՄՍ ԳՐՈՒՊ,nace,G,web_source,unknown,,one_unknown
 00242701,«ԷՆԵՐՋԻ ՍՓՓԼԱՅ»,nace,G 46,state_register,unknown,,one_unknown
 00252265,«Վ.Վ. ԱՐՏ ԴԻԶԱՅՆ»,nace,unknown,unknown,M 74,medium,one_unknown
 00254399,«ՆԱԶԱՐՅԱՆ ՔՈՒԼԻՆԳ ՍԻՍԹԵՄՍ»,nace,C 28,web_source,unknown,,one_unknown
@@ -1071,14 +1075,17 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00401878,ԱՐՄԵՆՄՈՏՈՐ,nace,C,model_knowledge,unknown,,one_unknown
 00404508,«ՀԱՅԱՍՏԱՆ» ՄԱՐԶԱԿԱՆ,nace,S,state_register,R,low,different
 00410028,ՄԳ-47,nace,C,web_source,unknown,,one_unknown
+00410121,«ԳԻՆԱՓ»,nace,G,web_source,unknown,,one_unknown
 00422412,«ԱՆԱՍՆԱԲՈՒԺԱՍԱՆԻՏԱՐԻԱՅԻ ԵՎ ԲՈՒՍԱՍԱՆԻՏԱՐԻԱՅԻ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԻ ԿԵՆՏՐՈՆ»,nace,M 71,state_register,unknown,,one_unknown
 00437984,«ԿԱԳԵՎ»,nace,S 96,state_register,unknown,,one_unknown
 00439284,«ՖԻՆԻՏԱ»,nace,C,model_knowledge,unknown,,one_unknown
 00440583,«ՄԱՐՍԵՐԱԼ»,nace,G 46,web_source,F,low,different
+00442109,«ԳԵՊՈՏԱՆԻՔ»,nace,G 46,web_source,unknown,,one_unknown
 00446451,«ՄԱՐՇԱԼ ԼԵՆԴ»,nace,G 45,web_source,unknown,,one_unknown
 00449838,«ԴԵՖԱՆՍ ՀԱՈՒԶԻՆԳ ԻՆՎԵՍՏ»,nace,F 41,web_source,unknown,,one_unknown
 00450303,«ԷՔՍՏԵՐԻԵՐ ԳՐՈՒՊ»,nace,G,web_source,F,low,different
 00455659,«ԱՌԱՏ-ԱՎԻԱ»,nace,N 79,state_register,unknown,,one_unknown
+00456403,«ՌԱՖ-ՕՋԱԽ»,nace,H,web_source,unknown,,one_unknown
 00456619,«ՊԵՆՈՏԵՔՍ»,nace,G,web_source,unknown,,one_unknown
 00457276,ՔԵՅՐ ԲԻԼԴԻՆԳ ՍԵՐՎԻԶԻՍ,nace,F,state_register,unknown,,one_unknown
 00459428,«ՏԻԿՈ ՀՈԼԴԻՆԳ»,nace,G 46,state_register,unknown,,one_unknown
@@ -1155,6 +1162,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00801378,«ԱՎԱՆԻ ԱՂԻ ԿՈՄԲԻՆԱՏ»,nace,B,model_knowledge,unknown,,one_unknown
 00801721,«ՀՈՐԻԶՈՆ-95»,nace,F,model_knowledge,unknown,,one_unknown
 00803554,«ՔԱՆԱՔԵՌԻ ԿԱՐԻ ՖԱԲՐԻԿԱ»,nace,C 14,name_keyword,C 23,medium,division
+00808678,«ՄԱՐՄԱՐԻ ԱՇԽԱՐՀ»,nace,C 23,web_source,unknown,,one_unknown
 00812658,«ՖԻՐՄԱ Գ.Ա.Խ.»,nace,D 35,state_register,unknown,,one_unknown
 00835704,«ՎԱԼԵՆՍԻԱ» Հ/Ձ,nace,R,model_knowledge,unknown,,one_unknown
 00841568,«ՓԻՐԱԼՅԱՆ»,nace,C,web_source,unknown,,one_unknown
@@ -1169,6 +1177,8 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00855055,«ՄԱՌԱՆԻԿ»,nace,C,model_knowledge,unknown,,one_unknown
 00858578,«ԱՍԷԴԼ»,nace,G 46,web_source,unknown,,one_unknown
 00859794,«ԶԵԹ ԸՆԴ ԷՅ»,nace,G 47,web_source,unknown,,one_unknown
+00868357,ԷՖ ՆԵԹ,nace,J,web_source,unknown,,one_unknown
+00869573,«ԱՐԴԻՍ»,nace,G 46,web_source,unknown,,one_unknown
 00870494,«ԲԱԿՏԵԿ ԷԿՈ»,nace,B 07,mining_register,unknown,,one_unknown
 00873228,«ՖԼԵՇ ՄՈՏՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown
 00873966,«ՆԵՈՍԻՍՏԵՄ»,nace,G 47,state_register,unknown,,one_unknown
@@ -1180,6 +1190,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 00881878,«ՄԱՆԵ ԻՆՏԵՐԻԵՐ»,nace,F 42,state_register,unknown,,one_unknown
 00885234,«ՄՈԲԼԻՕՍ»,nace,J 61,state_register,unknown,,one_unknown
 00890028,«ԱԳՐՈՏԵԽ»,nace,G 47,state_register,unknown,,one_unknown
+00890774,«ՎԻՆՈ ՎԻՆՈ» ՍՊԸ,nace,G 46,web_source,unknown,,one_unknown
 00891295,«ԲԱՋՈ-17»,nace,L 68,state_register,unknown,,one_unknown
 00892143,«ԿՈՍՄԱ»,nace,C 10,state_register,unknown,,one_unknown
 00894242,«ԱԳԱԹ ԳՐՈՒՊ»,nace,G 47,web_source,unknown,,one_unknown
@@ -1252,6 +1263,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 01206786,«ՌԱՖԱՅԵԼ»,nace,G 47,state_register,unknown,,one_unknown
 01210095,«ԿՈՆՑԵՌՆ-ԷՆԵՐԳՈՄԱՇ»,nace,G 46,web_source,F,low,different
 01215786,«ԷՍԿՈՒԼԱՊ»,nace,C,model_knowledge,unknown,,one_unknown
+01217903,«ԿԱՊԱՆ-ԷՆԵՂԺԻ»,nace,D 35,web_source,unknown,,one_unknown
 01220854,«ԴԱՐՈՅՆՔ»,nace,C,model_knowledge,unknown,,one_unknown
 01222961,«ԳԵՎՄԻԿ»,nace,F 41,web_source,unknown,,one_unknown
 01224751,«ՍԵՅՍՄԻԿ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՏԱՐԱԾՔԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,nace,unknown,unknown,O 84,low,one_unknown
@@ -1370,6 +1382,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 01815551,«ՅՈՒՆԻՔՈՄՓ»,nace,G,model_knowledge,unknown,,one_unknown
 01817333,«ՌՈՒԲԵՆ ԵՎ ԵՂԲԱՅՐՆԵՐ»,nace,G 47,web_source,unknown,,one_unknown
 01818051,«ՖԱՐՄԱՏԵՔ»,nace,C,model_knowledge,unknown,,one_unknown
+01824466,«ԷՍԹԻՆԳ»,nace,G 46,web_source,unknown,,one_unknown
 01825631,«ԱՐՓԻՍՈԼԱՐ»,nace,M,state_register,unknown,,one_unknown
 01828115,«ՄԵՏԷՔՍԻՄ»,nace,G,model_knowledge,unknown,,one_unknown
 01829451,«ՓՐԻԹԻ ՈՒԵՅ»,nace,G 47,web_source,unknown,,one_unknown
@@ -1377,6 +1390,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 01831308,«ՌԱԶՄԱՎԱՐԱԿԱՆ ԶԱՐԳԱՑՄԱՆ ԳՈՐԾԱԿԱԼՈՒԹՅՈՒՆ»,nace,S,model_knowledge,unknown,,one_unknown
 01832069,«ԲԿՏՍ»,nace,G,model_knowledge,unknown,,one_unknown
 01833767,«ԲԻՈԿԱԹ»,nace,C,model_knowledge,unknown,,one_unknown
+01833791,«Վ-ՍԱՆԿ»,nace,G 47,web_source,unknown,,one_unknown
 01835256,«ՍԼԱՎ ՄՈԹՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown
 01836962,«ՎԱՆԴ-ՍԱ»,nace,G,web_source,unknown,,one_unknown
 01843373,«ԼԱՆԱՐ ՍԵՐՎԻՍ»,nace,J,model_knowledge,unknown,,one_unknown
@@ -1384,6 +1398,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 01849148,«ՓԻ-ՍԻ ԷԼԵԿՏՐՈՆԻԿՍ»,nace,G 46,state_register,unknown,,one_unknown
 02200951,«ՎԻԱՍՖԵՐ ՏԵԽՆՈՊԱՐԿ»,nace,unknown,unknown,J 62,medium,one_unknown
 02202097,«ՏԻՏԱՆ-93»,nace,K 66,web_source,unknown,,one_unknown
+02209604,ՌԵՄ ԳՐՈՒՊ,nace,F,web_source,unknown,,one_unknown
 02214904,«Ս.Պ.Ա.Ռ.»,nace,G 47,state_register,unknown,,one_unknown
 02232715,«ՍՆԱՌՏ»,nace,F,web_source,unknown,,one_unknown
 02233484,«ՄԻԿՄԵՏԱԼ»,nace,C,model_knowledge,unknown,,one_unknown
@@ -1392,6 +1407,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02237916,«ՆԱԿՕՅԼ»,nace,G,web_source,unknown,,one_unknown
 02239171,«ՄԵՀՐԱԲՅԱՆ ԵՎ ՈՐԴԻՆԵՐ»,nace,unknown,unknown,G 46,medium,one_unknown
 02242108,«ԷԼԲԱՏ»,nace,C,model_knowledge,unknown,,one_unknown
+02245671,«ՏԵՐՅԱՆ 5»,nace,L,web_source,unknown,,one_unknown
 02247256,«ՕԱԶԻՍ ԿՈՄՊՅՈՒՏԵՐ»,nace,G 47,model_knowledge,G 46,medium,division
 02248584,«ԹԵՈՖԱՐՄԱ»,nace,G,model_knowledge,unknown,,one_unknown
 02249286,«ՄԻԿԱՐ ՄՈԹՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown
@@ -1443,6 +1459,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02298409,«ԷՆԹԵՆԳԼԴ»,nace,J 62,state_register,unknown,,one_unknown
 02299186,«ՖԱՎՈՐԻՏՓԱՐՏՍ»,nace,G,state_register,unknown,,one_unknown
 02299633,«ԴԻՋԻՓՐՈՓԵՐԹԻ»,nace,L 68,state_register,unknown,,one_unknown
+02300242,«ՌԵԶՈՆ»,nace,G 47,web_source,unknown,,one_unknown
 02301365,ՄԱՅՆԵՔՍ,nace,G 46,state_register,unknown,,one_unknown
 02302392,«ՕՐԲԵԼԻ»,nace,F 41,state_register,unknown,,one_unknown
 02302634,«ԳԼՈԲԱԼ ՎԻՆՆԵՐՍ»,nace,H 49,state_register,unknown,,one_unknown
@@ -1467,9 +1484,11 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02550373,«ԱՐԱՐԱՏ ԻՆԿԱՍԱՑԻԱ»,nace,N,model_knowledge,unknown,,one_unknown
 02550991,ԿՐԹԱԿԱՆ ԾՐԱԳՐԵՐԻ ԿԵՆՏՐՈՆ ԾՐԱԳՐԻ ԻՐԱԿԱՆԱՑՄԱՆ ԳՐԱՍԵՆՅԱԿ ՊԵՏԱԿԱՆ,nace,O,model_knowledge,unknown,,one_unknown
 02553467,«ԿԵԼԼԻ ԵՎ ՎԻԼԻԱՄՍ»,nace,L,model_knowledge,unknown,,one_unknown
+02553922,«ՄՈՒՐԱԴ ՍԱՐ»,nace,C,web_source,unknown,,one_unknown
 02555635,«ՄԵԴԻՍԱՐ»,nace,G,model_knowledge,unknown,,one_unknown
 02556638,«ԻՆՔՈՐ»,nace,K 66,licence_register,unknown,,one_unknown
 02558239,«ՍՈՎՌԱՆՈ»,nace,G,model_knowledge,unknown,,one_unknown
+02558521,«ՍՈԳԼԱՍԻԵ-ԱՐՄԵՆԻԱ»,nace,F,web_source,unknown,,one_unknown
 02558849,«ՄԻՋՈՒԿԱՅԻՆ ԵՎ ՌԱԴԻԱՑԻՈՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ԳԻՏԱՏԵԽՆԻԿԱԿԱՆ ԿԵՆՏՐՈՆ»,nace,M,model_knowledge,unknown,,one_unknown
 02559042,ՀԱՅԱՍՏԱՆԻ ԵՐԻՏԱՍԱՐԴԱԿԱՆ ՀԻՄՆԱԴՐԱՄ,nace,S,model_knowledge,unknown,,one_unknown
 02561224,ՁԵՌՆԱՐԿՈՒԹՅՈՒՆՆԵՐԻ ԻՆԿՈՒԲԱՏՈՐ ՀԻՄՆԱԴՐԱՄ,nace,M,model_knowledge,unknown,,one_unknown
@@ -1482,6 +1501,8 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02569999,«ԱՐԻՆՏԵՐԼԵՎ»,nace,G,model_knowledge,unknown,,one_unknown
 02570592,«ԳՐԻԱՐ»,nace,F,model_knowledge,unknown,,one_unknown
 02571227,«ՄԹԴ»,nace,G,web_source,unknown,,one_unknown
+02572315,«ԱՐՄ ՊԼԱՍՏ»,nace,C 22,web_source,unknown,,one_unknown
+02573033,«ՊՈԼԻՏԱՆ»,nace,G 46,web_source,unknown,,one_unknown
 02573582,«ՖԻՏՆԵՍ ԳՐՈՒՊ»,nace,R,model_knowledge,unknown,,one_unknown
 02574731,«ՍԻ ՔՅՈՒ ՋԻ ԱՅ ՄԱ»,nace,J,model_knowledge,unknown,,one_unknown
 02579477,«ՄԱՅՔՐՈՍՈՖԹ ԱՐԷՅ»,nace,J,model_knowledge,unknown,,one_unknown
@@ -1494,6 +1515,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02588485,«ԱՅՅՈՒՆԵԹՎՈՐՔՍ»,nace,J,model_knowledge,unknown,,one_unknown
 02595628,«ՓԱՐԻԶՅԱՆ ՍՈՒՐՃ ՖԱԿՏՈՐԻ»,nace,G,state_register,C 10,medium,different
 02596972,«ԴԵԿՈՐՊՐՈՖ»,nace,C,web_source,unknown,,one_unknown
+02597503,«ՅՈՒՆԻՎԵՐՍԱԼ ՊՐՈՋԵՔՏ»,nace,G,web_source,unknown,,one_unknown
 02598437,«ԱՐՄԻՏ ԴԻՍՏՐԻԲՅՈՒՇՆ»,nace,G 46,state_register,unknown,,one_unknown
 02599139,«ՍԱԼՅՈՒՏ -ԱՎԻԱ»,nace,H 51,state_register,unknown,,one_unknown
 02599869,«ԻՆ-ՎԻ»,nace,C 32,state_register,unknown,,one_unknown
@@ -1651,6 +1673,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02825399,«ԹԻՄ»,nace,J 61,state_register,unknown,,one_unknown
 02825793,«ՀԻԴՐՈՕԴԵՐԵՎՈՒԹԱԲԱՆՈՒԹՅԱՆ ԵՎ ՄՈՆԻԹՈՐԻՆԳԻ ԿԵՆՏՐՈՆ»,nace,M 74,state_register,unknown,,one_unknown
 02827378,«ՉԱՅՆԱ ԱՐՄԵՆԻԱ ԷՆԺԻՆԵՐԻՆԳ»,nace,D 35,state_register,unknown,,one_unknown
+02829099,«ՄԱՎԵՆՏ ՖԱՍԱԴ ՍԻՍՏԵՄ»,nace,F 43,web_source,unknown,,one_unknown
 02832273,«ԱՈՒԴԻՈՍՈՖԹ»,nace,J 62,state_register,unknown,,one_unknown
 02833396,«ԲԻՄ ՀԵՏԱԶՈՏԱԿԱՆ ԵՎ ԶԱՐԳԱՑՄԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆ»,nace,J,state_register,M 72,medium,different
 02834811,«ՄԻՀՐԱՆՅԱՆ»,nace,R 93,state_register,unknown,,one_unknown
@@ -1662,6 +1685,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 02843769,«ՍՆՈՈՒՖՈԼ ԱՐՄԵՆԻԱ»,nace,J 62,state_register,unknown,,one_unknown
 02843897,«ԳՐԻԳ ԴԻՎԵԼՈՓՄԵՆԹ»,nace,M,state_register,unknown,,one_unknown
 02844806,«ԻԳՆԱՅԹ»,nace,G 46,state_register,unknown,,one_unknown
+02845628,«ԷՅ ԷՍ ԲԻ ՍԻ»,nace,G 47,web_source,unknown,,one_unknown
 02846612,ՄՈՒԼՏԻ ՏՐԱՆՍՊՈՐՏ,nace,I,state_register,H 49,medium,different
 02847967,«ԳԱԼԱՔՍԻՍ»,nace,J 62,state_register,unknown,,one_unknown
 02849267,«ԵՐԵՄՅԱՆ ՖԱՐՄ»,nace,A,model_knowledge,unknown,,one_unknown
@@ -1747,6 +1771,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 03517269,«ՍՕՍ-ՄԱՆԿԱԿԱՆ ԳՅՈՒՂԵՐ» ՀԱՅԿԱԿԱՆ ԲԱՐԵԳՈՐԾԱԿԱՆ ՀԻՄՆԱԴՐԱՄ,nace,Q 87,model_knowledge,Q 88,high,division
 03521619,«ՍԻԹԻ ԳԱԶ»,nace,G,model_knowledge,unknown,,one_unknown
 03523012,«ՄՈՒԼՏԻ ԳԱԶ»,nace,G,model_knowledge,unknown,,one_unknown
+03533151,«ԼԵՍՕՆԱ»,nace,G 46,web_source,unknown,,one_unknown
 03533212,«ՆԱԽՇԻՆ»,nace,F 42,state_register,F 41,low,division
 03535948,«ՋԻԱՐՓԻ ՍԻՍԹԵՄՍ»,nace,C 22,state_register,unknown,,one_unknown
 03536288,ԹՈՓ ՇԻՆՏԵԽ,nace,G,state_register,unknown,,one_unknown
@@ -1761,6 +1786,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 03546195,ՀՈՎԱՐՏ,nace,G 46,state_register,unknown,,one_unknown
 03546437,«ՍՈՖՅԱ ԿԱԹ»,nace,C 10,state_register,unknown,,one_unknown
 03548363,«ՖԵՆՍԻ ՋՈՒՎԵԼՐԻ»,nace,C,state_register,unknown,,one_unknown
+03548725,«ՆՆ ՀՈԼԴԻՆԳ»,nace,G 47,web_source,unknown,,one_unknown
 03549691,«ՍՄԱՐԹԱԳՐՈ»,nace,A 01,state_register,unknown,,one_unknown
 03549976,«ԱՐՄՏԵԽ»,nace,C 32,state_register,unknown,,one_unknown
 03550665,«ՄՈՒՇ 999»,nace,C 10,state_register,unknown,,one_unknown
@@ -1839,6 +1865,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 04447538,ԱԳՐՈ ՇԻՆ,nace,G,state_register,unknown,,one_unknown
 04449997,«ՄԱՅ ՔԱՌ ԻՄՊՈՐՏ»,nace,G 45,state_register,unknown,,one_unknown
 04715021,«ԽՃԱՔԱՐ-ՄՈՒՍԱ»,nace,G,state_register,unknown,,one_unknown
+04715615,«ՊՐՈՅԵԿՏ ԻՆՏԵՐ-ԻՆՎԵՍՏ»,nace,G 46,web_source,unknown,,one_unknown
 04719683,«ԱՐՓԻՆԵՏ»,nace,J,model_knowledge,unknown,,one_unknown
 04723096,«ԶԱՐԶԱՆԴ ՍԱՐՈՅԱՆ»,nace,G 46,state_register,unknown,,one_unknown
 04723354,«ՍԵՆԱՏՈՐ ՍՊՈՐՏ»,nace,R 93,state_register,unknown,,one_unknown
@@ -1997,6 +2024,7 @@ tin,name_hy,field,value,origin,second_pass,second_pass_confidence,kind
 08914368,«ԷԿՈ ԲԻԼԴԻՆԳ»,nace,F 41,state_register,unknown,,one_unknown
 08917779,«ՕՊՏԻՄՈՒՄ ԳՐՈՒՊ»,nace,J 62,state_register,unknown,,one_unknown
 09101042,«ՇՄՇ-23»,nace,F,model_knowledge,unknown,,one_unknown
+09104669,«ԷՎՐԻ ԴԵՅ»,nace,C,web_source,unknown,,one_unknown
 09200028,ԳՈՐԻՍԻ ԳԱՄՄԱ,nace,C,web_source,unknown,,one_unknown
 09200646,«ԱՌԱՆՑՔ»,nace,C,web_source,unknown,,one_unknown
 09209297,«ԱՐՊԱՆԻՎ»,nace,F,model_knowledge,unknown,,one_unknown
