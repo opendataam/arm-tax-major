@@ -96,19 +96,17 @@ rank,tin,name_hy,field,value,reason
 368,02542882,«ՌԻԽՏԵՐ-ԼԱՄԲՐՈՆ» Հ/Ձ,sector,S,low confidence (state_register): activity code 95.11.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section G (known: pharmaceutical wholesaler and pharmacy chain (Gedeon Richter joint venture))
 369,02881583,«ՄԵՏԱ-ԻՔՍ ՄԱՐԿԵՏՍ» փակ բաժնետիրական ընկերություն,name,Meta-X Markets | Мета-Икс Маркетс,spelling not confirmed: Meta-X assumed
 372,05304525,«ՄԱՌՆԻԿ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Marnik LLC Kotayk; spyur Marnik (Valio importer food trade) is in Yerevan not Kotayk so place does not match
-375,02245671,«ՏԵՐՅԱՆ 5»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+375,02245671,«ՏԵՐՅԱՆ 5»,sector,L,low confidence (web_source): ZoomInfo page for Teryan 5 LLC describes a mixed-use real estate development with apartments at 5 Teryan St Yerevan; matched on name and city only; read via search-index extract; 1 search
 376,03561154,«ՍՄԱՐԹ ՍԻԹԻ ԴԻՎԵԼՈՓԵՐ»,sector,L,low confidence (state_register): activity code 68.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (name: real estate developer)
-379,00449502,«ՄԱՐԻ ԵՎ ԳԵՎ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-380,02632439,«ԷՍԴԻԷՄ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-381,01266827,«ՊՐՈՄ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-382,00456403,«ՌԱՖ-ՕՋԱԽ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+379,00449502,«ՄԱՐԻ ԵՎ ԳԵՎ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched 'Mari and Gev LLC' spyur; only GEV AR LLC and MARI HOLDING LLC found (different names); no page about this company
+380,02632439,«ԷՍԴԻԷՄ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page for SDM LLC Yerevan: import and trade of aluminum foil and disinfectants and other disposable goods; matched on Latin name and Yerevan only (Armenian name not confirmed); read via search-index extract; page https://www.spyur.am/en/companies/sdm/34564; the match is not firm, so the page is not used"
+381,01266827,«ՊՐՈՄ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched PROM GROUP LLC; only PROM SINTEZ GROUP LLC and PROM EXPO LLC found (different names); no page about this company
+382,00456403,«ՌԱՖ-ՕՋԱԽ»,sector,H,low confidence (web_source): Spyur listing for RAF OJAKH LLC Yerevan: keywords international cargo transport and import of construction equipment; main activity debatable; read via search-index extract
 383,37472389,ՎԱՀԵ ԲԱԴԱԼՅԱՆ ՌՈՄԻԿԻ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
 384,40056264,ՎԻԳԵՆ ԲԱԴԱԼՅԱՆ ՌՈՄԻԿԻ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
-385,02573033,«ՊՈԼԻՏԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-388,00112845,«ԱՐԱՍ ՖՈՒԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 389,08220626,«ՎՈՐԼԴՔՈՒԱՆԹ ՌԻՍԸՐՉ (ԱՐՄԵՆԻԱ) ԷԼԵԼՍԻ» ԸՆԿԵՐՈՒԹՅԱՆ «ԱՐՄԵՆԻԱ» ՄԱՍՆԱՃՅՈՒՂ,sector,K,low confidence (model_knowledge): known: research office of a quantitative asset manager (WorldQuant)
 390,02565611,«ԱՎՏՈՀԱՈՒՍ»,name,Autohaus LLC | Автохаус ООО,spelling not confirmed: Autohaus or Avtohaus
-393,00113821,«ՄԱՔՍ ՖԻՇ»,sector,unknown,a weak hint of section G (name: fish products - trade presumed) that the second draft does not confirm; not checked on the web
+393,00113821,«ՄԱՔՍ ՖԻՇ»,sector,A,low confidence (web_source): Spyur lists MAX FISH Co.Ltd as fish breeding/fish farm; activity address in Ararat Marz (Sayat-Nova) not Yerevan so place match is weak; read via search-index extract
 395,09400653,ԿԱՊԱՆԻ «ՆՈՐՈԳՇԻՆ»,sector,F,low confidence (model_knowledge): name: repair and construction (norogshin)
 400,81176409,ԱՆԴՐԵՅ ՄԿՐՏՉՅԱՆ ՋԵՄԱԼԻ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
 401,05502622,ՄԵԾՆ ԷՐԻԿ,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Devex profile 'metsnerik' describes it as one of the largest construction companies in Armenia; office shown in Yerevan while input location is Shirak so match rests on distinctive name only; read via search-index extract; page https://www.devex.com/organizations/metsnerik-134750; the match is not firm, so the page is not used"
@@ -136,30 +134,22 @@ rank,tin,name_hy,field,value,reason
 439,00050561,«ՍՎ ԵՎ ԳԱ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched; only SV Technology and S-V Corner LLC found, different names, not evidence"
 445,04721401,«ՄԵԳԱՀՈՄ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name with Armavir; no Megahome found, only Megaoffice and Home Lassa which are different names"
 446,02636112,ԲԱԳՐԱՏ ԳՐՈՒՊ,sector,C,low confidence (web_source): GP Advisory 2025 audit client list names «ԲԱԳՐԱՏ ԳՐՈՒՊ» ՍՊԸ as brandy/cognac producer; exact Armenian name match but no place or TIN; read via search-index extract
-448,02555196,«ԳԱԼՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+448,02555196,«ԳԱԼՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Galo LLC Yerevan; only GALOPER LLC found (different name); no page about this company
 449,01815551,«ՅՈՒՆԻՔՈՄՓ»,sector,G,low confidence (model_knowledge): known: computer equipment supplier and system integrator
-450,01401456,«Հ.Ա.Ն.Ս.-ՖՈՒԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-453,02845628,«ԷՅ ԷՍ ԲԻ ՍԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+450,01401456,«Հ.Ա.Ն.Ս.-ՖՈՒԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched H.A.N.S.-Food LLC; only Spyur page of Nubarashen Cannery LLC with H.A.N.S.-FOOD as a keyword (https://www.spyur.am/en/companies/nubarashen-cannery/28993); not shown to be same company
 454,01824466,«ԷՍԹԻՆԳ»,name,Esting LLC | Эстинг ООО,spelling not confirmed: coined word
-454,01824466,«ԷՍԹԻՆԳ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-456,00089806,«ԼԻԱ-ԿԱՖ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-458,00890774,«ՎԻՆՈ ՎԻՆՈ» ՍՊԸ,sector,unknown,a weak hint of section G (name: wine - trade presumed) that the second draft does not confirm; not checked on the web
+456,00089806,«ԼԻԱ-ԿԱՖ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Lia-Kaf LLC; info-clipper shows only name and Komitas Ave address without activity; LIA-K GROUP LLC is a different company
 464,04719683,«ԱՐՓԻՆԵՏ»,sector,J,low confidence (model_knowledge): known: internet service provider
-465,02553922,«ՄՈՒՐԱԴ ՍԱՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 469,08287733,ՌԵԳՈՒԼՈՒՍ ԱԳՐՈ,sector,A,low confidence (model_knowledge): name: agro; the second draft agrees
 470,00457276,ՔԵՅՐ ԲԻԼԴԻՆԳ ՍԵՐՎԻԶԻՍ,sector,F,low confidence (state_register): activity code 41.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section N (name: building services (facility maintenance))
-472,03533151,«ԼԵՍՕՆԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-475,00410121,«ԳԻՆԱՓ»,sector,unknown,a weak hint of section G (known: alcoholic beverages trade (not certain)) that the second draft does not confirm; not checked on the web
+475,00410121,«ԳԻՆԱՓ»,sector,G,low confidence (web_source): Spyur lists GINAP LLC Yerevan (Sari Tagh): import of food additives and spices and disinfectants; sources differ on activity; read via search-index extract
 476,01002503,«ՎԱԼԱՆ ԳՐՈՒՊ»,sector,C,low confidence (model_knowledge): known: window and door profile manufacturer (former Valan Prof)
-480,03548725,«ՆՆ ՀՈԼԴԻՆԳ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-484,04715615,«ՊՐՈՅԵԿՏ ԻՆՏԵՐ-ԻՆՎԵՍՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 485,03535905,«ԳԱԶ ԴՅՈՒԹԻ»,name,Gas Duty LLC | Газ Дьюти ООО,spelling not confirmed: second word read as Duty
-485,03535905,«ԳԱԶ ԴՅՈՒԹԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-486,00808678,«ՄԱՐՄԱՐԻ ԱՇԽԱՐՀ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+485,03535905,«ԳԱԶ ԴՅՈՒԹԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Gas Duty LLC Kotayk; only other gas firms found (Gazprom Armenia branches Transgaz Multi Gas DAVS); no page about this company
 487,02242313,«ՆԱՐՊԼԱՍՏ»,sector,C 22,low confidence (model_knowledge): name: plastics; the second draft agrees
 489,02658292,«ԱՄ ԹՐԵՅԴԻՆԳ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
-492,01044276,«ՏՐԱՆՍՊՐՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-493,02903618,«ՔԱՐԱՎԱՆ-11»,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
+492,01044276,«ՏՐԱՆՍՊՐՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched TRANSPRO LLC Yerevan; only differently named transport firms found (Transimpex Protrans etc.); no page about this company
+493,02903618,«ՔԱՐԱՎԱՆ-11»,sector,unknown,not in the State Register snapshot; no other evidence found; web search: Searched CARAVAN-11 LLC; only CARAVAN RENT-A-CAR (https://www.spyur.am/en/companies/7316) found without the -11 or legal form; not shown to be same company
 496,01574905,«ՇՏԻԳԵՆ»,sector,D,low confidence (state_register): activity code 35.11.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (known: solar power systems supplier and installer (Shtigen))
 503,00905202,«ԼԻԴ ՄԵՉ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched LID MECH LLC Armenia; only a Spyur entry naming it as alternate name of SANTECH (Yerevan) without a stated activity
 505,01534225,«ԷՆԵՐԳԱՉԱՓ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Energachap CJSC Armenia; only a Spyur alphabetical list entry with no activity
@@ -191,11 +181,10 @@ rank,tin,name_hy,field,value,reason
 569,01539021,«ԿՈՆՍԷԼ»,name,Konsel LLC | Консел ООО,spelling not confirmed: Konsel or Consel
 569,01539021,«ԿՈՆՍԷԼ»,sector,G,low confidence (web_source): Spyur lists CONSEL LLC store-showroom Sayat-Nova Ave Yerevan under wiring equipment and tools trade (import and selling); ArchDaily shows a consulting firm of similar name which may differ; read via search-index extract
 574,00494425,«ՖԱՍԹ ՄԵԴԻԱ»,sector,J,low confidence (model_knowledge): known: media and broadcasting company (former Vivaro Media)
-577,08620193,«ԴԵՄԻ ՖԱՐՄ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-578,00460099,«ԱԷՍ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-580,00106955,ՖԱՆՏՈՄ ԳՐՈՒՊ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
-582,02300242,«ՌԵԶՈՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-584,02209604,ՌԵՄ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+577,08620193,«ԴԵՄԻ ՖԱՐՄ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur yellow pages list DEMI PHARM pharmaceuticals import company; no address so Gegharkunik place not confirmed; name match only; read via search-index extract; page https://www.spyur.am/en/yellow_pages/yp/alpha/1242/; the match is not firm, so the page is not used"
+578,00460099,«ԱԷՍ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Spyur page https://www.spyur.am/am/companies/aes-trade/33503 matches name and Yerevan Erebuni address but gives no activity description; Devex lists Smartline Profiles LLC (AES Trade LLC) only as a name variant.
+580,00106955,ՖԱՆՏՈՄ ԳՐՈՒՊ,sector,unknown,"not in the State Register snapshot; no other evidence found; web search: Searched Latin and Armenian name. Only FANTOM military clothing shop in Gyumri (different place, not LLC) and unrelated names found."
+584,02209604,ՌԵՄ ԳՐՈՒՊ,sector,F,low confidence (web_source): Spyur lists REM GROUP construction company (building construction) Frunzei St Shengavit Yerevan; legal form not shown. Matched by name and Yerevan only. read via search-index extract
 585,01227459,«ՌԵԴԻՆԵՏ»,sector,J,low confidence (model_knowledge): known: telecom equipment and network integrator
 587,02307611,«ՆԵՖՏՈԳԱԶ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
 588,02576074,«ՏԻԵՌԱՍ ԴԵ ԱՐՄԵՆԻԱ»,sector,A,low confidence (state_register): activity code 01.21.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section C (known: Karas wines producer with own vineyards)
@@ -277,18 +266,16 @@ rank,tin,name_hy,field,value,reason
 744,02550373,«ԱՐԱՐԱՏ ԻՆԿԱՍԱՑԻԱ»,sector,N,low confidence (model_knowledge): name: cash-in-transit collection
 745,00224126,Ա.Գ. ՀՈԼԴԻՆԳ,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched 'A.G. HOLDING LLC Yerevan'; only A.G. Borsa, AG Partner etc. found, not same"
 746,00258786,«ԳՈԳԱՆ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched 'Gogan Trade LLC Yerevan'; nothing found (Gorhak Trade is different)
-747,00009072,«ՌԻՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+747,00009072,«ՌԻՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Spyur RIO MAS (not operating) and RAO MARS are different names; RIO shopping centre (Tashir) not tied to this CJSC.
 749,00848215,«ԱՐՄ ՊԵՏՐՈԼ»,sector,G,low confidence (model_knowledge): name: petrol trade
 750,00846441,ՀԱՅԱՍՏԱՆԻ ՏԱՐԱԾՔԱՅԻՆ ԶԱՐԳԱՑՄԱՆ ՀԻՄՆԱԴՐԱՄ,sector,Q,low confidence (state_register): activity code 88.99.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section O (known: state fund for community infrastructure projects)
 751,02695622,«ՎԵՅԼԱՆԴ ԱՐՄԵՆԻԱ»,sector,G,low confidence (model_knowledge): known: former Epiroc Armenia; mining equipment sales and service
 753,01321638,ՎՏՊ ԹՐԵՅԴ,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
-754,02594058,«ՍՄԱՐՏ ՉՈՅՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-755,09104669,«ԷՎՐԻ ԴԵՅ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-757,02572315,«ԱՐՄ ՊԼԱՍՏ»,sector,unknown,a weak hint of section C (name: plast = plastic products) that the second draft does not confirm; not checked on the web
+754,02594058,«ՍՄԱՐՏ ՉՈՅՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Yandex Maps Smart Choice language centre has no legal form or TIN link; Spyur has only other Smart names. Not evidence.
+755,09104669,«ԷՎՐԻ ԴԵՅ»,sector,C,"low confidence (web_source): Spyur category listings name EVERY DAY CJSC as JUR.AM drinking water/soft drinks; no company page with address, so Yerevan not confirmed. read via search-index extract"
 760,00512534,ԻՏԱԼ ՍՈԼԱՐ,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
-761,02558521,«ՍՈԳԼԱՍԻԵ-ԱՐՄԵՆԻԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-763,01217903,«ԿԱՊԱՆ-ԷՆԵՂԺԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-767,00209785,«Ե.Դ.Է.»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+761,02558521,«ՍՈԳԼԱՍԻԵ-ԱՐՄԵՆԻԱ»,sector,F,"low confidence (web_source): Spyur: SOGLASIE-ARMENIA CJSC Yerevan founded 2001; keywords building construction, construction and mounting; section debatable (name suggests insurance). read via search-index extract"
+767,00209785,«Ե.Դ.Է.»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Only ED LM (not operating) and other different names on Spyur; no page for E.D.E.
 772,02826082,«ՎԱԳՆԵՐ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur entry names VAGNER as legal name behind Yerevan Mobile cell phone retailer with shops in Yerevan; match on name only; read via search-index extract; page https://www.spyur.am/ru/companies/39841; the match is not firm, so the page is not used"
 773,01200017,«ԼԻԼԻԹ-87»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin name; only a spyur alphabetical list entry LILIT-87 Co.Ltd with no activity
 775,01250759,«ՎԱԿ ՄԵՏԱԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page spyur.am/am/companies/vak-metal/45907 exists for VAK METAL LLC but search extract gave no activity
@@ -316,23 +303,19 @@ rank,tin,name_hy,field,value,reason
 821,06953754,Տ-ԷԼԵԿՏՐՈ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin name with Lori; no page about T-Electro found
 823,00855055,«ՄԱՌԱՆԻԿ»,sector,C,low confidence (model_knowledge): known: frozen food and meat products producer
 824,02504913,«ԵՐՔԱՂԼՈՒՅՍ»,sector,unknown,"a weak hint of section F (known: Yerevan street lighting operator; section uncertain) that the second draft does not confirm; web search: Searched Latin name; only a 2024 procurement notice by Yerqaghluys CJSC, Buzand 1/4 Yerevan, with no activity stated"
-825,00084235,«ՄՈՒՐԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 826,01548296,«ՌԱՖ-ՖԼՈՐ»,name,Raf-Flor LLC | Раф-Флор ООО,spelling not confirmed: Flor or Floor
-826,01548296,«ՌԱՖ-ՖԼՈՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-827,00869573,«ԱՐԴԻՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-830,02829099,«ՄԱՎԵՆՏ ՖԱՍԱԴ ՍԻՍՏԵՄ»,sector,unknown,a weak hint of section F (name: facade systems) that the second draft does not confirm; not checked on the web
-834,02874176,«ԲՐԻՔՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+826,01548296,«ՌԱՖ-ՖԼՈՐ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur message page names ՌԱՖ-ՖԼՈՐ as specialised floor-covering shop-salon; no address or legal form shown. Matched by name only. read via search-index extract; page https://www.spyur.am/am/company_free_message/26739/26739000002; the match is not firm, so the page is not used"
+834,02874176,«ԲՐԻՔՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Spyur page https://spyur.am/am/companies/60089 titled ԲՐԻՔՍ Tumanyan 40 Yerevan has food keywords but no legal form or activity statement; not matched.
 835,00093621,«ՋՐԱՌ»,sector,E,low confidence (model_knowledge): known: state water intake company for irrigation
-838,02828578,«ԱՅԱՅՍՊԵՍ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-842,02524256,«ԱՐՏԷՔՍԻՄ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-844,02695047,«ԿՌՈՒՏՈՅ ՕԿԵՌ ԱՄ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-848,02597503,«ՅՈՒՆԻՎԵՐՍԱԼ ՊՐՈՋԵՔՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-849,00400497,«ՆԱՐԵԿ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+838,02828578,«ԱՅԱՅՍՊԵՍ ԳՐՈՒՊ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Only ISP GROUP, ԱՅ ԳՐՈՒՊ and other different names found."
+842,02524256,«ԱՐՏԷՔՍԻՄ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Only METEXIM, ARTEX ARMENIA and other different names found."
+844,02695047,«ԿՌՈՒՏՈՅ ՕԿԵՌ ԱՄ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur listing with keywords KRUTOY OKER AM, Shengavit Yerevan, import of sunflower seeds, updated 2019; no legal form shown. Matched by name only. read via search-index extract; page https://spyur.am/am/companies/45025; the match is not firm, so the page is not used"
+848,02597503,«ՅՈՒՆԻՎԵՐՍԱԼ ՊՐՈՋԵՔՏ»,sector,G,low confidence (web_source): job.am employer page for ՅՈՒՆԻՎԵՐՍԱԼ ՊՐՈՋԵՔՏ ՍՊԸ Yerevan (Arin-Berd; e-register confirms LLC); retailer of imported household goods; Spyur lists it under shopping centres. read via search-index extract
+849,00400497,«ՆԱՐԵԿ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur: Narek LLC Yerevan Komitasi Ave Arabkir, interior design firm founded 1993. Common name; matched by name, LLC and Yerevan only. read via search-index extract; page https://www.spyur.am/en/companies/narek/1972; the match is not firm, so the page is not used"
 850,00442109,«ԳԵՊՈՏԱՆԻՔ»,name,Gepotanik LLC | Гепотаник ООО,spelling not confirmed: coined word with unknown Latin spelling
-850,00442109,«ԳԵՊՈՏԱՆԻՔ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-851,00437976,«ՍՊԻՐԻՏ ՄԱՐԿԵՏ»,sector,unknown,a weak hint of section G (name: spirits market) that the second draft does not confirm; not checked on the web
-852,02854809,«ՇԱՐՄԱԽ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-853,03523228,ԿՎԱԴՐԱՏ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+851,00437976,«ՍՊԻՐԻՏ ՄԱՐԿԵՏ»,sector,unknown,a weak hint of section G (name: spirits market) that the second draft does not confirm; web search: Searched Latin and Armenian name. Spyur alphabetical list only names SPIRIT MARKET LLC without activity or address.
+852,02854809,«ՇԱՐՄԱԽ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian name. Nothing for SHARMAKH; only SHARPLINE, SH LLC and unrelated names."
+853,03523228,ԿՎԱԴՐԱՏ,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian names with Kotayk; only unrelated Kotayk pages found (Kotayk Brewery, FC Kotayk); no Kvadrat page."
 855,04110915,«ԹՈՓ-ՏԵԽ»,name,Top-Tech LLC | Топ-Тех ООО,spelling not confirmed: Top-Tech or Top-Tekh
 855,04110915,«ԹՈՓ-ՏԵԽ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Armenian+Latin name; only TOP-TEX LLC (floor coverings) found, different name, not evidence."
 856,00650292,«ԻՄՄՈՒՆՈՖԱՐՄ»,name,Immunofarm LLC | Иммунофарм ООО,spelling not confirmed: Immunofarm or Immunopharm
@@ -363,24 +346,23 @@ rank,tin,name_hy,field,value,reason
 900,00256026,«ՍԻՄՓԼ ԴԻԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched; no Simple Deal page found.
 901,00486633,«ԱՅՍ ՖԻՇ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur alphabetical list shows ICE FISH seafood shop; name match only, legal form not shown; read via search-index extract; page https://www.spyur.am/en/yellow_pages-2/alpha/I; the match is not firm, so the page is not used"
 902,00882425,ԱՄԵՐԻՔԱՆ ԳԼՈԲԱԼ ԳՐՈՒՓ,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur directory entries for American Global Group as international freight forwarder; name match only; read via search-index extract; page https://www.spyur.am/en/companies/30759; the match is not firm, so the page is not used"
-906,03029445,ՊԱՐԿ-ԳԱԶ,sector,unknown,a weak hint of section G (name: gas (filling station)) that the second draft does not confirm; not checked on the web
-909,05016168,«ԿԱՏՐԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-911,00916706,«ՄՅՈՒԶԻՔ ՀՈԼԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+906,03029445,ՊԱՐԿ-ԳԱԶ,sector,unknown,"a weak hint of section G (name: gas (filling station)) that the second draft does not confirm; web search: Searched Latin and Armenian names with Lori; no PARK-GAS page; only similar names (Pharos-Gaz Yerevan, Premium Gas) which are not evidence."
+909,05016168,«ԿԱՏՐԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian names with Aragatsotn; a spyur Katran-related page was in Kasakh Kotayk (different place) so not matched.
+911,00916706,«ՄՅՈՒԶԻՔ ՀՈԼԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched both names; only other music-hall venues and Music Store Armenia found; none identified as Music Hall LLC.
 913,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,name,Farm Nairi LLC | Фарм Наири ООО,spelling not confirmed: Farm or Pharm
-913,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-914,00868357,ԷՖ ՆԵԹ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+913,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page 55062 has keywords FARM NAIRI but snippet shows no activity or legal form; page refused fetch (403) so not used; second search found only other pharmacies.
+914,00868357,ԷՖ ՆԵԹ,sector,J,low confidence (web_source): Spyur lists F NET TELECOM (Fnet Telecom) Yerevan: internet TV and video surveillance provider; RIPE lists Fnet LLC at the same address Zavaryan 57/4; match rests on name and place; read via search-index extract.
 916,01000327,ՏԵՔՍՈՒՈՐԼԴ,name,Texworld LLC | Тексуорлд ООО,spelling not confirmed: Texworld or Tex World
-916,01000327,ՏԵՔՍՈՒՈՐԼԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+916,01000327,ՏԵՔՍՈՒՈՐԼԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page uniform/7220 mentions TEXWORLD only as a parenthetical alias of UNIFORM (shop Yerevan production Armavir); not clearly the same company so not used; fetch refused 403.
 917,01328645,«ՄՈՒԼՏԻԱԳՐՈ»,sector,G,low confidence (state_register): activity code 47.21.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section A (known: agricultural unit of Multi Group)
-918,02643141,ԹՐԵՅԴ ԷՔՍՊՈՐՏ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-920,01235765,«ՈՍԿԵ ԳԱԳԱԹ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-921,00536083,«ԷՖ ԹԻ ԼԻՄԻԹԻԴ»,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
+918,02643141,ԹՐԵՅԴ ԷՔՍՊՈՐՏ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian names; no Trade Export CJSC page found; only other companies (Qimimpex Armtorg Arev Treyd).
+920,01235765,«ՈՍԿԵ ԳԱԳԱԹ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched both names; only Voske Gavat restaurant complex and Voske Artsiv LLC and Voske Aga found; different names so not evidence.
+921,00536083,«ԷՖ ԹԻ ԼԻՄԻԹԻԴ»,sector,unknown,not in the State Register snapshot; no other evidence found; web search: Searched Latin and Armenian names; only FT COURIER (Aramex Armenia) found which has a different name so not evidence.
 922,00870494,«ԲԱԿՏԵԿ ԷԿՈ»,name,Baktek Eco LLC | Бактек Эко ООО,spelling not confirmed: Baktek or Bactec
-923,02207548,ԱՐՏԱԴՐԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿՈՄՊԼԵԿՏԱՎՈՐՈՒՄ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+923,02207548,ԱՐՏԱԴՐԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿՈՄՊԼԵԿՏԱՎՈՐՈՒՄ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin name; no company page with this name; only unrelated equipment firms (Simartek Euroterm Energomash).
 924,02231273,«ԲՐԵՆԴԼԻԴԵՐ» Հ/Ձ,name,Brandleader LLC | Брендлидер ООО,joint venture; spelling not confirmed: Brandleader or Brand Leader
-924,02231273,«ԲՐԵՆԴԼԻԴԵՐ» Հ/Ձ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-928,00927555,«ԳԼՈԲԱԼ ԻՆՎԵՍԹ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-929,01833791,«Վ-ՍԱՆԿ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+924,02231273,«ԲՐԵՆԴԼԻԴԵՐ» Հ/Ձ,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page with slug brandleader reported as food import and sugar trade; matched on name only; place and legal form not confirmed; fetch refused 403; read via search-index extract; page https://spyur.am/brandleader; the match is not firm, so the page is not used"
+928,00927555,«ԳԼՈԲԱԼ ԻՆՎԵՍԹ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page global-invest/42525 exists with keyword GLOBAL INVEST but snippet shows no activity address or legal form; fetch refused 403.
 930,04427471,«ՄԱՐԿՈ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched MARCO LLC Armenia spyur. Found only MARCO GROUP (furniture, spyur 33947) with no legal form match; common name so not evidence."
 933,02912557,«ՕՋԱԽ ԱԳՐՈ»,sector,unknown,"not in the State Register snapshot; no other evidence found; web search: Spyur lists OJAX AGRO as trader of concentrated livestock/poultry feed; spelling variant of the name only; read via search-index extract. URL mapping among results not confirmed; page https://www.spyur.am/en/companies/38061; the match is not firm, so the page is not used"
 935,04440451,ԱՐՍԻՄ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched ARSIM GROUP LLC Armenia. No listing found.
@@ -404,19 +386,18 @@ rank,tin,name_hy,field,value,reason
 978,01319344,«ԱՐՄ ՄԵՏԱԼ ՍԵՐՎԻՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched ARM METAL SERVICE LLC Yerevan. Only generic metal directories; no listing.
 980,02810309,ՍՈԼԱՐԱ,sector,G,low confidence (state_register): activity code 45.11.2 declared in the State Register (snapshot of 2023-11-22); the model draft points to section C (known: believed solar panel manufacturer)
 981,01330148,«ԷԴՈ-ՍԱՐՈՒԽ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
-983,06947049,«ՍՊԵՑՄԱՇ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-984,00019746,ՍՈՖԱԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-985,00238146,ՌՄՍ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+983,06947049,«ՍՊԵՑՄԱՇ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur SPECMASH page 31984 (spyur.am/en/companies/specmash/31984) gives activity address in Armavir Marz not Lori so place not consistent; devex Specmash LLC also no place; not used.
+984,00019746,ՍՈՖԱԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur page spyur.am/sofad lists SOFAD for sanitary-hygienic products in Yerevan Ajapnyak but legal form not shown and trade vs manufacture unclear; fetch refused 403.
 988,03536288,ԹՈՓ ՇԻՆՏԵԽ,sector,G,low confidence (state_register): activity code 46.12.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (name: Shintech (construction technology))
 990,01503576,ՄԱՏԵՆԱԴԱՐԱՆ ՄԵՍՐՈՊ ՄԱՇՏՈՑԻ ԱՆՎԱՆ ՀԻՆ ՁԵՌԱԳՐԵՐԻ ԳԻՏԱՀԵՏԱԶՈՏԱԿԱՆ ԻՆՍՏԻՏՈՒՏ ՀԻՄՆԱԴՐԱՄ,sector,J,low confidence (state_register): activity code 58.19.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section M (known: manuscript research institute and museum)
-992,00441458,ԿԱՐԴԻՆԱԼ ԻՆԹԵՐՆԵՅՇՆԼ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-993,00045967,«ՌՈՄԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-995,00260081,«ՍԻՐՈՒՇՈ ՓՐՈԴԱՔՇՆ»,sector,unknown,a weak hint of section J (known: production company of singer Sirusho) that the second draft does not confirm; not checked on the web
-996,00433589,ԼԻԼԱՆԱՐՄ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+992,00441458,ԿԱՐԴԻՆԱԼ ԻՆԹԵՐՆԵՅՇՆԼ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Only a spyur contact-form page names this company with no activity or address; other results were different companies (Cardimpex).
+993,00045967,«ՌՈՄԱ»,sector,unknown,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur lists ROMA LLC Yerevan founded 1997: import and sale of blood-test reagents; matched on name legal form and place but name is common; read via search-index extract; page https://www.spyur.am/en/companies/roma/2279; the match is not firm, so the page is not used"
+995,00260081,«ՍԻՐՈՒՇՈ ՓՐՈԴԱՔՇՆ»,sector,unknown,a weak hint of section J (known: production company of singer Sirusho) that the second draft does not confirm; web search: Searched Latin and Armenian names; only pages about the singer Sirusho and unrelated companies; no company page.
+996,00433589,ԼԻԼԱՆԱՐՄ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Only spyur contact-form pages naming LILANARM (id 59930) with no activity or address; no company profile found.
 997,01807983,ԱԳԱԹ-777,sector,F,low confidence (model_knowledge): known: road construction contractor
 999,00156168,ՉԱՓՈՒՄՆԵՐԻ ԱԶԳԱՅԻՆ ԻՆՍՏԻՏՈՒՏ,sector,N,low confidence (state_register): activity code 81.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section M (name: national metrology institute)
 1000,04214892,ՄՈՍԷՍՔՈ,name,Mosesco LLC | Мосэско ООО,spelling not confirmed: Mosesco or MosEsCo
-1000,04214892,ՄՈՍԷՍՔՈ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+1000,04214892,ՄՈՍԷՍՔՈ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Latin and Armenian names with Ararat; no Mosesco page; only similar names (Mossi Kosmo Mostovik) which are not evidence.
 1001,02915547,«ՍԻՓԻԷՍ ՋԵՆԵՐԱԼ»,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web
 1004,00117212,«ԱՐՏՔՈՄՓԱՆԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 1005,01332007,«ՇԻՇԱ ՈՒՈՐԼԴ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)

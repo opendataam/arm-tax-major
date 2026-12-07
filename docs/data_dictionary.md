@@ -942,7 +942,7 @@ Registry lists with trilingual family names and the title of the source list, wh
 | `period_start` | DATE |  |
 | `period_end` | DATE |  |
 
-### `v_sector_tax_mix_check` (view, 12 rows)
+### `v_sector_tax_mix_check` (view, 13 rows)
 
 Sector labels that look odd against the tax mix of the latest annual ranking. A cross-check for reviewers only: the tax mix is never the basis of a label.
 
