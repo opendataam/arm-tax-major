@@ -1,6 +1,6 @@
 VENV ?= .venv
-VENV_PY = $(firstword $(wildcard $(VENV)/bin/python $(VENV)/Scripts/python.exe))
-PY ?= $(if $(VENV_PY),$(VENV_PY),python3)
+VENV_PY = $(VENV)/$(if $(filter Windows_NT,$(OS)),Scripts/python.exe,bin/python)
+PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_tax_major
 

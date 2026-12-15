@@ -1,4 +1,3 @@
-import json
 import logging
 from collections import defaultdict
 from itertools import islice
@@ -7,6 +6,7 @@ import duckdb
 
 from . import config, reference
 from .address_translation import translate_address
+from .karg import database_record, merged_nace_codes
 from .parsers import parse_sheet
 from .parsers.common import FAMILY_NAMES, MAJOR_METRICS, UNITS
 from .translations import localize, translated, translation_map
@@ -183,28 +183,8 @@ def load_enrichment(connection) -> None:
     industries = []
     nace = {}
     for record in records:
-        codes = record.get("nace_codes") or ([record["nace_code"]] if record.get("nace_code") else [])
-        source_records.append({
-            "taxpayer_tin": record["taxpayer_tin"],
-            "name_hy": record.get("name_hy"),
-            "name_en": record.get("name_en"),
-            "name_ru": record.get("name_ru"),
-            "nace_code": record.get("nace_code"),
-            "nace_name_hy": record.get("nace_name_hy"),
-            "nace_name_en": record.get("nace_name_en"),
-            "nace_name_ru": record.get("nace_name_ru"),
-            "nace_codes_json": json.dumps(codes, ensure_ascii=False),
-            "source_url_hy": record.get("source_url_hy"),
-            "nace_hy_source_url": record.get("nace_hy_source_url"),
-            "source_url_en": record.get("source_url_en"),
-            "source_url_ru": record.get("source_url_ru"),
-            "fetched_at": record["fetched_at"],
-            "hy_sha256": record.get("hy_sha256"),
-            "en_sha256": record.get("en_sha256"),
-            "ru_sha256": record.get("ru_sha256"),
-            "status": record["status"],
-            "errors_json": json.dumps(record.get("errors") or {}, ensure_ascii=False),
-        })
+        codes = merged_nace_codes(record)
+        source_records.append(database_record(record))
         for code in codes:
             if code not in nace:
                 nace[code] = {
@@ -281,7 +261,11 @@ def print_qc() -> None:
         raise FileNotFoundError("Build the database first")
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
     rows = connection.execute("SELECT check_name, status, details FROM qc_summary ORDER BY check_name").fetchall()
+    from .karg import catalog_issues
+    issues = catalog_issues(connection)
     connection.close()
+    rows.append(("karg_catalog_sync", "ERROR" if issues else "OK", "; ".join(issues) or "JSON catalogue and DuckDB rows match"))
+    rows.sort()
     for name, status, details in rows:
         print(f"{status:5} {name:28} {details}")
     if any(status == "ERROR" for _, status, _ in rows):

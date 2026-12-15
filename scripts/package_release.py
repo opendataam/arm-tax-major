@@ -3,6 +3,8 @@ import subprocess
 import zipfile
 from pathlib import Path
 
+from arm_tax_major.karg import validate_database
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 RELEASE = DATA / "release"
@@ -47,6 +49,7 @@ def package_raw() -> None:
 def main() -> None:
     if not DATABASE.exists():
         raise FileNotFoundError(DATABASE)
+    validate_database(DATABASE)
     RELEASE.mkdir(parents=True, exist_ok=True)
     compress_database()
     package_raw()
