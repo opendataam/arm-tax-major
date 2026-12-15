@@ -1,3 +1,4 @@
+import json
 import logging
 from collections import defaultdict
 from itertools import islice
@@ -141,6 +142,87 @@ def process_file(connection, file: dict, translations, locations: dict) -> None:
             }])
 
 
+def load_enrichment(connection) -> None:
+    records = read_json(config.CATALOG_DIR / "karg_companies.json", [])
+    if not records:
+        return
+    source_records = []
+    industries = []
+    nace = {}
+    for record in records:
+        codes = record.get("nace_codes") or ([record["nace_code"]] if record.get("nace_code") else [])
+        source_records.append({
+            "taxpayer_tin": record["taxpayer_tin"],
+            "name_hy": record.get("name_hy"),
+            "name_en": record.get("name_en"),
+            "name_ru": record.get("name_ru"),
+            "nace_code": record.get("nace_code"),
+            "nace_name_hy": record.get("nace_name_hy"),
+            "nace_name_en": record.get("nace_name_en"),
+            "nace_name_ru": record.get("nace_name_ru"),
+            "nace_codes_json": json.dumps(codes, ensure_ascii=False),
+            "source_url_hy": record.get("source_url_hy"),
+            "nace_hy_source_url": record.get("nace_hy_source_url"),
+            "source_url_en": record.get("source_url_en"),
+            "source_url_ru": record.get("source_url_ru"),
+            "fetched_at": record["fetched_at"],
+            "hy_sha256": record.get("hy_sha256"),
+            "en_sha256": record.get("en_sha256"),
+            "ru_sha256": record.get("ru_sha256"),
+            "status": record["status"],
+            "errors_json": json.dumps(record.get("errors") or {}, ensure_ascii=False),
+        })
+        for code in codes:
+            if code not in nace:
+                nace[code] = {
+                    "nace_code": code,
+                    "section_code": code[0],
+                    "name_hy": record.get("nace_name_hy"),
+                    "name_en": record.get("nace_name_en"),
+                    "name_ru": record.get("nace_name_ru"),
+                }
+            else:
+                for lang in ("hy", "en", "ru"):
+                    if not nace[code][f"name_{lang}"] and record.get(f"nace_name_{lang}"):
+                        nace[code][f"name_{lang}"] = record[f"nace_name_{lang}"]
+            industries.append({
+                "taxpayer_tin": record["taxpayer_tin"],
+                "nace_code": code,
+                "is_primary": code == record.get("nace_code"),
+                "source_url": record.get("source_url_en") or record.get("source_url_ru") or record.get("source_url_hy"),
+            })
+    insert(connection, "karg_company", source_records)
+    insert(connection, "dim_nace", nace.values())
+    insert(connection, "taxpayer_industry", industries)
+    connection.execute("""
+        WITH mentions AS (
+            SELECT taxpayer_tin, taxpayer_name_hy, reference_year, reference_month, file_id, sheet_index, row_num FROM list_entry
+            UNION ALL
+            SELECT taxpayer_tin, taxpayer_name_hy, reference_year, NULL, file_id, sheet_index, 0 FROM mining_report
+            UNION ALL
+            SELECT taxpayer_tin, taxpayer_name_hy, reference_year, NULL, file_id, sheet_index, row_num FROM mining_export
+            UNION ALL
+            SELECT taxpayer_tin, taxpayer_name_hy, reference_year, NULL, file_id, sheet_index, row_num FROM inspection_event
+        ), canonical AS (
+            SELECT *, row_number() OVER (
+                PARTITION BY taxpayer_tin
+                ORDER BY coalesce(reference_year, 0) DESC, coalesce(reference_month, 0) DESC,
+                         file_id DESC, sheet_index DESC, row_num DESC
+            ) AS preference
+            FROM mentions
+        )
+        INSERT INTO dim_taxpayer
+        SELECT c.taxpayer_tin, c.taxpayer_name_hy, k.name_en, k.name_ru, k.nace_code,
+               CASE WHEN k.taxpayer_tin IS NULL THEN 'deferred' ELSE k.status END,
+               CASE WHEN k.taxpayer_tin IS NULL THEN NULL ELSE 'karg.am' END,
+               k.source_url_en, k.fetched_at
+        FROM canonical c
+        LEFT JOIN karg_company k USING (taxpayer_tin)
+        WHERE c.preference = 1
+    """)
+    log.info("Loaded %d Karg company records and %d NACE codes", len(source_records), len(nace))
+
+
 def build() -> None:
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     temporary = config.DATA_DIR / "arm_tax_major.building.duckdb"
@@ -167,6 +249,7 @@ def build() -> None:
              "reviewed": boolean(record.get("reviewed"))}
             for source_text, record in sorted(translations.items())
         ])
+        load_enrichment(connection)
         connection.execute((config.SQL_DIR / "views.sql").read_text(encoding="utf-8"))
         connection.execute((config.SQL_DIR / "qc.sql").read_text(encoding="utf-8"))
         counts = dict(connection.execute("SELECT check_name, details FROM qc_summary").fetchall())

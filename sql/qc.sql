@@ -121,3 +121,47 @@ INSERT INTO qc_summary
 SELECT 'export_country_split', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
        count(*) || ' unsplit Netherlands/China source artifacts'
 FROM mining_export_country WHERE country_hy = 'Նիդերլանդներ Չինաստան';
+
+INSERT INTO qc_summary
+WITH expected AS (
+    SELECT DISTINCT taxpayer_tin FROM list_entry
+    UNION SELECT DISTINCT taxpayer_tin FROM mining_report
+    UNION SELECT DISTINCT taxpayer_tin FROM mining_export
+    UNION SELECT DISTINCT taxpayer_tin FROM inspection_event
+)
+SELECT 'taxpayer_dimension', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' taxpayers missing from dim_taxpayer'
+FROM expected WHERE taxpayer_tin NOT IN (SELECT taxpayer_tin FROM dim_taxpayer);
+
+INSERT INTO qc_summary
+SELECT 'karg_fetch_errors', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' Karg records with partial/error status'
+FROM karg_company WHERE status IN ('partial', 'error');
+
+INSERT INTO qc_summary
+SELECT 'major_name_enrichment', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(DISTINCT e.taxpayer_tin) || ' major-taxpayer TINs missing EN or RU names'
+FROM list_entry e
+LEFT JOIN dim_taxpayer t USING (taxpayer_tin)
+WHERE e.family = 'major_taxpayers' AND (t.name_en IS NULL OR t.name_ru IS NULL);
+
+INSERT INTO qc_summary
+SELECT 'major_nace_coverage', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(DISTINCT e.taxpayer_tin) || ' major-taxpayer TINs missing primary NACE'
+FROM list_entry e
+LEFT JOIN dim_taxpayer t USING (taxpayer_tin)
+WHERE e.family = 'major_taxpayers' AND t.nace_code IS NULL;
+
+INSERT INTO qc_summary
+SELECT 'nace_referential_integrity', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' taxpayer_industry rows without a dim_nace code'
+FROM taxpayer_industry i LEFT JOIN dim_nace n USING (nace_code) WHERE n.nace_code IS NULL;
+
+INSERT INTO qc_summary
+SELECT 'nace_label_coverage', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) || ' NACE codes missing a trilingual label'
+FROM dim_nace WHERE name_hy IS NULL OR name_en IS NULL OR name_ru IS NULL;
+
+INSERT INTO qc_summary
+SELECT 'deferred_taxpayers', 'OK', count(*) || ' non-major taxpayers intentionally left for a later full-registry enrichment'
+FROM dim_taxpayer WHERE enrichment_status = 'deferred';

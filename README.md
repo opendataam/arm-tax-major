@@ -11,16 +11,17 @@ The snapshot collected on 3 December 2026 contains **101 workbooks** (98 XLSX an
 - `data/arm_tax_major.duckdb` — normalized tables, trilingual analytical views, translations, quality checks and a lossless copy of every source cell;
 - `data/raw/files/` — all original workbooks; `data/raw/pages/` — the Armenian, English and Russian source pages and decoded `window.menus` manifests;
 - `data/catalog/` — versioned JSON source manifests with URLs, periods, editions, sizes and SHA-256 checksums;
+- `data/catalog/karg_companies.json` — resumable EN/RU/HY name and NACE enrichment snapshot for major-taxpayer TINs;
 - `data/translations/` — persistent Armenian–English–Russian translation memory and curated terminology overrides;
 - `docs/` — English, Armenian and Russian guides, executable Jupyter notebooks, generated source inventories and a complete data dictionary.
 
-The database contains **151,931 taxpayer list rows**, including **43,000 major-taxpayer rows**, plus 99 mining export rows, 145 mining taxpayer worksheets, 6,479 mining tax/payment rows, 265 state-duty rows and 6,316 inspection events. Every major-taxpayer publication has exactly 1000 ranks.
+The database contains **151,931 taxpayer list rows**, including **43,000 major-taxpayer rows**, plus 99 mining export rows, 145 mining taxpayer worksheets, 6,479 mining tax/payment rows, 265 state-duty rows and 6,316 inspection events. Every major-taxpayer publication has exactly 1000 ranks. Version 0.2.0 adds EN/RU company names for all **3,169 major-taxpayer TINs** and NACE classifications where published by the enrichment source; the remaining 42,377 TINs are explicitly deferred for a later full-registry run.
 
 ## Download and release
 
 The collected raw documents and DuckDB database are versioned with the repository; `*.duckdb` uses Git LFS. After cloning with Git LFS installed, run `git lfs pull` if the database was not retrieved automatically.
 
-The [v0.1.0 release](https://github.com/opendataam/arm-tax-major/releases/tag/v0.1.0) also provides `arm_tax_major.duckdb.zst` (the full ZStandard-compressed database), `arm-tax-major-raw.zip` (all source pages and workbooks) and `SHA256SUMS`. Restore the downloaded database with:
+The [v0.2.0 release](https://github.com/opendataam/arm-tax-major/releases/tag/v0.2.0) also provides `arm_tax_major.duckdb.zst` (the full ZStandard-compressed database), `arm-tax-major-raw.zip` (all source pages and workbooks) and `SHA256SUMS`. Restore the downloaded database with:
 
 ```bash
 zstd -d arm_tax_major.duckdb.zst -o arm_tax_major.duckdb
@@ -32,7 +33,7 @@ Python 3.10+ is required. `make install` uses `uv` when available and otherwise 
 
 ```bash
 make install
-make all       # catalog → fetch → build → translate → final build → docs
+make all       # catalog → fetch → build → enrich-karg → translate → final build → docs
 make qc        # quality checks stored in qc_summary
 make lint      # static checks
 ```
@@ -94,6 +95,7 @@ Open the notebook for your language and choose **Run → Run All Cells**. To ope
 
 | object | contents |
 |---|---|
+| `v_taxpayer`, `v_taxpayer_industry` | canonical trilingual company names and normalized company–NACE links with explicit enrichment status |
 | `v_major_taxpayer` | every published ranking row with nine payment measures in thousand AMD |
 | `v_major_taxpayer_latest` | one complete preferred workbook per year-to-date period; recalculated files take precedence and editions never mix |
 | `v_major_payment` | long-format payments with trilingual metrics and source coordinates |
@@ -105,7 +107,7 @@ Open the notebook for your language and choose **Run → Run All Cells**. To ope
 | `source_note`, `translation` | trilingual headings/notes and translation provenance |
 | `qc_summary`, `qc_unmapped_numeric_cell` | repeatable data-quality controls |
 
-See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [data quality](docs/en/data_quality.md), [maintenance](docs/en/maintenance.md) and the [data dictionary](docs/data_dictionary.md).
+See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [name and NACE enrichment](docs/en/enrichment.md), [data quality](docs/en/data_quality.md), [maintenance](docs/en/maintenance.md) and the [data dictionary](docs/data_dictionary.md).
 
 ## Repository layout
 
@@ -138,7 +140,7 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 
 - Values retain their published units; no implicit scaling is applied. Major rankings and mining customs values use thousand AMD; mining payments/duties and inspection results use AMD; the electronic-reporting note also uses million AMD, counts and percent.
 - Empty cells, zero values and `X` placeholders are different. Empty cells are null in normalized tables; all original representations remain in `raw_cell`.
-- Official taxpayer names and other proper nouns are not machine-translated. English company names supplied by mining workbooks are retained as source data.
+- Official taxpayer names are preserved in Armenian and are not machine-translated by this repository. EN/RU names for the 3,169 major-taxpayer TINs and their NACE codes come from linked Karg source cards; English company names supplied by mining workbooks retain precedence. The remaining TINs are explicitly `deferred`, not assigned guessed names or industries.
 - Original and recalculated editions are both preserved. `v_major_taxpayer_latest` selects an edition but does not turn cumulative quarters into monthly values.
 - Some recent location fields contain full addresses rather than a region or city. They are preserved and translated as printed, not geocoded.
 - Machine translations are not represented as human-reviewed; terminology overrides are the exception.

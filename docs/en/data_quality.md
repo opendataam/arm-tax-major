@@ -63,3 +63,9 @@ Official taxpayer names are not machine-translated. English company names in `mi
 - Some mining declaration-date cells contain only a year; no exact date is inferred.
 - Two different 2022 mining-payment URLs are both retained; the database does not silently choose one.
 - Cumulative ranking editions may revise the same period. Use `v_major_taxpayer` to study editions or `v_major_taxpayer_latest` for a preferred-edition time series.
+
+## Enrichment checks
+
+`karg_fetch_errors` is fatal for any Karg `partial/error` state, preventing a release built on incomplete required pages. `major_name_enrichment` and `major_nace_coverage` separately report target TINs missing EN/RU names or a primary industry. `nace_label_coverage` reports missing Armenian/English/Russian industry labels, and `nace_referential_integrity` is fatal for an industry link without a NACE dictionary row. `taxpayer_dimension` verifies that every TIN from every source domain is represented exactly once in the canonical dimension.
+
+`deferred_taxpayers` documents the intentionally unenriched non-major scope. A source that exposes no NACE produces `names_only` and a coverage warning rather than an invented classification. See [Taxpayer names and NACE enrichment](enrichment.md) for the current scope, evidence fields and SQL examples.

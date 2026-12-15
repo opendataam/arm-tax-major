@@ -337,3 +337,59 @@ CREATE TABLE qc_summary (
     details VARCHAR
 );
 COMMENT ON TABLE qc_summary IS 'Data quality checks executed during every build.';
+
+CREATE TABLE karg_company (
+    taxpayer_tin VARCHAR PRIMARY KEY,
+    name_hy VARCHAR,
+    name_en VARCHAR,
+    name_ru VARCHAR,
+    nace_code VARCHAR,
+    nace_name_hy VARCHAR,
+    nace_name_en VARCHAR,
+    nace_name_ru VARCHAR,
+    nace_codes_json VARCHAR,
+    source_url_hy VARCHAR,
+    nace_hy_source_url VARCHAR,
+    source_url_en VARCHAR,
+    source_url_ru VARCHAR,
+    fetched_at TIMESTAMPTZ NOT NULL,
+    hy_sha256 VARCHAR,
+    en_sha256 VARCHAR,
+    ru_sha256 VARCHAR,
+    status VARCHAR NOT NULL,
+    errors_json VARCHAR NOT NULL
+);
+COMMENT ON TABLE karg_company IS 'Source-specific enrichment snapshot from karg.am for major-taxpayer TINs, with trilingual names, NACE, page hashes and fetch status.';
+
+CREATE TABLE dim_nace (
+    nace_code VARCHAR PRIMARY KEY,
+    section_code VARCHAR NOT NULL,
+    name_hy VARCHAR,
+    name_en VARCHAR,
+    name_ru VARCHAR
+);
+COMMENT ON TABLE dim_nace IS 'NACE codes discovered during Karg enrichment with Armenian, English and Russian source labels.';
+
+CREATE TABLE dim_taxpayer (
+    taxpayer_tin VARCHAR PRIMARY KEY,
+    name_hy VARCHAR NOT NULL,
+    name_en VARCHAR,
+    name_ru VARCHAR,
+    nace_code VARCHAR,
+    enrichment_status VARCHAR NOT NULL,
+    enrichment_source VARCHAR,
+    source_url VARCHAR,
+    enriched_at TIMESTAMPTZ
+);
+COMMENT ON TABLE dim_taxpayer IS 'One canonical row per taxpayer across all domains. HY is the latest published name; EN/RU and NACE come from Karg when available.';
+COMMENT ON COLUMN dim_taxpayer.enrichment_status IS 'enriched | names_only | partial | error | deferred. Deferred means full-registry enrichment has not been run yet, not that the taxpayer has no industry.';
+COMMENT ON COLUMN dim_taxpayer.nace_code IS 'Primary NACE code from Karg; additional codes are normalized in taxpayer_industry.';
+
+CREATE TABLE taxpayer_industry (
+    taxpayer_tin VARCHAR NOT NULL,
+    nace_code VARCHAR NOT NULL,
+    is_primary BOOLEAN NOT NULL,
+    source_url VARCHAR NOT NULL,
+    PRIMARY KEY (taxpayer_tin, nace_code)
+);
+COMMENT ON TABLE taxpayer_industry IS 'Normalized many-to-many taxpayer–NACE relationship from Karg. is_primary identifies the first published code.';

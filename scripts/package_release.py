@@ -36,6 +36,9 @@ def package_raw() -> None:
         for path in sorted((DATA / "raw").rglob("*")):
             if path.is_file():
                 archive.write(path, path.relative_to(ROOT).as_posix())
+        enrichment = DATA / "catalog" / "karg_companies.json"
+        if enrichment.exists():
+            archive.write(enrichment, enrichment.relative_to(ROOT).as_posix())
     with zipfile.ZipFile(RAW_ZIP) as archive:
         if archive.testzip():
             raise RuntimeError("Raw source ZIP failed its integrity check")

@@ -132,6 +132,34 @@ Tax payment measures in the first-1000-major-taxpayer workbooks.
 | `name_ru` | VARCHAR |  |
 | `unit_code` | VARCHAR |  |
 
+### `dim_nace` (table, 10 rows)
+
+NACE codes discovered during Karg enrichment with Armenian, English and Russian source labels.
+
+| column | type | description |
+|---|---|---|
+| `nace_code` | VARCHAR |  |
+| `section_code` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+
+### `dim_taxpayer` (table, 45,546 rows)
+
+One canonical row per taxpayer across all domains. HY is the latest published name; EN/RU and NACE come from Karg when available.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR | Primary NACE code from Karg; additional codes are normalized in taxpayer_industry. |
+| `enrichment_status` | VARCHAR | enriched \| names_only \| partial \| error \| deferred. Deferred means full-registry enrichment has not been run yet, not that the taxpayer has no industry. |
+| `enrichment_source` | VARCHAR |  |
+| `source_url` | VARCHAR |  |
+| `enriched_at` | TIMESTAMP WITH TIME ZONE |  |
+
 ### `dim_unit` (table, 5 rows)
 
 Published units of measure. Numeric values are stored without scaling.
@@ -372,6 +400,46 @@ Trilingual titles, table headers, methodology and explanatory notes. Taxpayer pr
 | `note_en` | VARCHAR |  |
 | `note_ru` | VARCHAR |  |
 
+## Karg enrichment
+
+### `karg_company` (table, 12 rows)
+
+Source-specific enrichment snapshot from karg.am for major-taxpayer TINs, with trilingual names, NACE, page hashes and fetch status.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `name_hy` | VARCHAR |  |
+| `name_en` | VARCHAR |  |
+| `name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `nace_codes_json` | VARCHAR |  |
+| `source_url_hy` | VARCHAR |  |
+| `source_url_en` | VARCHAR |  |
+| `source_url_ru` | VARCHAR |  |
+| `fetched_at` | TIMESTAMP WITH TIME ZONE |  |
+| `hy_sha256` | VARCHAR |  |
+| `en_sha256` | VARCHAR |  |
+| `ru_sha256` | VARCHAR |  |
+| `status` | VARCHAR |  |
+| `errors_json` | VARCHAR |  |
+
+## Taxpayer and industry
+
+### `taxpayer_industry` (table, 12 rows)
+
+Normalized many-to-many taxpayer–NACE relationship from Karg. is_primary identifies the first published code.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `is_primary` | BOOLEAN |  |
+| `source_url` | VARCHAR |  |
+
 ## Translations
 
 ### `translation` (table, 2,008 rows)
@@ -389,7 +457,7 @@ Persistent Armenian-English-Russian translation memory. Machine translations are
 
 ## Data quality
 
-### `qc_summary` (table, 17 rows)
+### `qc_summary` (table, 24 rows)
 
 Data quality checks executed during every build.
 
@@ -441,6 +509,13 @@ Taxpayer-level inspection events with translated event types, legal forms and ta
 | `tax_regime_ru` | VARCHAR |  |
 | `url` | VARCHAR |  |
 | `reference_month` | INTEGER |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_list_entry` (view, 151,931 rows)
 
@@ -470,6 +545,13 @@ Trilingual taxpayer membership rows from major, annual and serviced-taxpayer lis
 | `tax_office_hy` | VARCHAR |  |
 | `tax_office_en` | VARCHAR |  |
 | `tax_office_ru` | VARCHAR |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_major_payment` (view, 363,336 rows)
 
@@ -497,6 +579,13 @@ Long-format major-taxpayer payments with trilingual metrics, units and source-ce
 | `unit_hy` | VARCHAR |  |
 | `unit_en` | VARCHAR |  |
 | `unit_ru` | VARCHAR |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_major_taxpayer` (view, 43,000 rows)
 
@@ -530,6 +619,13 @@ One wide row per published major-taxpayer rank; all monetary columns retain the 
 | `excise_tax_1000_amd` | DOUBLE |  |
 | `other_taxes_1000_amd` | DOUBLE |  |
 | `vat_excise_refund_1000_amd` | DOUBLE |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_major_taxpayer_latest` (view, 35,000 rows)
 
@@ -563,6 +659,13 @@ One complete preferred workbook edition per year-to-date period; recalculated ed
 | `excise_tax_1000_amd` | DOUBLE |  |
 | `other_taxes_1000_amd` | DOUBLE |  |
 | `vat_excise_refund_1000_amd` | DOUBLE |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_mining_export` (view, 99 rows)
 
@@ -594,6 +697,13 @@ Trilingual product-level mining exports with source provenance.
 | `source_title_hy` | VARCHAR |  |
 | `source_title_en` | VARCHAR |  |
 | `source_title_ru` | VARCHAR |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 
 ### `v_mining_state_duty` (view, 265 rows)
 
@@ -619,6 +729,12 @@ Trilingual mining state-duty rows joined to taxpayer identity; amounts are AMD.
 | `taxpayer_tin` | VARCHAR |  |
 | `taxpayer_name_hy` | VARCHAR |  |
 | `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 | `url` | VARCHAR |  |
 
 ### `v_mining_tax_payment` (view, 6,479 rows)
@@ -650,6 +766,12 @@ Trilingual mining tax/payment rows joined to taxpayer identity; amounts are AMD.
 | `taxpayer_tin` | VARCHAR |  |
 | `taxpayer_name_hy` | VARCHAR |  |
 | `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
 | `url` | VARCHAR |  |
 
 ### `v_sources` (view, 101 rows)
@@ -710,3 +832,42 @@ Trilingual long-format summary statistics with units and source-cell lineage.
 | `unit_hy` | VARCHAR |  |
 | `unit_en` | VARCHAR |  |
 | `unit_ru` | VARCHAR |  |
+
+### `v_taxpayer` (view, 45,546 rows)
+
+Canonical taxpayer dimension with trilingual names, primary NACE and explicit enrichment coverage.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `taxpayer_name_hy` | VARCHAR |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
+| `enrichment_source` | VARCHAR |  |
+| `source_url` | VARCHAR |  |
+| `enriched_at` | TIMESTAMP WITH TIME ZONE |  |
+
+### `v_taxpayer_industry` (view, 12 rows)
+
+Normalized taxpayer–NACE links with trilingual company and industry names and Karg provenance.
+
+| column | type | description |
+|---|---|---|
+| `taxpayer_tin` | VARCHAR |  |
+| `taxpayer_name_hy` | VARCHAR |  |
+| `taxpayer_name_en` | VARCHAR |  |
+| `taxpayer_name_ru` | VARCHAR |  |
+| `nace_code` | VARCHAR |  |
+| `section_code` | VARCHAR |  |
+| `nace_name_hy` | VARCHAR |  |
+| `nace_name_en` | VARCHAR |  |
+| `nace_name_ru` | VARCHAR |  |
+| `is_primary` | BOOLEAN |  |
+| `source_url` | VARCHAR |  |
+| `enrichment_status` | VARCHAR |  |
+| `fetched_at` | TIMESTAMP WITH TIME ZONE |  |

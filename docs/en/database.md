@@ -65,6 +65,12 @@ The two mining sections have different semantics and are intentionally not force
 
 Analytical views (`v_sources`, `v_list_entry`, `v_mining_export`, `v_mining_tax_payment`, `v_mining_state_duty`, `v_inspection_event`, `v_summary_observation`) join provenance and shared labels. Use `SHOW TABLES` and the [data dictionary](../data_dictionary.md) for complete columns.
 
+## Taxpayer and NACE enrichment
+
+`dim_taxpayer` provides a canonical row for every TIN across all domains. The latest published Armenian name is retained, while source-backed English/Russian names and primary NACE are joined when available. `karg_company` preserves the enrichment evidence, `dim_nace` stores trilingual industry labels and `taxpayer_industry` retains primary and additional company–NACE links. Use `v_taxpayer` and `v_taxpayer_industry` for direct access.
+
+Only the 3,169 major-taxpayer TINs are enriched in this release. All other rows are explicitly `deferred`; this is an incomplete coverage status, not an empty industry classification. See [Taxpayer names and NACE enrichment](enrichment.md) for source semantics, statuses, queries and refresh behavior.
+
 ## Units and nulls
 
 Do not sum values from different families without checking `unit_code` or the wide column suffix. Null means that the source cell was blank, non-numeric or not applicable; zero means the source published a numeric zero. Annual threshold lists establish membership only and do not contain the underlying individual tax/debt/loss amounts.
