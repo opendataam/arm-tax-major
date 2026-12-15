@@ -117,11 +117,11 @@ The two mining sections have different semantics and are intentionally not force
 
 Analytical views (`v_sources`, `v_file_edition`, `v_list_entry`, `v_registry_entry`, `v_mining_export`, `v_mining_report`, `v_mining_tax_payment`, `v_mining_state_duty` and their `*_latest` variants, `v_inspection_event`, `v_summary_observation`) join provenance and shared labels. Use `SHOW TABLES` and the [data dictionary](../data_dictionary.md) for complete columns.
 
-## Taxpayer and NACE enrichment
+## Karg names and detailed NACE codes
 
-`dim_taxpayer` provides a canonical row for every TIN across all domains. The latest published Armenian name is retained, while source-backed English/Russian names and primary NACE are joined when available. `karg_company` preserves the enrichment evidence, `dim_nace` stores trilingual industry labels and `taxpayer_industry` retains primary and additional company–NACE links. Use `v_taxpayer` and `v_taxpayer_industry` for direct access.
+`karg_company` preserves the independent Karg snapshot for 3,169 TINs found in any edition of the major-taxpayer rankings. `dim_nace` stores detailed codes and available trilingual labels, while `taxpayer_industry` retains primary and additional company–NACE links. `v_taxpayer` exposes these values as `karg_*` fields alongside the generated reference data; `v_taxpayer_industry` provides direct access to the links.
 
-Only the 3,169 major-taxpayer TINs are enriched in this release. All other rows are explicitly `deferred`; this is an incomplete coverage status, not an empty industry classification. See [Taxpayer names and NACE enrichment](enrichment.md) for source semantics, statuses, queries and refresh behavior.
+Karg fields do not replace the generated `name_en`/`name_ru` or `nace_section` reference fields and do not change source-supplied mining names. A non-ranking TIN has `karg_enrichment_status = 'deferred'`, which denotes scope rather than absence of an industry. See [Taxpayer names and NACE enrichment](enrichment.md) for source semantics, statuses, queries and refresh behavior.
 
 ## Units and nulls
 

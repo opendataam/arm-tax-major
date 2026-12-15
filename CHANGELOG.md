@@ -31,6 +31,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Sector labels beyond the pilot follow one rule over the registers, the declared activity code, a name keyword, two independent model drafts and a web page: 2,054 taxpayers have a NACE section and 1,083 are `unknown`. A declared code or a model label is `high` only when a second source agrees with it.
 - `v_sector_tax_mix_check`, which lists sector labels that look odd against the tax mix; the tax mix is never the basis of a label.
 - Quality checks `taxpayer_dimension`, `reference_unknown_tin`, `reference_name_script`, `reference_name_spelling`, `reference_sector_codes`, `reference_name_coverage`, `reference_sector_coverage`, `reference_reviewed` and `reference_sector_tax_mix`.
+- Independent, resumable Karg enrichment for the 3,169 TINs found in any major-taxpayer edition: source-backed English/Russian names, detailed NACE codes and labels, source URLs, timestamps and page hashes.
+- `karg_company`, `dim_nace`, `taxpayer_industry` and `v_taxpayer_industry`; explicitly separated `karg_*` fields in the taxpayer and analytical views, leaving generated reference fields and mining source names unchanged.
+- Fatal Karg target/name coverage checks after collection starts, JSON-to-DuckDB synchronization checks and a release-packaging gate for incomplete or stale enrichment data.
+- Fourteen Karg unit tests covering parsing, retries, resume, bootstrap, catalogue synchronization and input validation.
+- An MIT license for repository code; source-data rights remain with the original publisher.
 
 ### Changed
 
@@ -45,6 +50,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Worksheets of a family without a domain parser are loaded into `raw_cell` with `meta_sheet.parse_status = 'raw_only'` instead of being passed to the taxpayer-list parser.
 - The preferred edition of a period is ranked by recalculation status, then by the year heading the file is listed under, then by upload time.
 - `make translate-local` applies the rule-based steps without the NLLB model and loads it only when free-text phrases remain.
+- `make install` selects `.venv/Scripts/python.exe` on Windows and `.venv/bin/python` on other platforms.
 
 ### Fixed
 
@@ -58,6 +64,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - The status and legal-form columns of the January–September 2018 ranking were stored as 1,998 `source_note` rows instead of taxpayer attributes.
 - A hidden worksheet of the 2025 mining-payments workbook was loaded with no indication; the `hidden_sheets` check now reports it.
 - The machine translation `penny` for `(դրամ)` stayed in `labels.csv` behind its override; a text with an override no longer keeps a competing translation.
+- Initial builds no longer require an existing Karg catalogue to construct the SRC taxpayer dimension.
+- Karg HTML is decoded explicitly as UTF-8, NACE codes from different language cards are combined, and timestamp comparison is normalized to UTC.
 
 ## [0.1.0] - 2026-12-04
 

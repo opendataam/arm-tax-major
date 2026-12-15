@@ -7,6 +7,7 @@ make install          # Python 3.12 virtual environment via uv, or the system Py
 make catalog          # refresh the three SRC pages and JSON manifests
 make fetch            # validate/download every catalogued workbook and document
 make build            # atomic local DuckDB rebuild
+make enrich-karg      # collect source-backed EN/RU names and detailed NACE codes from Karg
 make translate        # fill missing translations through online services
 make translate-local  # rule-based titles and addresses; optional local NLLB for the rest
 make register         # read official names and licence lists for the largest taxpayers (State Register, Central Bank)
@@ -16,11 +17,11 @@ make docs             # regenerate trilingual inventories and the data dictionar
 make qc               # print database quality checks; fail on ERROR
 make lint             # Ruff static checks
 make test             # unit tests and checks of the built database
-make all              # catalog → fetch → build → translate → build → docs
+make all              # catalog → fetch → build → enrich-karg → translate → build → docs
 make clean            # remove only generated working/temporary DuckDB files
 ```
 
-`make all` runs an initial build to discover required texts before translating and a final build to embed translations. When `labels.csv` already covers all required strings, translation makes no network requests.
+`make all` runs an initial build to discover required texts and target TINs, then Karg enrichment, translation and a final build. The initial build also works without a Karg catalogue. The register/reference commands below are separate. When `labels.csv` and `karg_companies.json` already cover the current snapshot, these steps make no network requests.
 
 For a completely offline rebuild of the delivered snapshot use `make build && make docs && make qc`. The versioned catalog, translations, raw workbooks and DuckDB file are sufficient; DuckDB is stored through Git LFS. No network is needed after the Git LFS objects have been retrieved. `PYTHONPATH=src .venv/bin/python -m arm_tax_major catalog --offline` rebuilds the three manifests from the saved pages without contacting SRC.
 
@@ -30,7 +31,7 @@ For a completely offline rebuild of the delivered snapshot use `make build && ma
 2. Run `make fetch`. The command writes each file to `.part`, validates the XLSX/ZIP members, the XLS/OLE2 signature or the PDF header and end-of-file marker and renames it only after success. Existing files with retained URL/checksum metadata are reused. `PYTHONPATH=src .venv/bin/python -m arm_tax_major fetch --refresh` requests every listed file again and replaces a file whose content changed under the same URL; the previous copy remains in the Git history.
 3. Run `make build`. A new layout either raises a parser error or leaves a non-formula numeric cell unconsumed, causing a fatal QC error. Do not suppress that check. A file of a family without a parser does not fail the build: its sheets are loaded as `raw_only` and reported by the `unparsed_sheets` warning.
 4. Inspect the diff and source workbook, then adapt the owning parser under `src/arm_tax_major/parsers/`.
-5. Translate new labels with `make translate` or `make translate-local`, rebuild and regenerate docs.
+5. Run `make enrich-karg` to resume collection of ranking TINs, then translate new labels with `make translate` or `make translate-local`, rebuild and regenerate docs.
 6. Run `make lint`, `make test`, `make qc` and representative SQL queries against the resulting file.
 
 `file_id` is derived from content ID plus source path. Do not replace it with row order or original filename: both are unstable. Keep original and recalculated editions separate and update the ranking in `v_file_edition` only when the publication rules change.
@@ -111,6 +112,6 @@ duckdb data/arm_tax_major.duckdb -readonly -c \
 
 ## Release packaging
 
-Run `make release-pack` after a verified build. This creates `data/release/arm_tax_major.duckdb.zst` and `data/release/arm-tax-major-raw.zip`, verifies the decompressed database SHA-256 and every ZIP member, and writes `SHA256SUMS`. The ZStandard CLI is required.
+Run `make release-pack` after a verified build. Packaging first requires complete Karg target coverage and an exact JSON-to-`karg_company` field match. It then creates `data/release/arm_tax_major.duckdb.zst` and `data/release/arm-tax-major-raw.zip`, verifies the decompressed database SHA-256 and every ZIP member, and writes `SHA256SUMS`. The raw ZIP includes `data/catalog/karg_companies.json`. The ZStandard CLI is required.
 
 Check `git status` for accidental files. Raw sources and DuckDB belong in version control, with `*.duckdb` handled by Git LFS; models, release staging files and environment directories remain ignored. Source catalogs, translations, SQL, parser code and guides belong in version control as before.
