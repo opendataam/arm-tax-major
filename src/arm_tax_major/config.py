@@ -15,7 +15,7 @@ DUCKDB_PATH = DATA_DIR / "arm_tax_major.duckdb"
 BASE_URL = "https://www.src.am"
 MENU_ID = 120
 LANGS = {"hy": "am", "ru": "ru", "en": "en"}
-USER_AGENT = "arm-tax-major-collector/0.2 (open data research; python-requests)"
+USER_AGENT = "arm-tax-major-collector/0.1 (open data research; python-requests)"
 # Third-party registers get a User-Agent that names neither this project nor its maintainers.
 NEUTRAL_USER_AGENT = "open-data-collector/0.1 (python-requests)"
 HTTP_TIMEOUT = 120

@@ -6,7 +6,6 @@ import duckdb
 
 from . import config, reference
 from .address_translation import translate_address
-from .karg import database_record, merged_nace_codes
 from .parsers import parse_sheet
 from .parsers.common import FAMILY_NAMES, MAJOR_METRICS, UNITS
 from .translations import localize, translated, translation_map
@@ -177,39 +176,6 @@ def process_file(connection, file: dict, translations, locations: dict, addresse
             }])
 
 
-def load_enrichment(connection) -> None:
-    records = read_json(config.CATALOG_DIR / "karg_companies.json", [])
-    source_records = []
-    industries = []
-    nace = {}
-    for record in records:
-        codes = merged_nace_codes(record)
-        source_records.append(database_record(record))
-        for code in codes:
-            if code not in nace:
-                nace[code] = {
-                    "nace_code": code,
-                    "section_code": code[0],
-                    "name_hy": record.get("nace_name_hy"),
-                    "name_en": record.get("nace_name_en"),
-                    "name_ru": record.get("nace_name_ru"),
-                }
-            else:
-                for lang in ("hy", "en", "ru"):
-                    if not nace[code][f"name_{lang}"] and record.get(f"nace_name_{lang}"):
-                        nace[code][f"name_{lang}"] = record[f"nace_name_{lang}"]
-            industries.append({
-                "taxpayer_tin": record["taxpayer_tin"],
-                "nace_code": code,
-                "is_primary": code == record.get("nace_code"),
-                "source_url": record.get("source_url_en") or record.get("source_url_ru") or record.get("source_url_hy"),
-            })
-    insert(connection, "karg_company", source_records)
-    insert(connection, "dim_nace", nace.values())
-    insert(connection, "taxpayer_industry", industries)
-    log.info("Loaded %d Karg company records and %d NACE codes", len(source_records), len(nace))
-
-
 def build() -> None:
     config.DATA_DIR.mkdir(parents=True, exist_ok=True)
     temporary = config.DATA_DIR / "arm_tax_major.building.duckdb"
@@ -238,7 +204,6 @@ def build() -> None:
             for source_text, record in sorted(translations.items())
         ])
         load_reference(connection)
-        load_enrichment(connection)
         connection.execute((config.SQL_DIR / "views.sql").read_text(encoding="utf-8"))
         connection.execute((config.SQL_DIR / "taxpayers.sql").read_text(encoding="utf-8"))
         connection.execute((config.SQL_DIR / "qc.sql").read_text(encoding="utf-8"))
@@ -261,11 +226,7 @@ def print_qc() -> None:
         raise FileNotFoundError("Build the database first")
     connection = duckdb.connect(str(config.DUCKDB_PATH), read_only=True)
     rows = connection.execute("SELECT check_name, status, details FROM qc_summary ORDER BY check_name").fetchall()
-    from .karg import catalog_issues
-    issues = catalog_issues(connection)
     connection.close()
-    rows.append(("karg_catalog_sync", "ERROR" if issues else "OK", "; ".join(issues) or "JSON catalogue and DuckDB rows match"))
-    rows.sort()
     for name, status, details in rows:
         print(f"{status:5} {name:28} {details}")
     if any(status == "ERROR" for _, status, _ in rows):

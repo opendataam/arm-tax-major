@@ -22,6 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Quality checks `source_documents`, `unparsed_sheets`, `annual_period_editions`, `listed_year_mismatch`, `mining_latest_editions`, `translation_source_script`, `raw_cell_types`, `hidden_sheets`, `registry_entries`, `registry_sequences`, `registry_periods`, `registry_repeated_tin`, `registry_address_script` and `delisted_files`.
 - A `tests/` suite on the standard library and a `make test` target.
 - A GitHub Actions workflow that runs the lint, an offline rebuild of the database, the tests and the quality checks.
+- An MIT license for repository code; source-data rights remain with the original publisher.
 - `dim_taxpayer` and `dim_taxpayer_name`: a taxpayer dimension keyed by TIN — 42,055 TINs with the canonical Armenian name (the spelling of the latest period) and every published spelling; 4,957 TINs have more than one. `v_taxpayer` joins it with the reference data below.
 - Generated reference data for every taxpayer of the major-taxpayer rankings (3,137 TINs; ranks 1–300 of the 2025 annual ranking, 77.6% of that list's payments, were a pilot examined most closely): `data/reference/taxpayer_names.csv` with English and Russian names and their `method` (`official`, `known_brand`, `translated`, `transliterated`) and `data/reference/taxpayer_sectors.csv` with the NACE Rev. 2 section, a division where the evidence is firm, `basis` and `confidence`. They are loaded into `reference_taxpayer_name` and `reference_taxpayer_sector`; `dim_sector` holds the 21 NACE sections in three languages. These are not SRC data, and every row has `reviewed=false`.
 - `taxpayer_name_en`, `taxpayer_name_ru`, `taxpayer_name_method`, `nace_section`, `nace_division`, `sector_hy/en/ru` and `sector_basis` at the end of `v_major_taxpayer` and `v_major_taxpayer_latest`; the existing columns are unchanged.
@@ -31,11 +32,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Sector labels beyond the pilot follow one rule over the registers, the declared activity code, a name keyword, two independent model drafts and a web page: 2,054 taxpayers have a NACE section and 1,083 are `unknown`. A declared code or a model label is `high` only when a second source agrees with it.
 - `v_sector_tax_mix_check`, which lists sector labels that look odd against the tax mix; the tax mix is never the basis of a label.
 - Quality checks `taxpayer_dimension`, `reference_unknown_tin`, `reference_name_script`, `reference_name_spelling`, `reference_sector_codes`, `reference_name_coverage`, `reference_sector_coverage`, `reference_reviewed` and `reference_sector_tax_mix`.
-- Independent, resumable Karg enrichment for the 3,169 TINs found in any major-taxpayer edition: source-backed English/Russian names, detailed NACE codes and labels, source URLs, timestamps and page hashes.
-- `karg_company`, `dim_nace`, `taxpayer_industry` and `v_taxpayer_industry`; explicitly separated `karg_*` fields in the taxpayer and analytical views, leaving generated reference fields and mining source names unchanged.
-- Fatal Karg target/name coverage checks after collection starts, JSON-to-DuckDB synchronization checks and a release-packaging gate for incomplete or stale enrichment data.
-- Fourteen Karg unit tests covering parsing, retries, resume, bootstrap, catalogue synchronization and input validation.
-- An MIT license for repository code; source-data rights remain with the original publisher.
 
 ### Changed
 
@@ -64,8 +60,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - The status and legal-form columns of the January–September 2018 ranking were stored as 1,998 `source_note` rows instead of taxpayer attributes.
 - A hidden worksheet of the 2025 mining-payments workbook was loaded with no indication; the `hidden_sheets` check now reports it.
 - The machine translation `penny` for `(դրամ)` stayed in `labels.csv` behind its override; a text with an override no longer keeps a competing translation.
-- Initial builds no longer require an existing Karg catalogue to construct the SRC taxpayer dimension.
-- Karg HTML is decoded explicitly as UTF-8, NACE codes from different language cards are combined, and timestamp comparison is normalized to UTC.
 
 ## [0.1.0] - 2026-12-04
 

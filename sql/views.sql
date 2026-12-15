@@ -35,16 +35,11 @@ SELECT e.entry_id, e.file_id, f.family, d.name_hy AS family_hy, d.name_en AS fam
        l.name_hy AS location_hy, l.name_en AS location_en, l.name_ru AS location_ru,
        e.tax_office_hy, e.tax_office_en, e.tax_office_ru,
        e.taxpayer_status_hy, e.taxpayer_status_en, e.taxpayer_status_ru,
-       e.legal_form_hy, e.legal_form_en, e.legal_form_ru,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
+       e.legal_form_hy, e.legal_form_en, e.legal_form_ru
 FROM list_entry e
 JOIN meta_file f USING (file_id)
 JOIN dim_family d ON d.family = e.family
-LEFT JOIN dim_location l USING (location_id)
-LEFT JOIN karg_company k ON k.taxpayer_tin = e.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+LEFT JOIN dim_location l USING (location_id);
 COMMENT ON VIEW v_list_entry IS 'Trilingual taxpayer membership rows from major, annual and serviced-taxpayer lists.';
 
 CREATE VIEW v_registry_entry AS
@@ -65,17 +60,12 @@ CREATE VIEW v_major_payment AS
 SELECT e.entry_id, e.file_id, f.reference_year, f.reference_month, f.is_recalculated,
        e.sheet_index, e.row_num, p.col_num, e.rank_no, e.taxpayer_tin, e.taxpayer_name_hy,
        p.metric_code, m.name_hy AS metric_hy, m.name_en AS metric_en, m.name_ru AS metric_ru,
-       p.value, p.unit_code, u.name_hy AS unit_hy, u.name_en AS unit_en, u.name_ru AS unit_ru,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
+       p.value, p.unit_code, u.name_hy AS unit_hy, u.name_en AS unit_en, u.name_ru AS unit_ru
 FROM major_payment p
 JOIN list_entry e USING (entry_id)
 JOIN meta_file f USING (file_id)
 JOIN dim_major_metric m USING (metric_code)
-JOIN dim_unit u ON u.unit_code = p.unit_code
-LEFT JOIN karg_company k ON k.taxpayer_tin = e.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+JOIN dim_unit u ON u.unit_code = p.unit_code;
 COMMENT ON VIEW v_major_payment IS 'Long-format major-taxpayer payments with trilingual metrics, units and source-cell lineage.';
 
 CREATE VIEW v_major_taxpayer AS
@@ -100,10 +90,7 @@ SELECT e.entry_id, e.file_id, f.content_id, f.source_order, f.reference_year, f.
        p.vat_excise_refund_1000_amd,
        n.name_en AS taxpayer_name_en, n.name_ru AS taxpayer_name_ru, n.method AS taxpayer_name_method,
        s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
-       s.basis AS sector_basis,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
+       s.basis AS sector_basis
 FROM list_entry e
 JOIN meta_file f USING (file_id)
 LEFT JOIN dim_location l USING (location_id)
@@ -111,8 +98,6 @@ JOIN payments p USING (entry_id)
 LEFT JOIN reference_taxpayer_name n ON n.taxpayer_tin = e.taxpayer_tin
 LEFT JOIN reference_taxpayer_sector s ON s.taxpayer_tin = e.taxpayer_tin
 LEFT JOIN dim_sector d ON d.nace_section = s.nace_section
-LEFT JOIN karg_company k ON k.taxpayer_tin = e.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code
 WHERE e.family = 'major_taxpayers';
 COMMENT ON VIEW v_major_taxpayer IS 'One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit. The English and Russian names and the sector are generated reference data keyed by TIN, not SRC data; they are NULL for taxpayers outside the reference files.';
 COMMENT ON COLUMN v_major_taxpayer.taxpayer_name_en IS 'English name from reference_taxpayer_name; NULL when the TIN has no reference row.';
@@ -132,33 +117,12 @@ SELECT t.taxpayer_tin, t.name_hy, n.name_en, n.name_ru, n.method AS name_method,
        n.reviewed AS name_reviewed, t.n_spellings, t.n_entries, t.first_year, t.last_year, t.in_major_ranking,
        s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
        s.basis AS sector_basis, s.confidence AS sector_confidence, s.source_url AS sector_source_url,
-       s.reviewed AS sector_reviewed,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       CASE
-           WHEN k.taxpayer_tin IS NOT NULL THEN k.status
-           WHEN t.taxpayer_tin IN (SELECT taxpayer_tin FROM list_entry WHERE family = 'major_taxpayers') THEN 'pending'
-           ELSE 'deferred'
-       END AS karg_enrichment_status,
-       k.source_url_en AS karg_source_url, k.fetched_at AS karg_enriched_at
+       s.reviewed AS sector_reviewed
 FROM dim_taxpayer t
 LEFT JOIN reference_taxpayer_name n USING (taxpayer_tin)
 LEFT JOIN reference_taxpayer_sector s USING (taxpayer_tin)
-LEFT JOIN dim_sector d USING (nace_section)
-LEFT JOIN karg_company k USING (taxpayer_tin)
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
-COMMENT ON VIEW v_taxpayer IS 'Taxpayer dimension keyed by TIN. Unprefixed names and sectors are generated reference data; karg_* fields are the independent source-backed Karg snapshot.';
-COMMENT ON COLUMN v_taxpayer.karg_enrichment_status IS 'Karg status, pending for an uncollected ranking TIN, or deferred for a TIN outside the Karg ranking scope.';
-
-CREATE VIEW v_taxpayer_industry AS
-SELECT i.taxpayer_tin, t.name_hy, k.name_en AS karg_name_en, k.name_ru AS karg_name_ru,
-       i.nace_code, n.section_code, n.name_hy AS nace_name_hy, n.name_en AS nace_name_en, n.name_ru AS nace_name_ru,
-       i.is_primary, i.source_url, k.status AS enrichment_status, k.fetched_at
-FROM taxpayer_industry i
-JOIN karg_company k USING (taxpayer_tin)
-JOIN dim_taxpayer t USING (taxpayer_tin)
-JOIN dim_nace n ON n.nace_code = i.nace_code;
-COMMENT ON VIEW v_taxpayer_industry IS 'Normalized taxpayer–NACE links from Karg with trilingual industry labels and source provenance.';
+LEFT JOIN dim_sector d USING (nace_section);
+COMMENT ON VIEW v_taxpayer IS 'Taxpayer dimension keyed by TIN: canonical Armenian name with the generated English and Russian names and NACE sector. Names and sectors are reference data, not SRC data, and cover only the taxpayers of the reference files.';
 
 CREATE VIEW v_sector_tax_mix_check AS
 WITH annual AS (
@@ -181,14 +145,8 @@ SELECT * FROM flagged WHERE reason IS NOT NULL;
 COMMENT ON VIEW v_sector_tax_mix_check IS 'Sector labels that look odd against the tax mix of the latest annual ranking. A cross-check for reviewers only: the tax mix is never the basis of a label.';
 
 CREATE VIEW v_mining_export AS
-SELECT x.*, f.url, f.title_hy AS source_title_hy, f.title_en AS source_title_en, f.title_ru AS source_title_ru,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
-FROM mining_export x
-JOIN meta_file f USING (file_id)
-LEFT JOIN karg_company k ON k.taxpayer_tin = x.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+SELECT x.*, f.url, f.title_hy AS source_title_hy, f.title_en AS source_title_en, f.title_ru AS source_title_ru
+FROM mining_export x JOIN meta_file f USING (file_id);
 COMMENT ON VIEW v_mining_export IS 'Trilingual product-level mining exports with source provenance.';
 
 CREATE VIEW v_mining_report AS
@@ -202,17 +160,12 @@ COMMENT ON VIEW v_mining_report IS 'Mining taxpayer worksheets of every publishe
 
 CREATE VIEW v_mining_tax_payment AS
 SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url,
-       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
+       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state
 FROM mining_tax_payment p
 JOIN mining_report r USING (file_id, sheet_index)
 JOIN meta_sheet s USING (file_id, sheet_index)
 JOIN meta_file f USING (file_id)
-JOIN v_file_edition e USING (file_id)
-LEFT JOIN karg_company k ON k.taxpayer_tin = r.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+JOIN v_file_edition e USING (file_id);
 COMMENT ON VIEW v_mining_tax_payment IS 'Trilingual mining tax/payment rows of every published edition; amounts are AMD. A year with two editions appears twice: filter is_preferred_edition or use v_mining_tax_payment_latest before summing.';
 
 CREATE VIEW v_mining_tax_payment_latest AS
@@ -221,17 +174,12 @@ COMMENT ON VIEW v_mining_tax_payment_latest IS 'Mining tax/payment rows from one
 
 CREATE VIEW v_mining_state_duty AS
 SELECT p.*, r.reference_year, r.taxpayer_tin, r.taxpayer_name_hy, r.taxpayer_name_en, f.url,
-       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
+       e.edition_rank = 1 AS is_preferred_edition, s.sheet_state
 FROM mining_state_duty p
 JOIN mining_report r USING (file_id, sheet_index)
 JOIN meta_sheet s USING (file_id, sheet_index)
 JOIN meta_file f USING (file_id)
-JOIN v_file_edition e USING (file_id)
-LEFT JOIN karg_company k ON k.taxpayer_tin = r.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+JOIN v_file_edition e USING (file_id);
 COMMENT ON VIEW v_mining_state_duty IS 'Trilingual mining state-duty rows of every published edition; amounts are AMD. Filter is_preferred_edition or use v_mining_state_duty_latest before summing.';
 
 CREATE VIEW v_mining_state_duty_latest AS
@@ -239,14 +187,8 @@ SELECT * FROM v_mining_state_duty WHERE is_preferred_edition;
 COMMENT ON VIEW v_mining_state_duty_latest IS 'Mining state-duty rows from one preferred workbook per reporting year; safe to aggregate by year.';
 
 CREATE VIEW v_inspection_event AS
-SELECT e.*, f.url, f.reference_month,
-       k.name_en AS karg_name_en, k.name_ru AS karg_name_ru, k.nace_code AS karg_nace_code,
-       kn.name_hy AS karg_nace_name_hy, kn.name_en AS karg_nace_name_en, kn.name_ru AS karg_nace_name_ru,
-       k.status AS karg_enrichment_status
-FROM inspection_event e
-JOIN meta_file f USING (file_id)
-LEFT JOIN karg_company k ON k.taxpayer_tin = e.taxpayer_tin
-LEFT JOIN dim_nace kn ON kn.nace_code = k.nace_code;
+SELECT e.*, f.url, f.reference_month
+FROM inspection_event e JOIN meta_file f USING (file_id);
 COMMENT ON VIEW v_inspection_event IS 'Taxpayer-level inspection events with translated event types, legal forms and tax regimes.';
 
 CREATE VIEW v_summary_observation AS

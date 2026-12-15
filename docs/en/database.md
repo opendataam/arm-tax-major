@@ -117,12 +117,6 @@ The two mining sections have different semantics and are intentionally not force
 
 Analytical views (`v_sources`, `v_file_edition`, `v_list_entry`, `v_registry_entry`, `v_mining_export`, `v_mining_report`, `v_mining_tax_payment`, `v_mining_state_duty` and their `*_latest` variants, `v_inspection_event`, `v_summary_observation`) join provenance and shared labels. Use `SHOW TABLES` and the [data dictionary](../data_dictionary.md) for complete columns.
 
-## Karg names and detailed NACE codes
-
-`karg_company` preserves the independent Karg snapshot for 3,169 TINs found in any edition of the major-taxpayer rankings. `dim_nace` stores detailed codes and available trilingual labels, while `taxpayer_industry` retains primary and additional company–NACE links. `v_taxpayer` exposes these values as `karg_*` fields alongside the generated reference data; `v_taxpayer_industry` provides direct access to the links.
-
-Karg fields do not replace the generated `name_en`/`name_ru` or `nace_section` reference fields and do not change source-supplied mining names. A non-ranking TIN has `karg_enrichment_status = 'deferred'`, which denotes scope rather than absence of an industry. See [Taxpayer names and NACE enrichment](enrichment.md) for source semantics, statuses, queries and refresh behavior.
-
 ## Units and nulls
 
 Do not sum values from different families without checking `unit_code` or the wide column suffix. Null means that the source cell was blank, non-numeric or not applicable; zero means the source published a numeric zero. Annual threshold lists establish membership only and do not contain the underlying individual tax/debt/loss amounts.

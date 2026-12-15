@@ -11,7 +11,6 @@ The SRC pages were collected on 3 December 2026. The snapshot contains **160 fil
 - `data/arm_tax_major.duckdb` — normalized tables, trilingual analytical views, translations, quality checks and a copy of every source cell (values, formulas, value types, number formats and merged ranges);
 - `data/raw/files/` — all original workbooks and PDF documents; `data/raw/pages/` — the Armenian, English and Russian source pages and decoded `window.menus` manifests;
 - `data/catalog/` — versioned JSON source manifests with URLs, periods, editions, sizes and SHA-256 checksums;
-- `data/catalog/karg_companies.json` — resumable source-backed EN/RU names and detailed NACE codes for 3,169 TINs found in any major-taxpayer edition;
 - `data/translations/` — persistent Armenian–English–Russian translation memory and terminology overrides;
 - `data/reference/` — generated English and Russian names and NACE sectors of the 3,137 taxpayers of the major-taxpayer rankings, with register caches and a review queue; reference data, not SRC data;
 - `docs/` — English, Armenian and Russian guides, executable Jupyter notebooks, generated source inventories and a complete data dictionary.
@@ -34,7 +33,7 @@ Python 3.10+ is required. `make install` uses `uv` when available and otherwise 
 
 ```bash
 make install
-make all       # catalog → fetch → build → enrich-karg → translate → final build → docs
+make all       # catalog → fetch → build → translate → final build → docs
 make qc        # quality checks stored in qc_summary
 make lint      # static checks
 make test      # unit tests and checks of the built database
@@ -101,8 +100,7 @@ Open the notebook for your language and choose **Run → Run All Cells**. To ope
 | `v_major_taxpayer_latest` | one complete preferred workbook per year-to-date period; recalculated files take precedence and editions never mix |
 | `v_major_payment` | long-format payments with trilingual metrics and source coordinates |
 | `v_list_entry` | major, annual threshold/compliance and serviced-taxpayer membership rows |
-| `v_taxpayer`, `dim_taxpayer_name`, `dim_sector` | taxpayers keyed by TIN with every published spelling; generated English/Russian names and NACE sectors for every taxpayer of the preferred rankings |
-| `v_taxpayer_industry`, `karg_company`, `dim_nace` | independent Karg names and detailed taxpayer–NACE links with source evidence and `karg_*` analytical fields |
+| `v_taxpayer`, `dim_taxpayer_name`, `dim_sector` | taxpayers keyed by TIN with every published spelling; generated English/Russian names and NACE sectors for every taxpayer of the rankings |
 | `v_registry_entry` | registry lists: microenterprise declarations, taxpayers and cash registers subject to deregistration, taxpayers liquidated in 2017 |
 | `v_mining_export`, `mining_export_country` | product exports, quantities, customs values and translated destinations |
 | `v_mining_tax_payment`, `v_mining_state_duty` | taxpayer-level mining payments and duties in AMD for every published edition, flagged with `is_preferred_edition` |
@@ -113,7 +111,7 @@ Open the notebook for your language and choose **Run → Run All Cells**. To ope
 | `source_note`, `translation` | trilingual headings/notes and translation provenance |
 | `qc_summary`, `qc_unmapped_numeric_cell` | repeatable data-quality controls |
 
-See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [name and NACE enrichment](docs/en/enrichment.md), [data quality](docs/en/data_quality.md), [maintenance](docs/en/maintenance.md) and the [data dictionary](docs/data_dictionary.md).
+See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [data quality](docs/en/data_quality.md), [maintenance](docs/en/maintenance.md) and the [data dictionary](docs/data_dictionary.md).
 
 ## Repository layout
 
@@ -128,7 +126,6 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 │   ├── parsers/                family-specific normalization
 │   ├── translations.py         persistent hy/en/ru translation memory
 │   ├── reference.py            generated names and sectors (with register.py and licences.py)
-│   ├── karg.py                 resumable source-backed Karg names and detailed NACE codes
 │   ├── build.py                atomic DuckDB rebuild and quality checks
 │   └── docs.py                 generated inventories and data dictionary
 ├── sql/
@@ -153,8 +150,7 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 - Values retain their published units; no implicit scaling is applied. Major rankings and mining customs values use thousand AMD; mining payments/duties and inspection results use AMD; the electronic-reporting note also uses million AMD, counts and percent.
 - Empty cells, zero values and `X` placeholders are different. Empty cells are null in normalized tables; all original representations remain in `raw_cell`.
 - Official taxpayer names and other proper nouns are not machine-translated. English company names supplied by mining workbooks are retained as source data.
-- The exception is the 3,137 taxpayers of the preferred major-taxpayer rankings: their English and Russian names and NACE sectors (`taxpayer_name_en/ru`, `nace_section`) are generated reference data, not official SRC data, and no row has been reviewed by a person. Check `method`, `basis` and `confidence` before relying on them.
-- Independent Karg `karg_*` fields cover 3,169 TINs from any ranking edition. They are source-backed secondary data, not official SRC data, and never replace the generated reference fields or mining source names.
+- The exception is the 3,137 taxpayers of the major-taxpayer rankings: their English and Russian names and NACE sectors (`taxpayer_name_en/ru`, `nace_section`) are generated reference data, not official SRC data, and no row has been reviewed by a person. Check `method`, `basis` and `confidence` before relying on them.
 - Original and recalculated editions are both preserved. `v_major_taxpayer_latest` selects an edition but does not turn cumulative quarters into monthly values.
 - SRC published two workbooks for the 2022 mining payments and none for 2023: the 2023 heading links the first 2022 file. Both are preserved; totals must go through `is_preferred_edition` or the `*_latest` views, otherwise 2022 is counted twice.
 - Registry lists (`v_registry_entry`) fill a column only for the families whose workbooks print it; the cash-register list has one row per device, so a TIN repeats. PDF documents have a `meta_file` row and no cells.

@@ -1,6 +1,6 @@
 # Sources and coverage
 
-The primary tax-statistics source is the State Revenue Committee of the Republic of Armenia (SRC): [Information on taxpayers, menu 120](https://www.src.am/am/getMenusContents/120). The [Russian](https://www.src.am/ru/getMenusContents/120) and [English](https://www.src.am/en/getMenusContents/120) interfaces were collected as well. A separate, secondary [Karg enrichment source](enrichment.md) supplies EN/RU names and NACE for the 3,169 major-taxpayer TINs; it is not part of the SRC publications.
+The authoritative source is the State Revenue Committee of the Republic of Armenia (SRC): [Information on taxpayers, menu 120](https://www.src.am/am/getMenusContents/120). The [Russian](https://www.src.am/ru/getMenusContents/120) and [English](https://www.src.am/en/getMenusContents/120) interfaces were collected as well.
 
 ## How documents are discovered
 
