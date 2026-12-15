@@ -158,4 +158,4 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 - Some recent location fields contain full addresses rather than a region or city. They are preserved and translated as printed, not geocoded.
 - No translation is represented as human-reviewed. The 216 terminology overrides were prepared without human review as well; `translation.reviewed` becomes true only for a row that a person marks in `overrides.csv`.
 
-Data source: State Revenue Committee of the Republic of Armenia, <https://www.src.am>. No licence for repository code has been selected; source-data rights remain with the original publisher.
+Data source: State Revenue Committee of the Republic of Armenia, <https://www.src.am>. Repository code is available under the [MIT License](LICENSE); source-data rights remain with the original publisher.
