@@ -1,10 +1,20 @@
 text_id,hy,en,ru,method,reviewed
-translation_c14643f37f0fdd5b,(դրամ),penny,(драм),mymemory_en+mymemory_ru,false
+translation_c14643f37f0fdd5b,(դրամ),,,,false
 translation_555cd318f3c5561f,* արդյունքներն ամփոփելիս հաշվի են առնված նաև կազմելու պահի դրությամբ գանգատարկման և դատական կարգով բողոքարկման արդյունքները,"* When summarizing the results, the outcomes of complaints and judicial appeals as of the time of compilation have also been taken into account.",* При подведении итогов также учтены результаты обжалования и судебного обжалования на момент составления.,mymemory_en+mymemory_ru,false
 translation_6d0b61df42a403fb,**-պետական բյուջե վճարված հարկերն ըստ հարկատեսակների հաշվառվել են հետևյալ տրամաբանությամբ.Միասնական հաշվից ըստ հարկատեսակների մարումներին գումարվել է ըստ տվյալ հարկատեսակի մաքսային մուտքերը,**- Taxes paid to the state budget by tax types have been accounted for according to the following logic: Customs revenues by tax type have been added to the payments from the single account by tax type.,"**- Налоги, уплаченные в государственный бюджет, по видам налогов были учтены по следующей логике: к выплатам с единого счета по видам налогов были добавлены таможенные поступления по данному виду налога.",mymemory_en+mymemory_ru,false
 translation_ce411e77de6ebd90,**-պետական բյուջե վճարված հարկերն ըստ հարկատեսակների հաշվառվել են հետևյալ տրամաբանությամբ.Միասնական հաշվից ըստ հարկատեսակների մարումներից հանած համապատասխան հարկատեսակի վերադաձները միասնական հաշիվ գումարած ըստ տվյալ հարկատեսակի մաքսային մուտքեր:,"**- Taxes paid to the state budget by tax types have been accounted for according to the following logic: Refunds of the corresponding tax type from payments by tax types from the single account, plus customs revenues by that tax type.","**- Налоги, уплаченные в государственный бюджет, по видам налогов были учтены по следующей логике: возвраты соответствующего вида налога, вычтенные из платежей по видам налогов с единого счета, плюс таможенные поступления по данному виду налога.",mymemory_en+mymemory_ru,false
 translation_ff90d2780759e15f,"*-հաշվարկվել է Հարկային օրենսգրքի 18--րդ հոդվածի 4-րդ կետի համաձայն՝ Հարկի (այդ թվում՝ կանխավճարի), տույժի և (կամ) տուգանքի վճարումը համարվում է կատարված վճարողին սպասարկող բանկի վճարման հանձնարարականի հիման վրա Հայաստանի Հանրապետության կենտրոնական բանկի կողմից միասնական գանձապետական հաշվին գումարի հաշվեգրման օրը:","*- Calculated in accordance with Article 18, Paragraph 4 of the Tax Code. The payment of tax (including advance payment), penalty and/or fine is considered made on the date when the Central Bank of the Republic of Armenia credits the amount to the single treasury account based on the payment order of the bank serving the taxpayer.","* - Рассчитано в соответствии с пунктом 4 статьи 18 Налогового кодекса. Уплата налога (включая авансовый платеж), пени и (или) штрафа считается произведенной в день зачисления суммы на единый казначейский счет Центральным банком Республики Армения на основании платежного поручения банка, обслуживающего плательщика.",mymemory_en+mymemory_ru,false
 translation_088f01125022a816,"*-հաշվարկվել է Հարկային օրենսգրքի 18-րդ հոդվածի 4-րդ կետի համաձայն՝ Հարկի (այդ թվում՝ կանխավճարի), տույժի և (կամ) տուգանքի վճարումը համարվում է կատարված վճարողին սպասարկող բանկի վճարման հանձնարարականի հիման վրա Հայաստանի Հանրապետության կենտրոնական բանկի կողմից միասնական գանձապետական հաշվին գումարի հաշվեգրման օրը","*- Calculated in accordance with Article 18, Paragraph 4 of the Tax Code. The payment of tax (including advance payment), penalty, and/or fine is considered made on the date when the Central Bank of the Republic of Armenia credits the amount to the single treasury account based on the payment order of the bank serving the taxpayer.","* — рассчитано в соответствии с пунктом 4 статьи 18 Налогового кодекса. Уплата налога (в том числе авансового платежа), пени и (или) штрафа считается произведенной в день зачисления суммы на единый казначейский счет Центральным банком Республики Армения на основании платежного поручения банка, обслуживающего плательщика.",mymemory_en+mymemory_ru,false
+translation_821a0fd30247a2f0,"01.01.2018թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2018,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2018",structured_title_en+structured_title_ru,false
+translation_0db5be3870ac396b,"01.01.2019թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2019,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2019",structured_title_en+structured_title_ru,false
+translation_e06176389d11789a,"01.01.2020թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2020,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2020",structured_title_en+structured_title_ru,false
+translation_b804432a7115fb85,"01.01.2021թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2021,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2021",structured_title_en+structured_title_ru,false
+translation_deeec718f925c73e,"01.01.2022թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2022,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2022",structured_title_en+structured_title_ru,false
+translation_89fbdf70d874e80e,"01.01.2023թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2023,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2023",structured_title_en+structured_title_ru,false
+translation_518b72be8f309518,"01.01.2024թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2024,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2024",structured_title_en+structured_title_ru,false
+translation_c3c029f0cdea92f3,"01.01.2025թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2025,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2025",structured_title_en+structured_title_ru,false
+translation_f134bacce4ff9b69,"01.01.2026թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.01.2026,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.01.2026",structured_title_en+structured_title_ru,false
+translation_e35a3f740d959dd2,"01.09.2018թ. դրությամբ ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկ",List of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them as of 01.09.2018,"Список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций по состоянию на 01.09.2018",structured_title_en+structured_title_ru,false
 translation_fd1b1c89a8b983aa,10--ապատիկ,10x,10-кратный,mymemory_en+mymemory_ru,false
 translation_b5f722c548dda436,10-ապատիկ,10-fold,10-кратный,mymemory_en+mymemory_ru,false
 translation_6b2e2696329965da,10000-ապատիկ,"10,000-fold",10 000-кратный,mymemory_en+mymemory_ru,false
@@ -50,16 +60,16 @@ translation_4054fda81f4a1363,2024թ. հարկային տարվա ընթացքո�
 translation_35cae6d6706558eb,2024թ. հարկային տարվա ընթացքում աշխատողի՝ աշխատանքի ընդունումը Հայաստանի Հանրապետության օրենսդրությամբ սահմանված կարգով չգրանցած և (կամ) գրանցման հայտ չներկայացրած հարկ վճարողների ցանկի,List of taxpayers that failed to register employment or submit registration notices as required in 2024,"Список налогоплательщиков, не зарегистрировавших приём работников или не подавших уведомления в 2024 году",structured_title_en+structured_title_ru,false
 translation_812b6ba4874f67e3,2025 թվականի հարկային տարվա արդյունքներով հարկային վնասներ հայտարարագրած հարկ վճարողների,Taxpayers who reported tax losses for the 2025 tax year,"Налогоплательщики, заявившие налоговые убытки по итогам налогового года 2025",mymemory_en+mymemory_ru,false
 translation_38a495bef8f1e383,"2025 թվականի տարեկան պետական տուրքի համար վճարվել է 22.01.2026թ- 11.124.998 ՀՀ դրամ, 22.01.2026թ-1.110.000 ՀՀ դրամ","For the 2025 annual state fee, AMD 11,124,998 was paid on January 22, 2026, and AMD 1,110,000 was paid on January 22, 2026.","За ежегодную государственную пошлину за 2025 год уплачено 22.01.2026 г. — 11 124 998 драмов РА, 22.01.2026 г. — 1 110 000 драмов РА",mymemory_en+mymemory_ru,false
-translation_b7ac26a009577b0c,2025_1 Եռ,2025_1 Three,2025_1 Три,mymemory_en+mymemory_ru,false
-translation_ebf08c436b4bf900,2025_3 Եռ,2025_3 Three,2025_3 Ереван,mymemory_en+mymemory_ru,false
-translation_e20ee506818637ca,2025_4Եռ,2025_4Wed,2025_4Ерр,mymemory_en+mymemory_ru,false
+translation_b7ac26a009577b0c,2025_1 Եռ,2025 Q1,"2025, 1 кв.",structured_note_en+structured_note_ru,false
+translation_ebf08c436b4bf900,2025_3 Եռ,2025 Q3,"2025, 3 кв.",structured_note_en+structured_note_ru,false
+translation_e20ee506818637ca,2025_4Եռ,2025 Q4,"2025, 4 кв.",structured_note_en+structured_note_ru,false
 translation_1423ba048c48b80a,2025թ.,2025,2025 г.,mymemory_en+mymemory_ru,false
 translation_8ed81da83935e512,2025թ. հարկային տարվա ընթացքում աշխատողի՝ աշխատանքի ընդունումը Հայաստանի Հանրապետության օրենսդրությամբ սահմանված կարգով չգրանցած և (կամ) գրանցման հայտ չներկայացրած հարկ վճարողների,"Taxpayers who, during the 2025 tax year, did not register the hiring of an employee in accordance with the procedure established by the legislation of the Republic of Armenia and/or did not submit an application for registration","Налогоплательщики, которые в течение налогового года 2025 г. не зарегистрировали прием на работу работника в порядке, установленном законодательством Республики Армения, и (или) не подали заявление о регистрации",mymemory_en+mymemory_ru,false
 translation_3c9e8f31d289a8ea,2025թ. հարկային տարվա ընթացքում աշխատողի՝ աշխատանքի ընդունումը Հայաստանի Հանրապետության օրենսդրությամբ սահմանված կարգով չգրանցած և (կամ) գրանցման հայտ չներկայացրած հարկ վճարողների ցանկ,List of taxpayers that failed to register employment or submit registration notices as required in 2025,"Список налогоплательщиков, не зарегистрировавших приём работников или не подавших уведомления в 2025 году",structured_title_en+structured_title_ru,false
 translation_07d54067e1fc3f3a,2025թ.-ի համար հաշվարկված պետական տուրքի գումարի մարումը իրականացվել է 15.01.2024թ. -ին կատարված վճարման արդյունքում ԱՀՔ -ում առաջացած գերավճարի հաշվին,"The payment of the state duty amount calculated for 2025 was made from the overpayment generated in the State Revenue Committee as a result of the payment made on January 15, 2024.","Уплата суммы государственного сбора, начисленной на 2025 год, была произведена за счет переплаты, образовавшейся в Едином расчетном центре (ЕРЦ) в результате платежа, осуществленного 15.01.2024 г.",mymemory_en+mymemory_ru,false
-translation_7e5587797a715939,2026_1 Եռ,2026_1 Three,2026_1 Трехкомнатная,mymemory_en+mymemory_ru,false
-translation_acc11755c949b897,2026_2Եռ,2026_2Eer,2026_2Ерр,mymemory_en+mymemory_ru,false
-translation_055aac9e43e2d2b5,2026_3Եռ,2026_3E,2026_3Ер,mymemory_en+mymemory_ru,false
+translation_7e5587797a715939,2026_1 Եռ,2026 Q1,"2026, 1 кв.",structured_note_en+structured_note_ru,false
+translation_acc11755c949b897,2026_2Եռ,2026 Q2,"2026, 2 кв.",structured_note_en+structured_note_ru,false
+translation_055aac9e43e2d2b5,2026_3Եռ,2026 Q3,"2026, 3 кв.",structured_note_en+structured_note_ru,false
 translation_379c733f6bac7ce4,30.06.2020թ. դրությամբ հարկ վճարողների կողմից ՀՀ պետական բյուջե վճարված հարկերի և վճարների ընդհանուր գումարը (հազ. դրամ),Total taxes and payments paid by taxpayers to the RA state budget as of 30.06.2020 (thousand AMD),"Общая сумма налогов и платежей, уплаченных налогоплательщиками в государственный бюджет РА по состоянию на 30.06.2020 (тыс. драмов)",structured_note_en+structured_note_ru,false
 translation_2e0c0f475a1b41c3,30.06.2021թ. դրությամբ հարկ վճարողների կողմից ՀՀ պետական բյուջե վճարված հարկերի և վճարների ընդհանուր գումարը (հազ. դրամ),Total taxes and payments paid by taxpayers to the RA state budget as of 30.06.2021 (thousand AMD),"Общая сумма налогов и платежей, уплаченных налогоплательщиками в государственный бюджет РА по состоянию на 30.06.2021 (тыс. драмов)",structured_note_en+structured_note_ru,false
 translation_1e2bc58a6b60a9ba,30.06.2022թ. դրությամբ հարկ վճարողների կողմից ՀՀ պետական բյուջե վճարված հարկերի և վճարների ընդհանուր գումարը (հազ. դրամ),Total taxes and payments paid by taxpayers to the RA state budget as of 30.06.2022 (thousand AMD),"Общая сумма налогов и платежей, уплаченных налогоплательщиками в государственный бюджет РА по состоянию на 30.06.2022 (тыс. драмов)",structured_note_en+structured_note_ru,false
@@ -89,6 +99,8 @@ translation_f973c0dab5083153,31.12.2024թ. դրությամբ հարկ վճար�
 translation_22cf2a3b2f1fdac5,31.12.2025թ. դրությամբ հարկ վճարողների կողմից ՀՀ պետական բյուջե վճարված հարկերի և վճարների ընդհանուր գումարը (հազ. դրամ),Total taxes and payments paid by taxpayers to the RA state budget as of 31.12.2025 (thousand AMD),"Общая сумма налогов и платежей, уплаченных налогоплательщиками в государственный бюджет РА по состоянию на 31.12.2025 (тыс. драмов)",structured_note_en+structured_note_ru,false
 translation_2f77131aa5d04b22,50-ապատիկ,,,,false
 translation_96fab34d8cd7a890,500 - ապատիկ,,,,false
+translation_d73da64d6f80d101,"hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ հարկային մարմնում հաշվառված, սակայն ՀՀ ԱՆ իրավաբանական անձանց պետական ռեգիստրի գործակալության կողմից պետական գրանցում (հաշվառում) չունեցող հարկ վճարողների",Taxpayers subject to deregistration by the tax authority: registered with the tax authority but lacking state registration with the State Register Agency of Legal Entities of the RA Ministry of Justice,"Налогоплательщики, подлежащие снятию с учёта налоговым органом: состоящие на учёте в налоговом органе, но не имеющие государственной регистрации в Агентстве государственного регистра юридических лиц Минюста РА",structured_note_en+structured_note_ru,false
+translation_5164453716e85be6,"hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ հարկային մարմնում հաշվառված, սակայն ՀՀ կենտրոնական բանկի կողմից պետական գրանցում (հաշվառում) չունեցող հարկ վճարողների",Taxpayers subject to deregistration by the tax authority: registered with the tax authority but lacking state registration with the Central Bank of the RA,"Налогоплательщики, подлежащие снятию с учёта налоговым органом: состоящие на учёте в налоговом органе, но не имеющие государственной регистрации в Центральном банке РА",structured_note_en+structured_note_ru,false
 translation_cb7aa43f53141391,"ԱԱՀ դեբետային (փոխհատուցվող) գումարների միասնական հաշվին մուտքագրման դիմումների ստացման ամսաթվից մինչև դրանց միասնական հաշվին մուտքագրման միջին ժամանակահատվածը 2018 թվականի երրորդ եռամսյակում կազմել է 25,1 օրացուցային օր:",The average time from receipt of an application to credit a VAT debit (refundable) amount to its crediting to the unified account was 25.1 calendar days in Q3 2018.,"Средний срок от получения заявления на зачисление дебетовой (возмещаемой) суммы НДС до её зачисления на единый счёт в III квартале 2018 года составил 25,1 календарного дня.",structured_note_en+structured_note_ru,false
 translation_d72df40e9d6e7e04,ԱԱՀ վճարող,,,,false
 translation_5d0c0c4af5484625,ԱԱՀ վճարողներ,,,,false
@@ -195,8 +207,8 @@ translation_0c97613526d8b04f,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, Հ. ՇԻՐԱԶ
 translation_0a498811641138a5,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՉԱՐԵՆՑԻ 4","Aragatsotn, Ashtarak, Charentsi 4","Арагацотн, Аштарак, Чаренци 4",address_transliteration_en+address_transliteration_ru,false
 translation_41861b7fc9bb06d6,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, Ս. ԹՈՐՈՍՅԱՆ Փ. 6","Aragatsotn, Ashtarak, S. Torosyan Street 6","Арагацотн, Аштарак, С. Торосян Улица 6",address_transliteration_en+address_transliteration_ru,false
 translation_cde63bd0fb6cf5cb,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՍՈՒՐԲ ՍԱՐԳԻՍԻ 40Ա","Aragatsotn, Ashtarak, Surb Sargisi 40A","Арагацотн, Аштарак, Сурб Саргиси 40А",address_transliteration_en+address_transliteration_ru,false
-translation_d3f565efae302963,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՏԻԳՐԱՆ ՄԵԾԻ Փ. 22Բ ԲՆ.12","Aragatsotn, Ashtarak, Tigran Metsi Street 22B Bnakaran12","Арагацотн, Аштарак, Тигран Меци Улица 22Б Бнакаран12",address_transliteration_en+address_transliteration_ru,false
-translation_ba24fc1a24a46861,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՏԻԳՐԱՆ ՄԵԾԻ Փ. 28 ԲՆ.18","Aragatsotn, Ashtarak, Tigran Metsi Street 28 Bnakaran18","Арагацотн, Аштарак, Тигран Меци Улица 28 Бнакаран18",address_transliteration_en+address_transliteration_ru,false
+translation_d3f565efae302963,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՏԻԳՐԱՆ ՄԵԾԻ Փ. 22Բ ԲՆ.12","Aragatsotn, Ashtarak, Tigran Metsi Street 22B Apartment 12","Арагацотн, Аштарак, Тигран Меци Улица 22Б Квартира 12",address_transliteration_en+address_transliteration_ru,false
+translation_ba24fc1a24a46861,"ԱՐԱԳԱԾՈՏՆ, ԱՇՏԱՐԱԿ, ՏԻԳՐԱՆ ՄԵԾԻ Փ. 28 ԲՆ.18","Aragatsotn, Ashtarak, Tigran Metsi Street 28 Apartment 18","Арагацотн, Аштарак, Тигран Меци Улица 28 Квартира 18",address_transliteration_en+address_transliteration_ru,false
 translation_9b9841f20e16043d,"ԱՐԱԳԱԾՈՏՆ, ԱՊԱՐԱՆ, ԻՍԱԿՈՎԻ Փ. 6","Aragatsotn, Aparan, Isakovi Street 6","Арагацотн, Апаран, Исакови Улица 6",address_transliteration_en+address_transliteration_ru,false
 translation_ab5e548fec4d8786,"ԱՐԱԳԱԾՈՏՆ, ԱՊԱՐԱՆ, ՀԵՐՈՍԱՄԱՐՏԻ Փ. 2 ՆՐԲ. 4","Aragatsotn, Aparan, Herosamarti Street 2 Lane 4","Арагацотн, Апаран, Херосамарти Улица 2 Переулок 4",address_transliteration_en+address_transliteration_ru,false
 translation_b34edb5f01096f3c,"ԱՐԱԳԱԾՈՏՆ, ԱՊԱՐԱՆ, Վ. ՍԱՐԳՍՅԱՆ Փ. 1 ՆՐԲ. 3","Aragatsotn, Aparan, V. Sargsyan Street 1 Lane 3","Арагацотн, Апаран, В. Саргсян Улица 1 Переулок 3",address_transliteration_en+address_transliteration_ru,false
@@ -208,12 +220,12 @@ translation_c4d47310064f9315,"ԱՐԱԳԱԾՈՏՆ, ԵՂՆԻԿ 999","Aragatsotn, E
 translation_c8429b661eb1bef1,"ԱՐԱԳԱԾՈՏՆ, ԹԱԼԻՆ","Aragatsotn, Talin","Арагацотн, Талин",address_transliteration_en+address_transliteration_ru,false
 translation_c15ba2af7b837346,"ԱՐԱԳԱԾՈՏՆ, ԿԱԹՆԱՂԲՅՈՒՐ","Aragatsotn, Katnaghbyur","Арагацотн, Катнагбюр",address_transliteration_en+address_transliteration_ru,false
 translation_7e02abe99427baa6,"ԱՐԱԳԱԾՈՏՆ, ԿԱՔԱՎԱՁՈՐ","Aragatsotn, Kakavadzor","Арагацотн, Какавадзор",address_transliteration_en+address_transliteration_ru,false
-translation_e851c6edef8f1e1f,"ԱՐԱԳԱԾՈՏՆ, ԿԱՔԱՎԱՁՈՐ, 5-ՐԴ ՓՈՂ.1-ԻՆ ՆՐԲ. 3","Aragatsotn, Kakavadzor, 5-Rd Poghots1-In Lane 3","Арагацотн, Какавадзор, 5-Рд Погоц1-Ин Переулок 3",address_transliteration_en+address_transliteration_ru,false
+translation_e851c6edef8f1e1f,"ԱՐԱԳԱԾՈՏՆ, ԿԱՔԱՎԱՁՈՐ, 5-ՐԴ ՓՈՂ.1-ԻՆ ՆՐԲ. 3","Aragatsotn, Kakavadzor, 5-Rd Street 1-In Lane 3","Арагацотн, Какавадзор, 5-Рд Улица 1-Ин Переулок 3",address_transliteration_en+address_transliteration_ru,false
 translation_c82ce646f930513d,"ԱՐԱԳԱԾՈՏՆ, ՄԵԾԱՁՈՐ, 1 Փ. 1 ՆՐԲ. 18","Aragatsotn, Metsadzor, 1 Street 1 Lane 18","Арагацотн, Мецадзор, 1 Улица 1 Переулок 18",address_transliteration_en+address_transliteration_ru,false
 translation_3f5e1d12b2d8f097,"ԱՐԱԳԱԾՈՏՆ, ՄԵԾԱՁՈՐ, 2 Փ. 4 ՓԿՂ. 3","Aragatsotn, Metsadzor, 2 Street 4 Dead-End Street 3","Арагацотн, Мецадзор, 2 Улица 4 Тупик 3",address_transliteration_en+address_transliteration_ru,false
 translation_523a2da39751bfa1,"ԱՐԱԳԱԾՈՏՆ, ՄԵԾԱՁՈՐ, 4 Փ. 9","Aragatsotn, Metsadzor, 4 Street 9","Арагацотн, Мецадзор, 4 Улица 9",address_transliteration_en+address_transliteration_ru,false
 translation_6707a1022fce6d32,"ԱՐԱԳԱԾՈՏՆ, ՆՈՐ ԱՄԱՆՈՍ 999","Aragatsotn, Nor Amanos 999","Арагацотн, Нор Аманос 999",address_transliteration_en+address_transliteration_ru,false
-translation_cc0101ec17d5045c,"ԱՐԱԳԱԾՈՏՆ, ՈՍԿԵՎԱԶ, ԱՐԱԳԱԾԻ ՓՈՂ 7-ՐԴ ՆՐԲ. Տ.4","Aragatsotn, Voskevaz, Aragatsi Pogh 7-Rd Lane Tun4","Арагацотн, Воскеваз, Арагаци Пог 7-Рд Переулок Тун4",address_transliteration_en+address_transliteration_ru,false
+translation_cc0101ec17d5045c,"ԱՐԱԳԱԾՈՏՆ, ՈՍԿԵՎԱԶ, ԱՐԱԳԱԾԻ ՓՈՂ 7-ՐԴ ՆՐԲ. Տ.4","Aragatsotn, Voskevaz, Aragatsi Pogh 7-Rd Lane House 4","Арагацотн, Воскеваз, Арагаци Пог 7-Рд Переулок Дом 4",address_transliteration_en+address_transliteration_ru,false
 translation_85d7f6db54797b80,"ԱՐԱԳԱԾՈՏՆ, ՎԱՐԴԵՆՈՒՏ, 2 Փ. 1 ՓԿՂ. 5","Aragatsotn, Vardenut, 2 Street 1 Dead-End Street 5","Арагацотн, Варденут, 2 Улица 1 Тупик 5",address_transliteration_en+address_transliteration_ru,false
 translation_784c2f803a1eb346,"ԱՐԱԳԱԾՈՏՆ, ՎԵՐԻՆ ԲԱԶՄԱԲԵՐԴ","Aragatsotn, Verin Bazmaberd","Арагацотн, Верин Базмаберд",address_transliteration_en+address_transliteration_ru,false
 translation_afbb1d90709fe829,"ԱՐԱԳԱԾՈՏՆ, ՕՇԱԿԱՆ, ՁԱԽԱՓ 27 4","Aragatsotn, Oshakan, Dzakhap 27 4","Арагацотн, Ошакан, Дзахап 27 4",address_transliteration_en+address_transliteration_ru,false
@@ -269,12 +281,12 @@ translation_6381ea19d6077287,"ԱՐԱՐԱՏ, ԲԱՂՐԱՄՅԱՆ, Ե. ՉԱՐԵՆՑ
 translation_b0fce3a444e9f4b1,"ԱՐԱՐԱՏ, ԲԱՐՁՐԱՇԵՆ, Մ. ՄԱՇՏՈՑԻ Փ. 71","Ararat, Bardzrashen, M. Mashtotsi Street 71","Арарат, Бардзрашен, М. Маштоци Улица 71",address_transliteration_en+address_transliteration_ru,false
 translation_0a476cab0a1c204e,"ԱՐԱՐԱՏ, ԲՅՈՒՐԱՎԱՆ, Ե. ՉԱՐԵՆՑԻ Փ. 2","Ararat, Byuravan, E. Charentsi Street 2","Арарат, Бюраван, Е. Чаренци Улица 2",address_transliteration_en+address_transliteration_ru,false
 translation_d129e804f728ef3c,"ԱՐԱՐԱՏ, ԲՈՒՐԱՍՏԱՆ, Ե. ՉԱՐԵՆՑԻ Փ. 13","Ararat, Burastan, E. Charentsi Street 13","Арарат, Бурастан, Е. Чаренци Улица 13",address_transliteration_en+address_transliteration_ru,false
-translation_e02b575de83d18f6,"ԱՐԱՐԱՏ, Գ.ԱՐԱՐԱՏ, ԹԵՎՈՍՅԱՆ Փ. 43","Ararat, G.Ararat, Tevosyan Street 43","Арарат, Г.Арарат, Тевосян Улица 43",address_transliteration_en+address_transliteration_ru,false
-translation_008babef7d726b4e,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 3 ԹՂՄ. 1 11","Ararat, G.Masis, 3 Block 1 11","Арарат, Г.Масис, 3 Квартал 1 11",address_transliteration_en+address_transliteration_ru,false
-translation_c1f75c44e4f7ed4d,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 3-ՐԴ ԹԱՂ 18 25","Ararat, G.Masis, 3-Rd Tagh 18 25","Арарат, Г.Масис, 3-Рд Таг 18 25",address_transliteration_en+address_transliteration_ru,false
-translation_d94c68d4e312e7a6,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 5-ՐԴ ՓՈՂ. 34 49","Ararat, G.Masis, 5-Rd Street 34 49","Арарат, Г.Масис, 5-Рд Улица 34 49",address_transliteration_en+address_transliteration_ru,false
-translation_b9d2cc613ab919c1,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 9 Փ. 16","Ararat, G.Masis, 9 Street 16","Арарат, Г.Масис, 9 Улица 16",address_transliteration_en+address_transliteration_ru,false
-translation_00e6b4f2668c5bf8,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, ԱՐԱՐԱՏՅԱՆ ՓՈՂՈՑ 6","Ararat, G.Masis, Araratyan Street 6","Арарат, Г.Масис, Араратян Улица 6",address_transliteration_en+address_transliteration_ru,false
+translation_e02b575de83d18f6,"ԱՐԱՐԱՏ, Գ.ԱՐԱՐԱՏ, ԹԵՎՈՍՅԱՆ Փ. 43","Ararat, Ararat Village, Tevosyan Street 43","Арарат, Село Арарат, Тевосян Улица 43",address_transliteration_en+address_transliteration_ru,false
+translation_008babef7d726b4e,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 3 ԹՂՄ. 1 11","Ararat, Masis Village, 3 Block 1 11","Арарат, Село Масис, 3 Квартал 1 11",address_transliteration_en+address_transliteration_ru,false
+translation_c1f75c44e4f7ed4d,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 3-ՐԴ ԹԱՂ 18 25","Ararat, Masis Village, 3-Rd Tagh 18 25","Арарат, Село Масис, 3-Рд Таг 18 25",address_transliteration_en+address_transliteration_ru,false
+translation_d94c68d4e312e7a6,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 5-ՐԴ ՓՈՂ. 34 49","Ararat, Masis Village, 5-Rd Street 34 49","Арарат, Село Масис, 5-Рд Улица 34 49",address_transliteration_en+address_transliteration_ru,false
+translation_b9d2cc613ab919c1,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, 9 Փ. 16","Ararat, Masis Village, 9 Street 16","Арарат, Село Масис, 9 Улица 16",address_transliteration_en+address_transliteration_ru,false
+translation_00e6b4f2668c5bf8,"ԱՐԱՐԱՏ, Գ.ՄԱՍԻՍ, ԱՐԱՐԱՏՅԱՆ ՓՈՂՈՑ 6","Ararat, Masis Village, Araratyan Street 6","Арарат, Село Масис, Араратян Улица 6",address_transliteration_en+address_transliteration_ru,false
 translation_9ebd84243f36325f,"ԱՐԱՐԱՏ, ԳԵՂԱՆԻՍՏ, 13 Փ. 1 ՓԿՂ. 3","Ararat, Geghanist, 13 Street 1 Dead-End Street 3","Арарат, Геганист, 13 Улица 1 Тупик 3",address_transliteration_en+address_transliteration_ru,false
 translation_f7ae44f694e57f90,"ԱՐԱՐԱՏ, ԳԵՂԱՆԻՍՏ, 9 Փ. 2","Ararat, Geghanist, 9 Street 2","Арарат, Геганист, 9 Улица 2",address_transliteration_en+address_transliteration_ru,false
 translation_7b1d5a77c4dbcdbd,"ԱՐԱՐԱՏ, ԳԵՏԱԶԱՏ, Գ. ՆԺԴԵՀԻ Փ. 11","Ararat, Getazat, G. Nzhdehi Street 11","Арарат, Гетазат, Г. Нждехи Улица 11",address_transliteration_en+address_transliteration_ru,false
@@ -354,7 +366,7 @@ translation_f68276d07f98c25f,"ԱՐՄԱՎԻՐ, ԱՐԳԱՎԱՆԴ, ԿԵՆՏՐՈՆԱ
 translation_3febb00efeb41df4,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, 3 Փ. 45","Armavir, Armavir, 3 Street 45","Армавир, Армавир, 3 Улица 45",address_transliteration_en+address_transliteration_ru,false
 translation_7ea07956f1e8ebb5,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԱՎԵՏԻՍՅԱՆ Փ. 28 20","Armavir, Armavir, Avetisyan Street 28 20","Армавир, Армавир, Аветисян Улица 28 20",address_transliteration_en+address_transliteration_ru,false
 translation_6f12e0b6dc257d8f,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԲԱՂՐԱՄՅԱՆ 6 18","Armavir, Armavir, Baghramyan 6 18","Армавир, Армавир, Баграмян 6 18",address_transliteration_en+address_transliteration_ru,false
-translation_fc1c6e2d77974188,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԲԱՂՐԱՄՅԱՆ Փ. 27/1 ԲՆ.29","Armavir, Armavir, Baghramyan Street 27/1 Bnakaran29","Армавир, Армавир, Баграмян Улица 27/1 Бнакаран29",address_transliteration_en+address_transliteration_ru,false
+translation_fc1c6e2d77974188,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԲԱՂՐԱՄՅԱՆ Փ. 27/1 ԲՆ.29","Armavir, Armavir, Baghramyan Street 27/1 Apartment 29","Армавир, Армавир, Баграмян Улица 27/1 Квартира 29",address_transliteration_en+address_transliteration_ru,false
 translation_80e0b1241d3ddcee,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԳՐ. ԼՈՒՍԱՎՈՐԻՉԻ 1 ՆՐԲ. 9","Armavir, Armavir, Gr. Lusavorichi 1 Lane 9","Армавир, Армавир, Гр. Лусаворичи 1 Переулок 9",address_transliteration_en+address_transliteration_ru,false
 translation_8a4f8a6c06eb42ee,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԵՐԵՎԱՆՅԱՆ Փ. 40 8","Armavir, Armavir, Erevanyan Street 40 8","Армавир, Армавир, Ереванян Улица 40 8",address_transliteration_en+address_transliteration_ru,false
 translation_e23d49d8291da07b,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԹՈՒՄԱՆՅԱՆ Փ. 36","Armavir, Armavir, Tumanyan Street 36","Армавир, Армавир, Туманян Улица 36",address_transliteration_en+address_transliteration_ru,false
@@ -362,18 +374,18 @@ translation_b2f09e4a614e4f6e,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԹՈՒՄԱՆՅԱՆ
 translation_03d6cee422da3a42,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԼԵՐՄՈՆՏՈՎԻ Փ. 17Ա","Armavir, Armavir, Lermontovi Street 17A","Армавир, Армавир, Лермонтови Улица 17А",address_transliteration_en+address_transliteration_ru,false
 translation_8a82721185d12495,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ԼԵՐՄՈՆՏՈՎԻ Փ. 62","Armavir, Armavir, Lermontovi Street 62","Армавир, Армавир, Лермонтови Улица 62",address_transliteration_en+address_transliteration_ru,false
 translation_bea18ecf9ae1d283,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ Փ. 23 9","Armavir, Armavir, Hanrapetutyan Street 23 9","Армавир, Армавир, Ханрапетутян Улица 23 9",address_transliteration_en+address_transliteration_ru,false
-translation_561f69cd4b74e747,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ Փ. 43 ԲՆ.11","Armavir, Armavir, Hanrapetutyan Street 43 Bnakaran11","Армавир, Армавир, Ханрапетутян Улица 43 Бнакаран11",address_transliteration_en+address_transliteration_ru,false
+translation_561f69cd4b74e747,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ Փ. 43 ԲՆ.11","Armavir, Armavir, Hanrapetutyan Street 43 Apartment 11","Армавир, Армавир, Ханрапетутян Улица 43 Квартира 11",address_transliteration_en+address_transliteration_ru,false
 translation_6b4745c77f470609,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՀԵՐԱՑԻ 1","Armavir, Armavir, Heratsi 1","Армавир, Армавир, Хераци 1",address_transliteration_en+address_transliteration_ru,false
 translation_290cb960f32ae8c7,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՄԱՇՏՈՑԻ Փ. 137","Armavir, Armavir, Mashtotsi Street 137","Армавир, Армавир, Маштоци Улица 137",address_transliteration_en+address_transliteration_ru,false
 translation_5241602d5da15087,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, ՍԱՅԱԹ-ՆՈՎԱ Փ. 3 ՆՐԲ. 8","Armavir, Armavir, Sayat-Nova Street 3 Lane 8","Армавир, Армавир, Саят-Нова Улица 3 Переулок 8",address_transliteration_en+address_transliteration_ru,false
-translation_2cdca2ad0ce36d83,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, Տ. ՊԵՏՐՈՍՅԱՆ Փ. 29","Armavir, Armavir, House Petrosyan Street 29","Армавир, Армавир, Дом Петросян Улица 29",address_transliteration_en+address_transliteration_ru,false
+translation_2cdca2ad0ce36d83,"ԱՐՄԱՎԻՐ, ԱՐՄԱՎԻՐ, Տ. ՊԵՏՐՈՍՅԱՆ Փ. 29","Armavir, Armavir, T. Petrosyan Street 29","Армавир, Армавир, Т. Петросян Улица 29",address_transliteration_en+address_transliteration_ru,false
 translation_b5ad43b8e46a62ef,"ԱՐՄԱՎԻՐ, ԱՐՇԱԼՈՒՅՍ, ԼՃԱՓՆՅԱ Փ. 14","Armavir, Arshaluys, Lchapnya Street 14","Армавир, Аршалуйс, Лчапня Улица 14",address_transliteration_en+address_transliteration_ru,false
 translation_6a77bd8ddf1dae4d,"ԱՐՄԱՎԻՐ, ԲԱՂՐԱՄՅԱՆ(ՎԱՂԱՐՇԱՊԱՏ), ԲԱՂՐԱՄՅԱՆ 40","Armavir, Baghramyan(Vagharshapat), Baghramyan 40","Армавир, Баграмян(Вагаршапат), Баграмян 40",address_transliteration_en+address_transliteration_ru,false
-translation_579c61c68b036063,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ","Armavir, G.Armavir","Армавир, Г.Армавир",address_transliteration_en+address_transliteration_ru,false
-translation_20eaa1b2bf873b32,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, ԵՐԵՎԱՆՅԱՆ 42Ա","Armavir, G.Armavir, Erevanyan 42A","Армавир, Г.Армавир, Ереванян 42А",address_transliteration_en+address_transliteration_ru,false
-translation_3561be94b77b3e9f,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, ՋԻՎԱՆՈՒ 13 4","Armavir, G.Armavir, Jivanu 13 4","Армавир, Г.Армавир, Дживану 13 4",address_transliteration_en+address_transliteration_ru,false
-translation_8adca1e37a9d2462,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, Տ.ՊԵՏՐՈՍՅԱՆ 19","Armavir, G.Armavir, Tunpetrosyan 19","Армавир, Г.Армавир, Тунпетросян 19",address_transliteration_en+address_transliteration_ru,false
-translation_86cb71a169198baa,"ԱՐՄԱՎԻՐ, ԳԱՅ, Գ. ԳԱՅ","Armavir, Gay, G. Gay","Армавир, Гай, Г. Гай",address_transliteration_en+address_transliteration_ru,false
+translation_579c61c68b036063,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ","Armavir, Armavir Village","Армавир, Село Армавир",address_transliteration_en+address_transliteration_ru,false
+translation_20eaa1b2bf873b32,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, ԵՐԵՎԱՆՅԱՆ 42Ա","Armavir, Armavir Village, Erevanyan 42A","Армавир, Село Армавир, Ереванян 42А",address_transliteration_en+address_transliteration_ru,false
+translation_3561be94b77b3e9f,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, ՋԻՎԱՆՈՒ 13 4","Armavir, Armavir Village, Jivanu 13 4","Армавир, Село Армавир, Дживану 13 4",address_transliteration_en+address_transliteration_ru,false
+translation_8adca1e37a9d2462,"ԱՐՄԱՎԻՐ, Գ.ԱՐՄԱՎԻՐ, Տ.ՊԵՏՐՈՍՅԱՆ 19","Armavir, Armavir Village, T.Petrosyan 19","Армавир, Село Армавир, Т.Петросян 19",address_transliteration_en+address_transliteration_ru,false
+translation_86cb71a169198baa,"ԱՐՄԱՎԻՐ, ԳԱՅ, Գ. ԳԱՅ","Armavir, Gay, Gay Village","Армавир, Гай, Село Гай",address_transliteration_en+address_transliteration_ru,false
 translation_fec2343bdf486c08,"ԱՐՄԱՎԻՐ, ԵՐԱՍԽԱՀՈՒՆ, 17 Փ. 1","Armavir, Eraskhahun, 17 Street 1","Армавир, Ерасхахун, 17 Улица 1",address_transliteration_en+address_transliteration_ru,false
 translation_243be398b5a5a3ae,"ԱՐՄԱՎԻՐ, ՀԱՅԹԱՂ, ԹՈՒՄԱՆՅԱՆ Փ. 8","Armavir, Haytagh, Tumanyan Street 8","Армавир, Хайтаг, Туманян Улица 8",address_transliteration_en+address_transliteration_ru,false
 translation_248b138053a00fb7,"ԱՐՄԱՎԻՐ, ՀԱՅԿԱՇԵՆ","Armavir, Haykashen","Армавир, Хайкашен",address_transliteration_en+address_transliteration_ru,false
@@ -402,7 +414,7 @@ translation_c045c83964aec1bc,"ԱՐՄԱՎԻՐ, ՍԱՐԴԱՐԱՊԱՏ, 3 Փ. 31","A
 translation_931cb1304db74731,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԱՆԴՐԱՆԻԿԻ Փ. 30","Armavir, Vagharshapat, Andraniki Street 30","Армавир, Вагаршапат, Андраники Улица 30",address_transliteration_en+address_transliteration_ru,false
 translation_2b337b74c6cccb26,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԱՐԱԳԱԾԻ ԶՆԳՎ. 12 44","Armavir, Vagharshapat, Aragatsi Zngv. 12 44","Армавир, Вагаршапат, Арагаци Знгв. 12 44",address_transliteration_en+address_transliteration_ru,false
 translation_0243ee130dabd59a,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԲԱՂՐԱՄՅԱՆ Փ. 24 3","Armavir, Vagharshapat, Baghramyan Street 24 3","Армавир, Вагаршапат, Баграмян Улица 24 3",address_transliteration_en+address_transliteration_ru,false
-translation_65af96dcfba236e2,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, Գ. ՈՍԿԵՀԱՏ","Armavir, Vagharshapat, G. Oskehat","Армавир, Вагаршапат, Г. Оскехат",address_transliteration_en+address_transliteration_ru,false
+translation_65af96dcfba236e2,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, Գ. ՈՍԿԵՀԱՏ","Armavir, Vagharshapat, Oskehat Village","Армавир, Вагаршапат, Село Оскехат",address_transliteration_en+address_transliteration_ru,false
 translation_4aaf41bd93edad41,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԶՎԱՐԹՆՈՑ Փ. 8 ԲՆ. 13","Armavir, Vagharshapat, Zvartnots Street 8 Apartment 13","Армавир, Вагаршапат, Звартноц Улица 8 Квартира 13",address_transliteration_en+address_transliteration_ru,false
 translation_6bb867d93f43625b,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԻՍԱԿՈՎԻ 2 ՓԿՂ. 7","Armavir, Vagharshapat, Isakovi 2 Dead-End Street 7","Армавир, Вагаршапат, Исакови 2 Тупик 7",address_transliteration_en+address_transliteration_ru,false
 translation_2bf32a9130ff7cbb,"ԱՐՄԱՎԻՐ, ՎԱՂԱՐՇԱՊԱՏ, ԻՍԱՀԱԿՅԱՆ Փ. 3","Armavir, Vagharshapat, Isahakyan Street 3","Армавир, Вагаршапат, Исахакян Улица 3",address_transliteration_en+address_transliteration_ru,false
@@ -442,11 +454,15 @@ translation_243826947f539925,ԱՓՆԱԳՅՈՒՂ,Apnagyugh,Апнагюг,address
 translation_75542eed39784ab0,Աբովյան,Abovyan,Абовян,address_transliteration_en+address_transliteration_ru,false
 translation_129439ba3dd00170,Ագարակ,Agarak,Агарак,address_transliteration_en+address_transliteration_ru,false
 translation_5a9093d1193a939a,Ազատան,Azatan,Азатан,address_transliteration_en+address_transliteration_ru,false
+translation_85b3af7b039b3d4e,Ազգային ֆեդերացիա (ԱՖ),National federation (NF),Национальная федерация (НФ),structured_note_en+structured_note_ru,false
 translation_e4cbd707b3e5403a,"Ազնիվ, գունավոր, սև և հազվագյուտ մետաղների յուրաքանչյուր հանքավայրի օգտագործման (շահագործման) թույլտվության տրամադրման համար պետական տուրք","State duty for granting a permit to use (operate) each deposit of precious, non-ferrous, ferrous and rare metals","Государственная пошлина за выдачу разрешения на пользование (разработку) каждого месторождения драгоценных, цветных, чёрных и редких металлов",structured_note_en+structured_note_ru,false
 translation_cb2ddc22d202be8e,Ակունք,Akunk,Акунк,address_transliteration_en+address_transliteration_ru,false
 translation_c2d073be8b8d5517,Ակտի (տեղեկանքի) ամսաթիվը,,,,false
+translation_4cde38617ea8c11c,Ակտիվների համախումբ,Pool of assets,Совокупность активов,structured_note_en+structured_note_ru,false
 translation_b34705f4eff5e40d,Ակցիզային հարկ,,,,false
+translation_c7412bd5e338a025,Այլ տիպի ոչ առևտրային կոպերատիվ,Non-commercial cooperative of another type,Некоммерческий кооператив иного типа,structured_note_en+structured_note_ru,false
 translation_fb08c19fa1c14380,Անհատ ձեռնարկատեր (ԱՁ),,,,false
+translation_611651e1b135bf57,Անհատական (ընտանեկան) ձեռնարկություն,Individual (family) enterprise,Индивидуальное (семейное) предприятие,structured_note_en+structured_note_ru,false
 translation_17429ff907c11f27,Անվանում,,,,false
 translation_6d37b83c41db6f93,Առևտրային կոպերատիվ (ԱԿ),,,,false
 translation_fd72577990692353,Ավելացված արժեքի հարկ,,,,false
@@ -455,13 +471,17 @@ translation_d9b049e96bb6fee5,Արագած,Aragats,Арагац,address_translite
 translation_9cb57e25e04c1a6a,Արագածոտն,Aragatsotn,Арагацотн,address_transliteration_en+address_transliteration_ru,false
 translation_2bb187c615a57006,Արագածոտնի մարզ,Aragatsotni Marz,Арагацотни Марз,address_transliteration_en+address_transliteration_ru,false
 translation_3e51f095b32e2eea,Արգավանդ,Argavand,Аргаванд,address_transliteration_en+address_transliteration_ru,false
+translation_1459c70ef24c1d12,Արհեստակցական կազմակերպություն,Trade union organization,Профсоюзная организация,structured_note_en+structured_note_ru,false
+translation_dd74aa49732d0893,Արհեստակցական կազմակերպությունների միություն,Union of trade union organizations,Объединение профсоюзных организаций,structured_note_en+structured_note_ru,false
 translation_4a12dcf4381efd99,Արձանագրության ամսաթիվ,,,,false
 translation_acea3c619b167f62,Արձանագրված պարտավորության գումարը,,,,false
 translation_3ea1852a2b1dc3d4,Արձանագրված պարտավորության գումարը *,Recorded obligation amount *,Сумма зафиксированного обязательства *,structured_note_en+structured_note_ru,false
 translation_2628aaa4fbd1b934,Արմավիր,Armavir,Армавир,address_transliteration_en+address_transliteration_ru,false
+translation_a442e6e23a45d72e,Արտադրական կոպերատիվ,Production cooperative,Производственный кооператив,structured_note_en+structured_note_ru,false
 translation_b001ba41b0a8d10f,Արտահանման երկրները,,,,false
 translation_ab46538343ee3f73,Արտահանումը (ըստ արտադրատեսակների),,,,false
 translation_dedf55b2868bbdaa,Արտոնագրային վճար վճարող,,,,false
+translation_e441ba4a3513d5e9,Արտոնագրային վճարող,Patent fee payer,Плательщик патентного платежа,structured_note_en+structured_note_ru,false
 translation_4352f6e89ed84a78,ԲԱԳՐԱՏԱՇԵՆ,Bagratashen,Баграташен,address_transliteration_en+address_transliteration_ru,false
 translation_bdd9e04ccb3a3ff3,ԲԱԶՄԱԲԵՐԴ,Bazmaberd,Базмаберд,address_transliteration_en+address_transliteration_ru,false
 translation_46dc6f509c9f0165,ԲԱԼԱՀՈՎԻՏ,Balahovit,Балаховит,address_transliteration_en+address_transliteration_ru,false
@@ -482,6 +502,7 @@ translation_428bb45c98544d9b,ԲՋՆԻ,Bjni,Бджни,address_transliteration_en
 translation_00dc0302bdc603c1,ԲՌՆԱԿՈԹ,Brnakot,Брнакот,address_transliteration_en+address_transliteration_ru,false
 translation_cbc8f76b5fba499f,ԲՌՈՒՆ,Brun,Брун,address_transliteration_en+address_transliteration_ru,false
 translation_cb26c82c4af9155d,Բազային տուրքի 10000-ապատիկի չափով,,,,false
+translation_0111a546f935675b,Բարեգործական կազմակերպություն,Charitable organization,Благотворительная организация,structured_note_en+structured_note_ru,false
 translation_7814725a1efa92fd,Բաց բաժնետիրական ընկերություն (ԲԲԸ),,,,false
 translation_bd6217e1ed5c022b,Բելգիա,,,,false
 translation_207b2229f30bf6d8,Բնապահպանական հարկեր՝ ըստ բնապահպանական հարկի և բնօգտագործման վճարների միասնական հարկային հաշվարկների,Environmental taxes under unified calculations of environmental tax and natural resource use fees,Экологические налоги по единым налоговым расчётам экологического налога и платы за пользование природными ресурсами,structured_note_en+structured_note_ru,false
@@ -489,77 +510,77 @@ translation_e2f2566254eadb91,Բնօգտագործման վճարներ,,,,false
 translation_88940b2bdb12f8f4,Բոլոր հարկ վճարողներ,,,,false
 translation_06610eb8ae18a0d1,"Բոլոր հարկ վճարողներ, այդ թվում՝",,,,false
 translation_32a8a5cd67f42d18,Բուլղարիա,,,,false
-translation_681c6851401f1f40,Գ. ԱՉԱՋՈՒՐ,G. Achajur,Г. Ачаджур,address_transliteration_en+address_transliteration_ru,false
-translation_f8800745f6df0c42,Գ. ԲԱԼԱՀՈՎԻՏ,G. Balahovit,Г. Балаховит,address_transliteration_en+address_transliteration_ru,false
-translation_8264521b33ed4edb,Գ. ԿԵՉՈՒՏ,G. Kechut,Г. Кечут,address_transliteration_en+address_transliteration_ru,false
-translation_52f231d399e1beab,Գ. ՀԵՐ-ՀԵՐ,G. Her-Her,Г. Хер-Хер,address_transliteration_en+address_transliteration_ru,false
-translation_6fb4a2f68b144cb6,Գ. ՇԻՆՈՒՀԱՅՐ,G. Shinuhayr,Г. Шинухайр,address_transliteration_en+address_transliteration_ru,false
-translation_22d12dab3de4d793,Գ. Պռոշյան,G. Proshyan,Г. Прошян,address_transliteration_en+address_transliteration_ru,false
-translation_a76cdc0b5cb37eac,Գ. Պտղնի,G. Ptghni,Г. Птгни,address_transliteration_en+address_transliteration_ru,false
-translation_8e40bd134de0678d,Գ.ԱԽՈՒՐՅԱՆ,G.Akhuryan,Г.Ахурян,address_transliteration_en+address_transliteration_ru,false
-translation_0639c31bcdac496a,Գ.ԱՂՁՔ,G.Aghdzk,Г.Агдзк,address_transliteration_en+address_transliteration_ru,false
-translation_b7b3a3ccd0e80e37,Գ.ԱՅԳԱՎԱՆ,G.Aygavan,Г.Айгаван,address_transliteration_en+address_transliteration_ru,false
-translation_36d7ef069f3f409b,Գ.ԱՅՆԹԱՊ,G.Ayntap,Г.Айнтап,address_transliteration_en+address_transliteration_ru,false
-translation_ae0f13dd7f8b9550,Գ.ԱՆԳԵՂԱԿՈԹ,G.Angeghakot,Г.Ангегакот,address_transliteration_en+address_transliteration_ru,false
-translation_92c54b114f9099b6,Գ.ԱՇՈՑՔ,G.Ashotsk,Г.Ашоцк,address_transliteration_en+address_transliteration_ru,false
-translation_f213bd5b9f1ab181,Գ.ԱՌԻՆՋ,G.Arinj,Г.Ариндж,address_transliteration_en+address_transliteration_ru,false
-translation_c2a307b77adfd489,Գ.ԱՎՇԱՐ,G.Avshar,Г.Авшар,address_transliteration_en+address_transliteration_ru,false
-translation_d11ae3910540accb,Գ.ԱՐԱԳԱԾ,G.Aragats,Г.Арагац,address_transliteration_en+address_transliteration_ru,false
-translation_5d775dbd83851bc7,Գ.ԱՐԱԳԱԾԱՎԱՆ,G.Aragatsavan,Г.Арагацаван,address_transliteration_en+address_transliteration_ru,false
-translation_62838b155308c739,Գ.ԱՐԱՄՈՒՍ,G.Aramus,Г.Арамус,address_transliteration_en+address_transliteration_ru,false
-translation_f8465489c273b729,Գ.ԱՐԱՐԱՏ,G.Ararat,Г.Арарат,address_transliteration_en+address_transliteration_ru,false
-translation_5e760280329625f5,Գ.ԱՐԶՆԻ,G.Arzni,Г.Арзни,address_transliteration_en+address_transliteration_ru,false
-translation_1ff525bc62f09087,Գ.ԱՐՄԱՇ,G.Armash,Г.Армаш,address_transliteration_en+address_transliteration_ru,false
-translation_bc9514b5ea34ed59,Գ.ԲԱԼԱՀՈՎԻՏ,G.Balahovit,Г.Балаховит,address_transliteration_en+address_transliteration_ru,false
-translation_0f60b190efa31569,Գ.ԳԱՅ,G.Gay,Г.Гай,address_transliteration_en+address_transliteration_ru,false
-translation_8401c7561bfab550,Գ.ԳԱՌՆԻ,G.Garni,Г.Гарни,address_transliteration_en+address_transliteration_ru,false
-translation_520890844a80d8b6,Գ.ԳԵՂԱԴԻՐ,G.Geghadir,Г.Гегадир,address_transliteration_en+address_transliteration_ru,false
-translation_960e702896f5b294,Գ.ԳԵՂԱՇԵՆ,G.Geghashen,Г.Гегашен,address_transliteration_en+address_transliteration_ru,false
-translation_ad7515f6477610a4,Գ.ԳՆԻՇԻԿ,G.Gnishik,Г.Гнишик,address_transliteration_en+address_transliteration_ru,false
-translation_7370a5dc1a4bd719,Գ.ԳՈՂԹ,G.Goght,Г.Гогт,address_transliteration_en+address_transliteration_ru,false
-translation_1ff03eb00a8f7910,Գ.ԳՈՂԹԱՆԻԿ,G.Goghtanik,Г.Гогтаник,address_transliteration_en+address_transliteration_ru,false
-translation_a3e585995c1fa825,Գ.ԳՈՌԱՎԱՆ,G.Goravan,Г.Гораван,address_transliteration_en+address_transliteration_ru,false
-translation_dc1a4564d9924d02,Գ.ԴՊՐԱԲԱԿ,G.Dprabak,Г.Дпрабак,address_transliteration_en+address_transliteration_ru,false
-translation_f9a79863908c299c,Գ.ԵՐԱՍԽ,G.Eraskh,Г.Ерасх,address_transliteration_en+address_transliteration_ru,false
-translation_2dd5bb514c054463,Գ.Երանոս,G.Eranos,Г.Еранос,address_transliteration_en+address_transliteration_ru,false
-translation_89c316ae2ed76988,Գ.ԶՈՎՈՒՆԻ,G.Zovuni,Г.Зовуни,address_transliteration_en+address_transliteration_ru,false
-translation_6ae2a56a3e5bcd3e,Գ.ԶՈՎՔ,G.Zovk,Г.Зовк,address_transliteration_en+address_transliteration_ru,false
-translation_b33785a057e727a4,Գ.ԼԵՆՈՒՂԻ,G.Lenughi,Г.Ленуги,address_transliteration_en+address_transliteration_ru,false
-translation_7ec69544fac29f22,Գ.ԼԵՌՆԱՀՈՎԻՏ,G.Lernahovit,Г.Лернаховит,address_transliteration_en+address_transliteration_ru,false
-translation_8d21e82b26bea215,Գ.ԾԱՂԿԱՇԵՆ,G.Tsaghkashen,Г.Цагкашен,address_transliteration_en+address_transliteration_ru,false
-translation_3057500c5d59232f,Գ.ԾԱՂԿՈՒՆՔ,G.Tsaghkunk,Г.Цагкунк,address_transliteration_en+address_transliteration_ru,false
-translation_2662cc5820f1ee23,Գ.ԾՈՎԱԿ,G.Tsovak,Г.Цовак,address_transliteration_en+address_transliteration_ru,false
-translation_f84319d15d954637,Գ.ԿԱՐԲԻ,G.Karbi,Г.Карби,address_transliteration_en+address_transliteration_ru,false
-translation_4d519d0416b3f5f8,Գ.ԿԵՆՈՒՂԻ,G.Kenughi,Г.Кенуги,address_transliteration_en+address_transliteration_ru,false
-translation_97c930ce13383071,Գ.ՀԱՅՐԱՎԱՆՔ,G.Hayravank,Г.Хайраванк,address_transliteration_en+address_transliteration_ru,false
-translation_392a3f4d99ee37b1,Գ.ՀԱՐԺԻՍ,G.Harzhis,Г.Харжис,address_transliteration_en+address_transliteration_ru,false
-translation_0ae67b58db32d64c,Գ.ՀԵՐՄՈՆ,G.Hermon,Г.Хермон,address_transliteration_en+address_transliteration_ru,false
-translation_accbcf92061e9685,Գ.ՀՆԱԲԵՐԴ,G.Hnaberd,Г.Хнаберд,address_transliteration_en+address_transliteration_ru,false
-translation_5edebe8342909b6c,Գ.ՀՈՎՏԱՇԱՏ,G.Hovtashat,Г.Ховташат,address_transliteration_en+address_transliteration_ru,false
-translation_1518f8582d0e547e,Գ.ՁՈՐԱՂԲՅՈՒՐ,G.Dzoraghbyur,Г.Дзорагбюр,address_transliteration_en+address_transliteration_ru,false
-translation_5774017b80a090be,Գ.Մ.ՄԱՍՐԻԿ,G.M.Masrik,Г.М.Масрик,address_transliteration_en+address_transliteration_ru,false
-translation_5a781d1ac239bd60,Գ.ՄԱԼԻՇԿԱ,G.Malishka,Г.Малишка,address_transliteration_en+address_transliteration_ru,false
-translation_8351bec8b846c1a7,Գ.ՄԱՍԻՍ,G.Masis,Г.Масис,address_transliteration_en+address_transliteration_ru,false
-translation_105338ebdd1049f3,Գ.ՄԽՉՅԱՆ,G.Mkhchyan,Г.Мхчян,address_transliteration_en+address_transliteration_ru,false
-translation_666320799a83bbe8,Գ.ՆՈՐ-ԿՅԱՆՔ,G.Nor-Kyank,Г.Нор-Кянк,address_transliteration_en+address_transliteration_ru,false
-translation_e197d7f6c4da246c,Գ.ՆՈՒՌՆՈՒՍ,G.Nurnus,Г.Нурнус,address_transliteration_en+address_transliteration_ru,false
-translation_f723c89877eb965b,Գ.ՇԱՀՈՒՄՅԱՆ,G.Shahumyan,Г.Шахумян,address_transliteration_en+address_transliteration_ru,false
-translation_80c5e5a67abfa86b,Գ.ՇԻՇԿԵՐՏ,G.Shishkert,Г.Шишкерт,address_transliteration_en+address_transliteration_ru,false
-translation_2f3a2f28c1cf8dbf,Գ.ՊՌՈՇՅԱՆ,G.Proshyan,Г.Прошян,address_transliteration_en+address_transliteration_ru,false
-translation_9ca85342961fec46,Գ.Պռոշյան,G.Proshyan,Г.Прошян,address_transliteration_en+address_transliteration_ru,false
-translation_6459faf49bb2d3d7,Գ.ՋՐՎԵԺ,G.Jrvezh,Г.Джрвеж,address_transliteration_en+address_transliteration_ru,false
-translation_a67e0eee6e6f42b2,Գ.ՌԻՆԴ,G.Rind,Г.Ринд,address_transliteration_en+address_transliteration_ru,false
-translation_a50aaa3511370540,Գ.ՍԱՐԱՎԱՆ,G.Saravan,Г.Сараван,address_transliteration_en+address_transliteration_ru,false
-translation_f3b20bd8afd3bc07,Գ.ՍԱՐԱՏՈՎԿԱ,G.Saratovka,Г.Саратовка,address_transliteration_en+address_transliteration_ru,false
-translation_957b6186787fc6cd,Գ.ՍՈՒՐԵՆԱՎԱՆ,G.Surenavan,Г.Суренаван,address_transliteration_en+address_transliteration_ru,false
-translation_59b1837a0f81a639,Գ.Վ.ՊՏՂՆԻ,G.V.Ptghni,Г.В.Птгни,address_transliteration_en+address_transliteration_ru,false
-translation_412b13c65f1371b1,Գ.ՎԵՐԻՆ ՊՏՂՆԻ,G.Verin Ptghni,Г.Верин Птгни,address_transliteration_en+address_transliteration_ru,false
-translation_2ab3a92c1a7ea7be,Գ.Վարդաձոր,G.Vardadzor,Г.Вардадзор,address_transliteration_en+address_transliteration_ru,false
-translation_7299efd7a6e78d68,Գ.Վարդենիկ,G.Vardenik,Г.Варденик,address_transliteration_en+address_transliteration_ru,false
-translation_2a22108a214e2285,Գ.Վերին Գետաշեն,G.Verin Getashen,Г.Верин Геташен,address_transliteration_en+address_transliteration_ru,false
-translation_08b8cf1b48466b58,Գ.ՓՈՔՐ-ՎԵԴԻ,G.Pokr-Vedi,Г.Покр-Веди,address_transliteration_en+address_transliteration_ru,false
-translation_6753314cc967af89,Գ.Քուչակ,G.Kuchak,Г.Кучак,address_transliteration_en+address_transliteration_ru,false
-translation_eb44c507892b6607,Գ.ՕՇԱԿԱՆ,G.Oshakan,Г.Ошакан,address_transliteration_en+address_transliteration_ru,false
+translation_681c6851401f1f40,Գ. ԱՉԱՋՈՒՐ,Achajur Village,Село Ачаджур,address_transliteration_en+address_transliteration_ru,false
+translation_f8800745f6df0c42,Գ. ԲԱԼԱՀՈՎԻՏ,Balahovit Village,Село Балаховит,address_transliteration_en+address_transliteration_ru,false
+translation_8264521b33ed4edb,Գ. ԿԵՉՈՒՏ,Kechut Village,Село Кечут,address_transliteration_en+address_transliteration_ru,false
+translation_52f231d399e1beab,Գ. ՀԵՐ-ՀԵՐ,Her-Her Village,Село Хер-Хер,address_transliteration_en+address_transliteration_ru,false
+translation_6fb4a2f68b144cb6,Գ. ՇԻՆՈՒՀԱՅՐ,Shinuhayr Village,Село Шинухайр,address_transliteration_en+address_transliteration_ru,false
+translation_22d12dab3de4d793,Գ. Պռոշյան,Proshyan Village,Село Прошян,address_transliteration_en+address_transliteration_ru,false
+translation_a76cdc0b5cb37eac,Գ. Պտղնի,Ptghni Village,Село Птгни,address_transliteration_en+address_transliteration_ru,false
+translation_8e40bd134de0678d,Գ.ԱԽՈՒՐՅԱՆ,Akhuryan Village,Село Ахурян,address_transliteration_en+address_transliteration_ru,false
+translation_0639c31bcdac496a,Գ.ԱՂՁՔ,Aghdzk Village,Село Агдзк,address_transliteration_en+address_transliteration_ru,false
+translation_b7b3a3ccd0e80e37,Գ.ԱՅԳԱՎԱՆ,Aygavan Village,Село Айгаван,address_transliteration_en+address_transliteration_ru,false
+translation_36d7ef069f3f409b,Գ.ԱՅՆԹԱՊ,Ayntap Village,Село Айнтап,address_transliteration_en+address_transliteration_ru,false
+translation_ae0f13dd7f8b9550,Գ.ԱՆԳԵՂԱԿՈԹ,Angeghakot Village,Село Ангегакот,address_transliteration_en+address_transliteration_ru,false
+translation_92c54b114f9099b6,Գ.ԱՇՈՑՔ,Ashotsk Village,Село Ашоцк,address_transliteration_en+address_transliteration_ru,false
+translation_f213bd5b9f1ab181,Գ.ԱՌԻՆՋ,Arinj Village,Село Ариндж,address_transliteration_en+address_transliteration_ru,false
+translation_c2a307b77adfd489,Գ.ԱՎՇԱՐ,Avshar Village,Село Авшар,address_transliteration_en+address_transliteration_ru,false
+translation_d11ae3910540accb,Գ.ԱՐԱԳԱԾ,Aragats Village,Село Арагац,address_transliteration_en+address_transliteration_ru,false
+translation_5d775dbd83851bc7,Գ.ԱՐԱԳԱԾԱՎԱՆ,Aragatsavan Village,Село Арагацаван,address_transliteration_en+address_transliteration_ru,false
+translation_62838b155308c739,Գ.ԱՐԱՄՈՒՍ,Aramus Village,Село Арамус,address_transliteration_en+address_transliteration_ru,false
+translation_f8465489c273b729,Գ.ԱՐԱՐԱՏ,Ararat Village,Село Арарат,address_transliteration_en+address_transliteration_ru,false
+translation_5e760280329625f5,Գ.ԱՐԶՆԻ,Arzni Village,Село Арзни,address_transliteration_en+address_transliteration_ru,false
+translation_1ff525bc62f09087,Գ.ԱՐՄԱՇ,Armash Village,Село Армаш,address_transliteration_en+address_transliteration_ru,false
+translation_bc9514b5ea34ed59,Գ.ԲԱԼԱՀՈՎԻՏ,Balahovit Village,Село Балаховит,address_transliteration_en+address_transliteration_ru,false
+translation_0f60b190efa31569,Գ.ԳԱՅ,Gay Village,Село Гай,address_transliteration_en+address_transliteration_ru,false
+translation_8401c7561bfab550,Գ.ԳԱՌՆԻ,Garni Village,Село Гарни,address_transliteration_en+address_transliteration_ru,false
+translation_520890844a80d8b6,Գ.ԳԵՂԱԴԻՐ,Geghadir Village,Село Гегадир,address_transliteration_en+address_transliteration_ru,false
+translation_960e702896f5b294,Գ.ԳԵՂԱՇԵՆ,Geghashen Village,Село Гегашен,address_transliteration_en+address_transliteration_ru,false
+translation_ad7515f6477610a4,Գ.ԳՆԻՇԻԿ,Gnishik Village,Село Гнишик,address_transliteration_en+address_transliteration_ru,false
+translation_7370a5dc1a4bd719,Գ.ԳՈՂԹ,Goght Village,Село Гогт,address_transliteration_en+address_transliteration_ru,false
+translation_1ff03eb00a8f7910,Գ.ԳՈՂԹԱՆԻԿ,Goghtanik Village,Село Гогтаник,address_transliteration_en+address_transliteration_ru,false
+translation_a3e585995c1fa825,Գ.ԳՈՌԱՎԱՆ,Goravan Village,Село Гораван,address_transliteration_en+address_transliteration_ru,false
+translation_dc1a4564d9924d02,Գ.ԴՊՐԱԲԱԿ,Dprabak Village,Село Дпрабак,address_transliteration_en+address_transliteration_ru,false
+translation_f9a79863908c299c,Գ.ԵՐԱՍԽ,Eraskh Village,Село Ерасх,address_transliteration_en+address_transliteration_ru,false
+translation_2dd5bb514c054463,Գ.Երանոս,Eranos Village,Село Еранос,address_transliteration_en+address_transliteration_ru,false
+translation_89c316ae2ed76988,Գ.ԶՈՎՈՒՆԻ,Zovuni Village,Село Зовуни,address_transliteration_en+address_transliteration_ru,false
+translation_6ae2a56a3e5bcd3e,Գ.ԶՈՎՔ,Zovk Village,Село Зовк,address_transliteration_en+address_transliteration_ru,false
+translation_b33785a057e727a4,Գ.ԼԵՆՈՒՂԻ,Lenughi Village,Село Ленуги,address_transliteration_en+address_transliteration_ru,false
+translation_7ec69544fac29f22,Գ.ԼԵՌՆԱՀՈՎԻՏ,Lernahovit Village,Село Лернаховит,address_transliteration_en+address_transliteration_ru,false
+translation_8d21e82b26bea215,Գ.ԾԱՂԿԱՇԵՆ,Tsaghkashen Village,Село Цагкашен,address_transliteration_en+address_transliteration_ru,false
+translation_3057500c5d59232f,Գ.ԾԱՂԿՈՒՆՔ,Tsaghkunk Village,Село Цагкунк,address_transliteration_en+address_transliteration_ru,false
+translation_2662cc5820f1ee23,Գ.ԾՈՎԱԿ,Tsovak Village,Село Цовак,address_transliteration_en+address_transliteration_ru,false
+translation_f84319d15d954637,Գ.ԿԱՐԲԻ,Karbi Village,Село Карби,address_transliteration_en+address_transliteration_ru,false
+translation_4d519d0416b3f5f8,Գ.ԿԵՆՈՒՂԻ,Kenughi Village,Село Кенуги,address_transliteration_en+address_transliteration_ru,false
+translation_97c930ce13383071,Գ.ՀԱՅՐԱՎԱՆՔ,Hayravank Village,Село Хайраванк,address_transliteration_en+address_transliteration_ru,false
+translation_392a3f4d99ee37b1,Գ.ՀԱՐԺԻՍ,Harzhis Village,Село Харжис,address_transliteration_en+address_transliteration_ru,false
+translation_0ae67b58db32d64c,Գ.ՀԵՐՄՈՆ,Hermon Village,Село Хермон,address_transliteration_en+address_transliteration_ru,false
+translation_accbcf92061e9685,Գ.ՀՆԱԲԵՐԴ,Hnaberd Village,Село Хнаберд,address_transliteration_en+address_transliteration_ru,false
+translation_5edebe8342909b6c,Գ.ՀՈՎՏԱՇԱՏ,Hovtashat Village,Село Ховташат,address_transliteration_en+address_transliteration_ru,false
+translation_1518f8582d0e547e,Գ.ՁՈՐԱՂԲՅՈՒՐ,Dzoraghbyur Village,Село Дзорагбюр,address_transliteration_en+address_transliteration_ru,false
+translation_5774017b80a090be,Գ.Մ.ՄԱՍՐԻԿ,M.Masrik Village,Село М.Масрик,address_transliteration_en+address_transliteration_ru,false
+translation_5a781d1ac239bd60,Գ.ՄԱԼԻՇԿԱ,Malishka Village,Село Малишка,address_transliteration_en+address_transliteration_ru,false
+translation_8351bec8b846c1a7,Գ.ՄԱՍԻՍ,Masis Village,Село Масис,address_transliteration_en+address_transliteration_ru,false
+translation_105338ebdd1049f3,Գ.ՄԽՉՅԱՆ,Mkhchyan Village,Село Мхчян,address_transliteration_en+address_transliteration_ru,false
+translation_666320799a83bbe8,Գ.ՆՈՐ-ԿՅԱՆՔ,Nor-Kyank Village,Село Нор-Кянк,address_transliteration_en+address_transliteration_ru,false
+translation_e197d7f6c4da246c,Գ.ՆՈՒՌՆՈՒՍ,Nurnus Village,Село Нурнус,address_transliteration_en+address_transliteration_ru,false
+translation_f723c89877eb965b,Գ.ՇԱՀՈՒՄՅԱՆ,Shahumyan Village,Село Шахумян,address_transliteration_en+address_transliteration_ru,false
+translation_80c5e5a67abfa86b,Գ.ՇԻՇԿԵՐՏ,Shishkert Village,Село Шишкерт,address_transliteration_en+address_transliteration_ru,false
+translation_2f3a2f28c1cf8dbf,Գ.ՊՌՈՇՅԱՆ,Proshyan Village,Село Прошян,address_transliteration_en+address_transliteration_ru,false
+translation_9ca85342961fec46,Գ.Պռոշյան,Proshyan Village,Село Прошян,address_transliteration_en+address_transliteration_ru,false
+translation_6459faf49bb2d3d7,Գ.ՋՐՎԵԺ,Jrvezh Village,Село Джрвеж,address_transliteration_en+address_transliteration_ru,false
+translation_a67e0eee6e6f42b2,Գ.ՌԻՆԴ,Rind Village,Село Ринд,address_transliteration_en+address_transliteration_ru,false
+translation_a50aaa3511370540,Գ.ՍԱՐԱՎԱՆ,Saravan Village,Село Сараван,address_transliteration_en+address_transliteration_ru,false
+translation_f3b20bd8afd3bc07,Գ.ՍԱՐԱՏՈՎԿԱ,Saratovka Village,Село Саратовка,address_transliteration_en+address_transliteration_ru,false
+translation_957b6186787fc6cd,Գ.ՍՈՒՐԵՆԱՎԱՆ,Surenavan Village,Село Суренаван,address_transliteration_en+address_transliteration_ru,false
+translation_59b1837a0f81a639,Գ.Վ.ՊՏՂՆԻ,V.Ptghni Village,Село В.Птгни,address_transliteration_en+address_transliteration_ru,false
+translation_412b13c65f1371b1,Գ.ՎԵՐԻՆ ՊՏՂՆԻ,Verin Ptghni Village,Село Верин Птгни,address_transliteration_en+address_transliteration_ru,false
+translation_2ab3a92c1a7ea7be,Գ.Վարդաձոր,Vardadzor Village,Село Вардадзор,address_transliteration_en+address_transliteration_ru,false
+translation_7299efd7a6e78d68,Գ.Վարդենիկ,Vardenik Village,Село Варденик,address_transliteration_en+address_transliteration_ru,false
+translation_2a22108a214e2285,Գ.Վերին Գետաշեն,Verin Getashen Village,Село Верин Геташен,address_transliteration_en+address_transliteration_ru,false
+translation_08b8cf1b48466b58,Գ.ՓՈՔՐ-ՎԵԴԻ,Pokr-Vedi Village,Село Покр-Веди,address_transliteration_en+address_transliteration_ru,false
+translation_6753314cc967af89,Գ.Քուչակ,Kuchak Village,Село Кучак,address_transliteration_en+address_transliteration_ru,false
+translation_eb44c507892b6607,Գ.ՕՇԱԿԱՆ,Oshakan Village,Село Ошакан,address_transliteration_en+address_transliteration_ru,false
 translation_b86e87e87c99115b,ԳԱՅ,Gay,Гай,address_transliteration_en+address_transliteration_ru,false
 translation_a5720906418387e9,ԳԱՆՁԱԿ,Gandzak,Гандзак,address_transliteration_en+address_transliteration_ru,false
 translation_d47d52d982290cb0,ԳԱՆՁԱՔԱՐ,Gandzakar,Гандзакар,address_transliteration_en+address_transliteration_ru,false
@@ -603,7 +624,7 @@ translation_fa51fd45b5948bcd,"ԳԵՂԱՐՔՈՒՆԻՔ, ԼՃԱՇԵՆ, 10 Փ. 16","
 translation_f533190e48d7ced1,"ԳԵՂԱՐՔՈՒՆԻՔ, ԼՃԱՇԵՆ, ՇԻՐԱԶԻ Փ.","Gegharkunik, Lchashen, Shirazi Street","Гегаркуник, Лчашен, Ширази Улица",address_transliteration_en+address_transliteration_ru,false
 translation_624ee2ea801f47e7,"ԳԵՂԱՐՔՈՒՆԻՔ, ԽԱՉԱՂԲՅՈՒՐ","Gegharkunik, Khachaghbyur","Гегаркуник, Хачагбюр",address_transliteration_en+address_transliteration_ru,false
 translation_042b5dd7ac49a985,"ԳԵՂԱՐՔՈՒՆԻՔ, ԾԱԿՔԱՐ, 10 Փ. 37 Տ.","Gegharkunik, Tsakkar, 10 Street 37 House","Гегаркуник, Цаккар, 10 Улица 37 Дом",address_transliteration_en+address_transliteration_ru,false
-translation_deae60dac705ee8a,"ԳԵՂԱՐՔՈՒՆԻՔ, ԾԱԿՔԱՐ, 6-ՐԴ Փ.1-ԻՆ ՆՐԲ. 7","Gegharkunik, Tsakkar, 6-Rd Poghots1-In Lane 7","Гегаркуник, Цаккар, 6-Рд Погоц1-Ин Переулок 7",address_transliteration_en+address_transliteration_ru,false
+translation_deae60dac705ee8a,"ԳԵՂԱՐՔՈՒՆԻՔ, ԾԱԿՔԱՐ, 6-ՐԴ Փ.1-ԻՆ ՆՐԲ. 7","Gegharkunik, Tsakkar, 6-Rd Street 1-In Lane 7","Гегаркуник, Цаккар, 6-Рд Улица 1-Ин Переулок 7",address_transliteration_en+address_transliteration_ru,false
 translation_201cad938b51942c,"ԳԵՂԱՐՔՈՒՆԻՔ, ԿԱՐՄԻՐԳՅՈՒՂ, Զ.ՇՀՈՅԱՆ Փ. 21/1","Gegharkunik, Karmirgyugh, Z.Shhoyan Street 21/1","Гегаркуник, Кармиргюг, З.Шхоян Улица 21/1",address_transliteration_en+address_transliteration_ru,false
 translation_0dacce8568af9869,"ԳԵՂԱՐՔՈՒՆԻՔ, ԿԱՐՄԻՐԳՅՈՒՂ, Պ. ՍԵՎԱԿԻ Փ. 57","Gegharkunik, Karmirgyugh, P. Sevaki Street 57","Гегаркуник, Кармиргюг, П. Севаки Улица 57",address_transliteration_en+address_transliteration_ru,false
 translation_4a5411365271aa4a,"ԳԵՂԱՐՔՈՒՆԻՔ, ՀԱՅՐԱՎԱՆՔ, ՄԱՅԻՍԻ 9-Ի Փ. 18","Gegharkunik, Hayravank, Mayisi 9-I Street 18","Гегаркуник, Хайраванк, Майиси 9-И Улица 18",address_transliteration_en+address_transliteration_ru,false
@@ -672,11 +693,16 @@ translation_1e7b370689811787,Գավառ,Gavar,Гавар,address_transliteration
 translation_c6db4b5aa17b0a88,Գեղաշեն,Geghashen,Гегашен,address_transliteration_en+address_transliteration_ru,false
 translation_e77815fd7318085b,Գեղարքունիքի,Gegharkuniki,Гегаркуники,address_transliteration_en+address_transliteration_ru,false
 translation_df565583aa771b6d,Գերմանիա,,,,false
+translation_aae203dd3883de44,Գյուղատնտեսական կոոպերատիվ,Agricultural cooperative,Сельскохозяйственный кооператив,structured_note_en+structured_note_ru,false
+translation_d13f5a77c7f182ef,Գյուղատնտեսության ոլորտում աշխատող,Working in agriculture,Работающий в сфере сельского хозяйства,structured_note_en+structured_note_ru,false
 translation_42e72499e87c13d4,Գյումրի,Gyumri,Гюмри,address_transliteration_en+address_transliteration_ru,false
 translation_502bfb2d90e2d586,Գործող,,,,false
 translation_a9f980190034597c,Գործունեության ժամկետի ավարտ`25.11.2017,End of activity period: 25.11.2017,Окончание срока деятельности: 25.11.2017,structured_note_en+structured_note_ru,false
+translation_a99632e4ab5a38e5,Գտնվելու կամ բնակության վայրը,Location or place of residence,Место нахождения или жительства,structured_note_en+structured_note_ru,false
 translation_c26c11c505e7326d,Գտնվելու կամ գործունեություն իրականացնելու վայրը,Place of residence or business activity,Место нахождения или осуществления деятельности,structured_note_en+structured_note_ru,false
 translation_9f5d4da8e0a23a77,Գտնվելու կան գործունեություն իրականացնելու վայրը,Place of residence or business activity,Место нахождения или осуществления деятельности,structured_note_en+structured_note_ru,false
+translation_f4bf49fca6d944ba,Գրանցման (հաշվառման) ամսաթիվ,Registration (record) date,Дата регистрации (учёта),structured_note_en+structured_note_ru,false
+translation_69f7bb740f008e5c,Գրանցման (հաշվառման) համար,Registration (record) number,Номер регистрации (учёта),structured_note_en+structured_note_ru,false
 translation_1e08fa3971bd375e,ԴԱԼԱՐ,Dalar,Далар,address_transliteration_en+address_transliteration_ru,false
 translation_c68b625af1ca2cc4,ԴԱԼԱՐԻԿ,Dalarik,Даларик,address_transliteration_en+address_transliteration_ru,false
 translation_f690e4d796f854df,ԴԱՎԹԱՇԵՆ,Davtashen,Давташен,address_transliteration_en+address_transliteration_ru,false
@@ -694,6 +720,7 @@ translation_ab4b9cfe52b7c449,ԴՍԵՂ,Dsegh,Дсег,address_transliteration_en+
 translation_b1bb4fd7ebeb578a,ԴՎԻՆ,Dvin,Двин,address_transliteration_en+address_transliteration_ru,false
 translation_cbc7d9db3bf4dfe7,Դադարեցված: ՀՀ ՏԿԵ նախարարի 19.12. 2019թ. թիվ 711-Ա հրաման,Suspended: Order No. 711-A of the RA Minister of Territorial Administration and Infrastructure dated 19.12.2019,Приостановлено: приказ Министра территориального управления и инфраструктуры РА № 711-А от 19.12.2019,structured_note_en+structured_note_ru,false
 translation_26ca73d3c92ce60e,Դիլիջան,Dilijan,Дилижан,address_transliteration_en+address_transliteration_ru,false
+translation_3726a663479b55fc,Դուստր ձեռնարկություն,Subsidiary enterprise,Дочернее предприятие,structured_note_en+structured_note_ru,false
 translation_09ec4d9584f35e21,ԵԱՏՄ անդամ չհամարվող երկրներից ներմուծված ապրանքների համար բնապահպանական հարկեր՝ ըստ ներկայացված մաքսային հայտարարագրերի,Environmental taxes on goods imported from non-EAEU countries under the submitted customs declarations,"Экологические налоги на товары, импортированные из стран — нечленов ЕАЭС, по представленным таможенным декларациям",structured_note_en+structured_note_ru,false
 translation_eff4eb2d86ef5206,ԵԱՏՄ երկրներից ներմուծված ապրանքների համար բնապահպանական հարկեր՝ ըստ ներկայացված ներմուծման հարկային հայտարարագրերի,Environmental taxes on goods imported from EAEU countries under the submitted import tax declarations,"Экологические налоги на товары, импортированные из стран ЕАЭС, по представленным импортным налоговым декларациям",structured_note_en+structured_note_ru,false
 translation_f13953de9a163722,ԵԼՓԻՆ,Elpin,Елпин,address_transliteration_en+address_transliteration_ru,false
@@ -738,13 +765,13 @@ translation_d444c594e45aaeed,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԱՎԱՆ ԱՌԻՆՋ 1 ՄԿ
 translation_41b4a201184545a7,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԱՎԱՆ ԱՌԻՆՋ 2 ՄԿՐՇ. 1/7 34 ԲՆ.","Yerevan, Avan, Avan Arinj 2 Microdistrict 1/7 34 Apartment","Ереван, Аван, Аван Ариндж 2 Микрорайон 1/7 34 Квартира",address_transliteration_en+address_transliteration_ru,false
 translation_b22476941a34e17e,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԱՎԱՆ, ՔՈՒՉԱԿ 16/2","Yerevan, Avan, Avan, Kuchak 16/2","Ереван, Аван, Аван, Кучак 16/2",address_transliteration_en+address_transliteration_ru,false
 translation_6546895fff19273a,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԱՎԱՆ,ԲՐՅՈՒՍՈՎԻ 64 20","Yerevan, Avan, Avan, Bryusovi 64 20","Ереван, Аван, Аван, Брюсови 64 20",address_transliteration_en+address_transliteration_ru,false
-translation_660c54a6d2ad1747,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԲՐՅՈՒՍՈՎ ԹՂՄ. 68 ԲՆ.15","Yerevan, Avan, Bryusov Block 68 Bnakaran15","Ереван, Аван, Брюсов Квартал 68 Бнакаран15",address_transliteration_en+address_transliteration_ru,false
+translation_660c54a6d2ad1747,"ԵՐԵՎԱՆ, ԱՎԱՆ, ԲՐՅՈՒՍՈՎ ԹՂՄ. 68 ԲՆ.15","Yerevan, Avan, Bryusov Block 68 Apartment 15","Ереван, Аван, Брюсов Квартал 68 Квартира 15",address_transliteration_en+address_transliteration_ru,false
 translation_58523e1cc64a11d5,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, Ա.ԱՎԵՏԻՍՅԱՆ 78 47","Yerevan, Arabkir, A.Avetisyan 78 47","Ереван, Арабкир, А.Аветисян 78 47",address_transliteration_en+address_transliteration_ru,false
 translation_51d2b4095a5818bd,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, Ա.ԽԱՉԱՏՐՅԱՆ Փ. 15 25ԲՆ.","Yerevan, Arabkir, A.Khachatryan Street 15 25Bn.","Ереван, Арабкир, А.Хачатрян Улица 15 25Бн.",address_transliteration_en+address_transliteration_ru,false
 translation_90fa10f00fd9c479,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱԴՈՆՑԻ Փ. 13 34","Yerevan, Arabkir, Adontsi Street 13 34","Ереван, Арабкир, Адонци Улица 13 34",address_transliteration_en+address_transliteration_ru,false
 translation_2a66f66da670004a,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱՂԲՅՈՒՐ ՍԵՐՈԲԻ Փ. 2Ա 14","Yerevan, Arabkir, Aghbyur Serobi Street 2A 14","Ереван, Арабкир, Агбюр Сероби Улица 2А 14",address_transliteration_en+address_transliteration_ru,false
 translation_da329456b1c3e690,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱՅԳԵԿՑՈՒ Փ. 91/2","Yerevan, Arabkir, Aygektsu Street 91/2","Ереван, Арабкир, Айгекцу Улица 91/2",address_transliteration_en+address_transliteration_ru,false
-translation_8ab5f4a191a92d4f,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱՎԵՏ-ԱՎԵՏԻՍՅԱՆ ՓՈՂ. 70 ԲՆ.70","Yerevan, Arabkir, Avet-Avetisyan Street 70 Bnakaran70","Ереван, Арабкир, Авет-Аветисян Улица 70 Бнакаран70",address_transliteration_en+address_transliteration_ru,false
+translation_8ab5f4a191a92d4f,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱՎԵՏ-ԱՎԵՏԻՍՅԱՆ ՓՈՂ. 70 ԲՆ.70","Yerevan, Arabkir, Avet-Avetisyan Street 70 Apartment 70","Ереван, Арабкир, Авет-Аветисян Улица 70 Квартира 70",address_transliteration_en+address_transliteration_ru,false
 translation_14476509c746b34e,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԱՐԱԲԿԻՐ 49 Փ. 1","Yerevan, Arabkir, Arabkir 49 Street 1","Ереван, Арабкир, Арабкир 49 Улица 1",address_transliteration_en+address_transliteration_ru,false
 translation_645a9ddaf717d298,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԴԵՄԻՐՃՅԱՆ Փ. 40 Շ. 157 ԲՆ.","Yerevan, Arabkir, Demirchyan Street 40 Building 157 Apartment","Ереван, Арабкир, Демирчян Улица 40 Здание 157 Квартира",address_transliteration_en+address_transliteration_ru,false
 translation_9657672f06ca2808,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԶԱՐՅԱՆ Փ. 49Ա","Yerevan, Arabkir, Zaryan Street 49A","Ереван, Арабкир, Зарян Улица 49А",address_transliteration_en+address_transliteration_ru,false
@@ -752,7 +779,7 @@ translation_4c2d01b486bb7294,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԽԱՉԱՏՐՅԱՆ �
 translation_e10658caa42392f0,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿԻԵՎՅԱՆ Փ. 11 83 Տ.","Yerevan, Arabkir, Kievyan Street 11 83 House","Ереван, Арабкир, Киевян Улица 11 83 Дом",address_transliteration_en+address_transliteration_ru,false
 translation_da5305ae144caa91,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 30 8","Yerevan, Arabkir, Komitasi P. 30 8","Ереван, Арабкир, Комитаси П. 30 8",address_transliteration_en+address_transliteration_ru,false
 translation_ea84c6a135aadd0b,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 33Ա 112","Yerevan, Arabkir, Komitasi P. 33A 112","Ереван, Арабкир, Комитаси П. 33А 112",address_transliteration_en+address_transliteration_ru,false
-translation_e39c63926f840b6d,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 36/7 ԲՆ.8","Yerevan, Arabkir, Komitasi P. 36/7 Bnakaran8","Ереван, Арабкир, Комитаси П. 36/7 Бнакаран8",address_transliteration_en+address_transliteration_ru,false
+translation_e39c63926f840b6d,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 36/7 ԲՆ.8","Yerevan, Arabkir, Komitasi P. 36/7 Apartment 8","Ереван, Арабкир, Комитаси П. 36/7 Квартира 8",address_transliteration_en+address_transliteration_ru,false
 translation_db7e6f03784bce44,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 49/9","Yerevan, Arabkir, Komitasi P. 49/9","Ереван, Арабкир, Комитаси П. 49/9",address_transliteration_en+address_transliteration_ru,false
 translation_226426a0f22708a0,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, ԿՈՄԻՏԱՍԻ Պ. 65 139","Yerevan, Arabkir, Komitasi P. 65 139","Ереван, Арабкир, Комитаси П. 65 139",address_transliteration_en+address_transliteration_ru,false
 translation_3dd80dc6cbf9aecc,"ԵՐԵՎԱՆ, ԱՐԱԲԿԻՐ, Հ. ՔՈՉԱՐ 19","Yerevan, Arabkir, H. Kochar 19","Ереван, Арабкир, Х. Кочар 19",address_transliteration_en+address_transliteration_ru,false
@@ -782,7 +809,7 @@ translation_b9f8bd5600af0ee0,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԴԱՎԻԹԱՇԵՆ
 translation_b869b65d9355fc11,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԴԻՄԻՏՐՈՎԻ Փ. 157","Yerevan, Erebuni, Dimitrovi Street 157","Ереван, Эребуни, Димитрови Улица 157",address_transliteration_en+address_transliteration_ru,false
 translation_bf9e736efc408db1,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԷՐԵԲՈՒՆԻ Փ. 11 11","Yerevan, Erebuni, Erebuni Street 11 11","Ереван, Эребуни, Эребуни Улица 11 11",address_transliteration_en+address_transliteration_ru,false
 translation_c11e80a98cb23b95,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԷՐԵԲՈՒՆԻ Փ. 32 55","Yerevan, Erebuni, Erebuni Street 32 55","Ереван, Эребуни, Эребуни Улица 32 55",address_transliteration_en+address_transliteration_ru,false
-translation_7d5421e886a90894,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԷՐԵԲՈՒՆԻ Փ. 7 ԲՆ.13","Yerevan, Erebuni, Erebuni Street 7 Bnakaran13","Ереван, Эребуни, Эребуни Улица 7 Бнакаран13",address_transliteration_en+address_transliteration_ru,false
+translation_7d5421e886a90894,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԷՐԵԲՈՒՆԻ Փ. 7 ԲՆ.13","Yerevan, Erebuni, Erebuni Street 7 Apartment 13","Ереван, Эребуни, Эребуни Улица 7 Квартира 13",address_transliteration_en+address_transliteration_ru,false
 translation_bd93df052cae659b,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԽԱՂԱՂ ԴՈՆԻ Փ. 1 30","Yerevan, Erebuni, Khaghagh Doni Street 1 30","Ереван, Эребуни, Хагаг Дони Улица 1 30",address_transliteration_en+address_transliteration_ru,false
 translation_ece94be0af558a44,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԽԱՂԱՂ ԴՈՆԻ Փ. 27 25","Yerevan, Erebuni, Khaghagh Doni Street 27 25","Ереван, Эребуни, Хагаг Дони Улица 27 25",address_transliteration_en+address_transliteration_ru,false
 translation_4464267f9eb154ea,"ԵՐԵՎԱՆ, ԷՐԵԲՈՒՆԻ, ԽԱՂԱՂ ԴՈՆԻ Փ. 27 60","Yerevan, Erebuni, Khaghagh Doni Street 27 60","Ереван, Эребуни, Хагаг Дони Улица 27 60",address_transliteration_en+address_transliteration_ru,false
@@ -805,7 +832,7 @@ translation_dcb76c333d213138,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԱՄԻՐՅԱՆ Փ. 2
 translation_81055ad8c30afc4f,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԱՐԱՄԻ Փ. 86 42 ԲՆ.","Yerevan, Kentron, Arami Street 86 42 Apartment","Ереван, Кентрон, Арами Улица 86 42 Квартира",address_transliteration_en+address_transliteration_ru,false
 translation_d765837b39865c5b,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԲՅՈՒԶԱՆԴԻ 1/3","Yerevan, Kentron, Byuzandi 1/3","Ереван, Кентрон, Бюзанди 1/3",address_transliteration_en+address_transliteration_ru,false
 translation_9e10f168bbe28767,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԲՅՈՒԶԱՆԴԻ 25","Yerevan, Kentron, Byuzandi 25","Ереван, Кентрон, Бюзанди 25",address_transliteration_en+address_transliteration_ru,false
-translation_ab3f70ced4f78922,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, Գ.ԱՐԶՆԻ","Yerevan, Kentron, G.Arzni","Ереван, Кентрон, Г.Арзни",address_transliteration_en+address_transliteration_ru,false
+translation_ab3f70ced4f78922,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, Գ.ԱՐԶՆԻ","Yerevan, Kentron, Arzni Village","Ереван, Кентрон, Село Арзни",address_transliteration_en+address_transliteration_ru,false
 translation_ea09b8084392e728,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԳՐԻԳՈՐ ԼՈՒՍԱՎՈՐՉԻ 7","Yerevan, Kentron, Grigor Lusavorchi 7","Ереван, Кентрон, Григор Лусаворчи 7",address_transliteration_en+address_transliteration_ru,false
 translation_e269803e13aa505f,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԹՈՒՄԱՆՅԱՆ 32 14","Yerevan, Kentron, Tumanyan 32 14","Ереван, Кентрон, Туманян 32 14",address_transliteration_en+address_transliteration_ru,false
 translation_cb3a7c76fc68179b,"ԵՐԵՎԱՆ, ԿԵՆՏՐՈՆ, ԹՈՒՄԱՆՅԱՆ Փ. 23","Yerevan, Kentron, Tumanyan Street 23","Ереван, Кентрон, Туманян Улица 23",address_transliteration_en+address_transliteration_ru,false
@@ -933,7 +960,7 @@ translation_2c247d820b8ed8bf,"ԵՐԵՎԱՆ, ՔԱՆԱՔԵՌ-ԶԵՅԹՈՒՆ, ՔԱ�
 translation_420dd22e6d1247e6,Եկամտային հարկ,,,,false
 translation_0a4426701639a719,Երեվան,Yerevan,Ереван,address_transliteration_en+address_transliteration_ru,false
 translation_4adadea4e5334e6b,Երկրաբանական հանքաքարի նմուշ,,,,false
-translation_349ff2fa0d914155,Երևան,Ereւan,Ереւан,address_transliteration_en+address_transliteration_ru,false
+translation_349ff2fa0d914155,Երևան,Yerevan,Ереван,address_transliteration_en+address_transliteration_ru,false
 translation_67026afa537dcbfb,ԶԱԼԱՔԱՐ,Zalakar,Залакар,address_transliteration_en+address_transliteration_ru,false
 translation_3a612b3e94bb4960,ԶԱՆԳԱԿԱՏՈՒՆ,Zangakatun,Зангакатун,address_transliteration_en+address_transliteration_ru,false
 translation_debd28e35a3d05ff,ԶԱՌԻԹԱՓ,Zaritap,Заритап,address_transliteration_en+address_transliteration_ru,false
@@ -965,9 +992,9 @@ translation_4ac0c07d32dda217,Ընդեքօգտագործման իրավունքը
 translation_7205253c798b88c1,Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 07.08.2020թ. թիվ 1075-Ա հրամանով; Հրամանը վիճարկվում է դատարանում:,Subsoil use right terminated by Order No. 1075-A of the RA Minister of Territorial Administration and Infrastructure dated 07.08.2020; the order is being challenged in court,Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1075-А от 07.08.2020; приказ оспаривается в суде,structured_note_en+structured_note_ru,false
 translation_eca157d58338bd8c,Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 12.05.2021թ. N 729-Ա հրամանով 16.05.2021թ.-ից:,Subsoil use right terminated by Order No. 729-A of the RA Minister of Territorial Administration and Infrastructure dated 12.05.2021; effective from 16.05.2021,Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 729-А от 12.05.2021; действует с 16.05.2021,structured_note_en+structured_note_ru,false
 translation_621aeda6a7562d2e,Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 13.12. 2019թ. թիվ 692-Ա հրամանով,Subsoil use right terminated by Order No. 692-A of the RA Minister of Territorial Administration and Infrastructure dated 13.12.2019,Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 692-А от 13.12.2019,structured_note_en+structured_note_ru,false
-translation_75dc66b165b6d0df,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով Գերավճար՝ 70,901,150 դրամ (14.06.2021թ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; overpayment: AMD 70,901,150 (14.06.2021թ)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; переплата: 70,901,150 драмов (14.06.2021թ)",structured_note_en+structured_note_ru,false
-translation_210c6f5b21bf54fa,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով: Հրամանը բողոքարկվում է դատարանում: Գերավճար՝ 70,901,150 դրամ (01.06.2022թ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; the order is being challenged in court; overpayment: AMD 70,901,150 (01.06.2022թ)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; приказ оспаривается в суде; переплата: 70,901,150 драмов (01.06.2022թ)",structured_note_en+structured_note_ru,false
-translation_462ec58cc815a600,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով: Հրամանը բողոքարկվում է դատարանում: Գերավճար՝ 70,901,150 դրամ (30.05.2023թ. դրությամբ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; the order is being challenged in court; overpayment: AMD 70,901,150 (30.05.2023թ. դրությամբ)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; приказ оспаривается в суде; переплата: 70,901,150 драмов (30.05.2023թ. դրությամբ)",structured_note_en+structured_note_ru,false
+translation_75dc66b165b6d0df,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով Գերավճար՝ 70,901,150 դրամ (14.06.2021թ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; overpayment: AMD 70,901,150 (14.06.2021)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; переплата: 70,901,150 драмов (14.06.2021)",structured_note_en+structured_note_ru,false
+translation_210c6f5b21bf54fa,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով: Հրամանը բողոքարկվում է դատարանում: Գերավճար՝ 70,901,150 դրամ (01.06.2022թ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; the order is being challenged in court; overpayment: AMD 70,901,150 (01.06.2022)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; приказ оспаривается в суде; переплата: 70,901,150 драмов (01.06.2022)",structured_note_en+structured_note_ru,false
+translation_462ec58cc815a600,"Ընդեքօգտագործման իրավունքը դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանով: Հրամանը բողոքարկվում է դատարանում: Գերավճար՝ 70,901,150 դրամ (30.05.2023թ. դրությամբ)","Subsoil use right terminated by Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020; the order is being challenged in court; overpayment: AMD 70,901,150 (as of 30.05.2023)","Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020; приказ оспаривается в суде; переплата: 70,901,150 драмов (по состоянию на 30.05.2023)",structured_note_en+structured_note_ru,false
 translation_05e7e46a4acd4ee4,Ընկերության տարեկան պետական տուրքի վճարման ժամկետ 06.03.2025թ.,Deadline for payment of the company's annual state duty: 06.03.2025,Срок уплаты годовой государственной пошлины компании: 06.03.2025,structured_note_en+structured_note_ru,false
 translation_10a1c26847017bb9,Ընկերության տարեկան պետական տուրքի վճարման ժամկետ 23.05.2025թ.,Deadline for payment of the company's annual state duty: 23.05.2025,Срок уплаты годовой государственной пошлины компании: 23.05.2025,structured_note_en+structured_note_ru,false
 translation_91110514da173427,Ընկերության տարեկան պետական տուրքի վճարման ժամկետ 29.12.2025թ.,Deadline for payment of the company's annual state duty: 29.12.2025,Срок уплаты годовой государственной пошлины компании: 29.12.2025,structured_note_en+structured_note_ru,false
@@ -990,11 +1017,12 @@ translation_f22f862438d3f9ef,Թույլտվության համարը,,,,false
 translation_23e477b7037a3ffe,Ժամանակավոր դադարեցված,,,,false
 translation_774dae64d57b2e51,ԻԻՀ,,,,false
 translation_ed0e0e74a34c3a46,ԻՋԵՎԱՆ,Ijevan,Иджеван,address_transliteration_en+address_transliteration_ru,false
-translation_5ea16c1911c18bd3,ԻՋԵՒԱՆ,Ijeւan,Иджеւан,address_transliteration_en+address_transliteration_ru,false
+translation_5ea16c1911c18bd3,ԻՋԵՒԱՆ,Ijevan,Иджеван,address_transliteration_en+address_transliteration_ru,false
 translation_e16b11b43a339bf0,Ինդոնեզիա,,,,false
 translation_200196e0899a2192,Ինքնուրույն հարկ վճարող,,,,false
-translation_9984e08cb7c833ce,Իջեւան,Ijeւan,Иджеւан,address_transliteration_en+address_transliteration_ru,false
+translation_9984e08cb7c833ce,Իջեւան,Ijevan,Иджеван,address_transliteration_en+address_transliteration_ru,false
 translation_f341f30c40160989,Իսպանիա,,,,false
+translation_88e4d5dc713586ed,Իրավաբանական անձանց միություն,Union of legal entities,Объединение юридических лиц,structured_note_en+structured_note_ru,false
 translation_3243cc2d983d3016,"Իրավաբանական անձի անվանումը կամ անհատ ձեռնարկատիրոջ, նոտարի անունը, ազգանունը",Legal entity name or individual entrepreneur's/notary's given name and surname,Название юридического лица или имя и фамилия индивидуального предпринимателя/нотариуса,structured_note_en+structured_note_ru,false
 translation_b0c12f779c71af3f,ԼԱՆՋԱԳԱՏ,Lanjagat,Ланджагат,address_transliteration_en+address_transliteration_ru,false
 translation_ef5477bcd1cdd31d,ԼԱՆՋԱԶԱՏ,Lanjazat,Ланджазат,address_transliteration_en+address_transliteration_ru,false
@@ -1035,7 +1063,7 @@ translation_a5707c23b2817656,"ԼՈՌԻ, ՍՊԻՏԱԿ, ԳՅՈՒՄՐԻԻ ԽՃ 36",
 translation_e83b2c56c3b41b50,"ԼՈՌԻ, ՍՊԻՏԱԿ, ԳՈՐԾԱՐԱՆԱՅԻՆ 112","Lori, Spitak, Gortsaranayin 112","Лори, Спитак, Горцаранайин 112",address_transliteration_en+address_transliteration_ru,false
 translation_257f117f0b091440,"ԼՈՌԻ, ՍՊԻՏԱԿ, ԹՈՐՈՍՅԱՆ 8","Lori, Spitak, Torosyan 8","Лори, Спитак, Торосян 8",address_transliteration_en+address_transliteration_ru,false
 translation_d1bccd9d7b8c8cd6,"ԼՈՌԻ, ՍՊԻՏԱԿ, ՄՈՒՐԱՑԱՆ 5","Lori, Spitak, Muratsan 5","Лори, Спитак, Мурацан 5",address_transliteration_en+address_transliteration_ru,false
-translation_90e97697a32bc16e,"ԼՈՌԻ, ՍՊԻՏԱԿ, ՊԱՆՐԱԳՈՐԾՆԵՐԻ ԹԱՂ.ԱՆԱՍՆԱՊԱՀԱԿԱՆ ՀԱՄԱԼԻՐ 1","Lori, Spitak, Panragortsneri Taghamasanasnapahakan Complex 1","Лори, Спитак, Панрагорцнери Тагамасанаснапахакан Комплекс 1",address_transliteration_en+address_transliteration_ru,false
+translation_90e97697a32bc16e,"ԼՈՌԻ, ՍՊԻՏԱԿ, ՊԱՆՐԱԳՈՐԾՆԵՐԻ ԹԱՂ.ԱՆԱՍՆԱՊԱՀԱԿԱՆ ՀԱՄԱԼԻՐ 1","Lori, Spitak, Panragortsneri Block Anasnapahakan Complex 1","Лори, Спитак, Панрагорцнери Квартал Анаснапахакан Комплекс 1",address_transliteration_en+address_transliteration_ru,false
 translation_3eee0639fa7db0b0,"ԼՈՌԻ, ՍՊԻՏԱԿ, ՍԱՅԱԹ-ՆՈՎԱՅԻ Փ. 35","Lori, Spitak, Sayat-Novayi Street 35","Лори, Спитак, Саят-Новайи Улица 35",address_transliteration_en+address_transliteration_ru,false
 translation_88416b55f5496f3e,"ԼՈՌԻ, ՍՊԻՏԱԿ, ՏԵՐ-ՍԻՄՈՆՅԱՆ Փ. 107","Lori, Spitak, Ter-Simonyan Street 107","Лори, Спитак, Тер-Симонян Улица 107",address_transliteration_en+address_transliteration_ru,false
 translation_6587efb7136fc50b,"ԼՈՌԻ, ՍՏԵՓԱՆԱՎԱՆ, ԱՇՈՏԱԲԵՐԴ Փ. 14 13","Lori, Stepanavan, Ashotaberd Street 14 13","Лори, Степанаван, Ашотаберд Улица 14 13",address_transliteration_en+address_transliteration_ru,false
@@ -1044,7 +1072,7 @@ translation_6aa690bc93ccc90b,"ԼՈՌԻ, ՎԱՀԱԳՆԻ, 2 Փ. 37","Lori, Vahagni
 translation_28266510cfcfd95c,"ԼՈՌԻ, ՎԱՆԱՁՈՐ","Lori, Vanadzor","Лори, Ванадзор",address_transliteration_en+address_transliteration_ru,false
 translation_9dec6e25b84f3fa4,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱԲԵՂՅԱՆ Փ. 8","Lori, Vanadzor, Abeghyan Street 8","Лори, Ванадзор, Абегян Улица 8",address_transliteration_en+address_transliteration_ru,false
 translation_e1afc3b4a2be2817,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱԲՈՎՅԱՆ 22","Lori, Vanadzor, Abovyan 22","Лори, Ванадзор, Абовян 22",address_transliteration_en+address_transliteration_ru,false
-translation_94201f854bdd16a4,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱՂԱՅԱՆ Փ. Ե2 ԲՆ.18","Lori, Vanadzor, Aghayan Street E2 Bnakaran18","Лори, Ванадзор, Агаян Улица Е2 Бнакаран18",address_transliteration_en+address_transliteration_ru,false
+translation_94201f854bdd16a4,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱՂԱՅԱՆ Փ. Ե2 ԲՆ.18","Lori, Vanadzor, Aghayan Street E2 Apartment 18","Лори, Ванадзор, Агаян Улица Е2 Квартира 18",address_transliteration_en+address_transliteration_ru,false
 translation_1cf7a209720e0b8c,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱՄԻՐՅԱՆ Փ. 18","Lori, Vanadzor, Amiryan Street 18","Лори, Ванадзор, Амирян Улица 18",address_transliteration_en+address_transliteration_ru,false
 translation_64233b12a8d2026d,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱՆԴՐԱՆԻԿԻ Փ. 38 19","Lori, Vanadzor, Andraniki Street 38 19","Лори, Ванадзор, Андраники Улица 38 19",address_transliteration_en+address_transliteration_ru,false
 translation_caf0d41092674bf2,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԱՆԴՐԱՆԻԿԻ Փ. 89","Lori, Vanadzor, Andraniki Street 89","Лори, Ванадзор, Андраники Улица 89",address_transliteration_en+address_transliteration_ru,false
@@ -1060,14 +1088,14 @@ translation_ec8f324e768e2e40,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, Զ.ԱՆԴՐԱՆԻԿԻ Փ
 translation_87c3d6f1cc61d99d,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, Զ.ԱՆԴՐԱՆԻԿԻ Փ. 14Ա","Lori, Vanadzor, Z.Andraniki Street 14A","Лори, Ванадзор, З.Андраники Улица 14А",address_transliteration_en+address_transliteration_ru,false
 translation_6871fff6a625ba52,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԹՈՒՄԱՆՅԱՆ Փ. 12","Lori, Vanadzor, Tumanyan Street 12","Лори, Ванадзор, Туманян Улица 12",address_transliteration_en+address_transliteration_ru,false
 translation_621158cbe15b00dc,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԼԱԼՎԱՐԻ Փ. 13","Lori, Vanadzor, Lalvari Street 13","Лори, Ванадзор, Лалвари Улица 13",address_transliteration_en+address_transliteration_ru,false
-translation_5b505434fbae5537,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԽՈՐԵՆԱՑՈՒ Փ. 1Գ ԲՆ.87","Lori, Vanadzor, Khorenatsu Street 1G Bnakaran87","Лори, Ванадзор, Хоренацу Улица 1Г Бнакаран87",address_transliteration_en+address_transliteration_ru,false
+translation_5b505434fbae5537,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ԽՈՐԵՆԱՑՈՒ Փ. 1Գ ԲՆ.87","Lori, Vanadzor, Khorenatsu Street 1G Apartment 87","Лори, Ванадзор, Хоренацу Улица 1Г Квартира 87",address_transliteration_en+address_transliteration_ru,false
 translation_6afdcfa7ab65f289,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, Կ. ԴԵՄԻՐՃՅԱՆ Փ. 14 27","Lori, Vanadzor, K. Demirchyan Street 14 27","Лори, Ванадзор, К. Демирчян Улица 14 27",address_transliteration_en+address_transliteration_ru,false
 translation_c6e5a096ba2dc9a6,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՆԱՐԵԿԱՑՈՒ 4 ՓԿՂ. 34","Lori, Vanadzor, Narekatsu 4 Dead-End Street 34","Лори, Ванадзор, Нарекацу 4 Тупик 34",address_transliteration_en+address_transliteration_ru,false
 translation_dd8aafeda79a9e74,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՆԵՐՍԻՍՅԱՆ ՓԿՂ. 1 42","Lori, Vanadzor, Nersisyan Dead-End Street 1 42","Лори, Ванадзор, Нерсисян Тупик 1 42",address_transliteration_en+address_transliteration_ru,false
 translation_af30b0a623ee911c,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՆԺԴԵՀԻ 42","Lori, Vanadzor, Nzhdehi 42","Лори, Ванадзор, Нждехи 42",address_transliteration_en+address_transliteration_ru,false
 translation_fc8b9e2f959a7206,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՇԻՆԱՐԱՐՆԵՐԻ Փ. 2 19","Lori, Vanadzor, Shinararneri Street 2 19","Лори, Ванадзор, Шинарарнери Улица 2 19",address_transliteration_en+address_transliteration_ru,false
 translation_2727746bbf1f9a06,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՇԻՆԱՐԱՐՆԵՐԻ Փ. 5/2 19","Lori, Vanadzor, Shinararneri Street 5/2 19","Лори, Ванадзор, Шинарарнери Улица 5/2 19",address_transliteration_en+address_transliteration_ru,false
-translation_635c69db07c54468,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՇԻՐԱԿԱՑՈՒ Փ. 7 ԲՆ.4","Lori, Vanadzor, Shirakatsu Street 7 Bnakaran4","Лори, Ванадзор, Ширакацу Улица 7 Бнакаран4",address_transliteration_en+address_transliteration_ru,false
+translation_635c69db07c54468,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՇԻՐԱԿԱՑՈՒ Փ. 7 ԲՆ.4","Lori, Vanadzor, Shirakatsu Street 7 Apartment 4","Лори, Ванадзор, Ширакацу Улица 7 Квартира 4",address_transliteration_en+address_transliteration_ru,false
 translation_6ff186cf4a14855d,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՉԱՐԵՆՑԻ Փ. 16","Lori, Vanadzor, Charentsi Street 16","Лори, Ванадзор, Чаренци Улица 16",address_transliteration_en+address_transliteration_ru,false
 translation_324630b9ed604de1,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՌՈՒՍԹԱՎԻ Փ. 7 71","Lori, Vanadzor, Rustavi Street 7 71","Лори, Ванадзор, Рустави Улица 7 71",address_transliteration_en+address_transliteration_ru,false
 translation_927aeb472b77719d,"ԼՈՌԻ, ՎԱՆԱՁՈՐ, ՍՈՒՆԴՈՒԿՅԱՆ Փ. 17","Lori, Vanadzor, Sundukyan Street 17","Лори, Ванадзор, Сундукян Улица 17",address_transliteration_en+address_transliteration_ru,false
@@ -1088,12 +1116,15 @@ translation_62ff4d9d9c8342d0,"ԼՈՌԻ, ՏԱՇԻՐ, ՎԱՆ Փ. 1","Lori, Tashir,
 translation_bbf352da1370f50e,"ԼՈՌԻ, ՓԱՄԲԱԿ","Lori, Pambak","Лори, Памбак",address_transliteration_en+address_transliteration_ru,false
 translation_06b701a2186c3d84,"ԼՈՌԻ, ՕՁՈՒՆ, 3-ՐԴ ՓՈՂ. 2 ՓԱԿ. 5/5","Lori, Odzun, 3-Rd Street 2 Pak. 5/5","Лори, Одзун, 3-Рд Улица 2 Пак. 5/5",address_transliteration_en+address_transliteration_ru,false
 translation_a0893adab8cd16c3,ԼՈՌՈՒ ՄԱՐԶ,Loru Marz,Лору Марз,address_transliteration_en+address_transliteration_ru,false
+translation_8cb94c4e065d43d5,ԼՈՒԾԱՐՎԱԾ (ՊԵՏԱԿԱՆ ՀԱՇՎԱՌՈՒՄԻՑ ՀԱՆՎԱԾ) ՀԱՐԿ ՎՃԱՐՈՂՆԵՐԻ,Liquidated (removed from state registration) taxpayers,Ликвидированные (снятые с государственного учёта) налогоплательщики,structured_note_en+structured_note_ru,false
 translation_714125f762fb5875,ԼՈՒԿԱՇԻՆ,Lukashin,Лукашин,address_transliteration_en+address_transliteration_ru,false
 translation_2ad022b18f162821,ԼՈՒՍԱԿՈՒՆՔ,Lusakunk,Лусакунк,address_transliteration_en+address_transliteration_ru,false
 translation_3ecb482f3491d535,ԼՈՒՍԱՀՈՎԻՏ,Lusahovit,Лусаховит,address_transliteration_en+address_transliteration_ru,false
 translation_c76f1fe2b1498d37,ԼՈՒՍԱՁՈՐ,Lusadzor,Лусадзор,address_transliteration_en+address_transliteration_ru,false
+translation_e761ea355785aaef,ԼՊԸ` դուստր տնտեսական,"Additional liability company, subsidiary company","Общество с дополнительной ответственностью, дочернее хозяйственное общество",structured_note_en+structured_note_ru,false
 translation_147030e8e90709ba,Լեհաստան,,,,false
 translation_7473ae9f8b975759,Լեռնագոգ,Lernagog,Лернагог,address_transliteration_en+address_transliteration_ru,false
+translation_933ea894f22ba468,Լիակատար ընկերակցություն (ԼԸ),General partnership (GP),Полное товарищество (ПТ),structured_note_en+structured_note_ru,false
 translation_902912a2595b3e85,"Լիցենզիայի տրման ամսաթիվ` 06.06.2013, վայրը` ՀՀ Լոռու մարզի Քարաբերդի ոսկու հանքավայրի թ.թ. 1 և 3 հանքային մարմիններ, 06.06.2024թ լիցենզիայի գործողության ժամկետը ավարտվել է","Licence issued on 06.06.2013; location: ore bodies 1 and 3 of the Karaberd gold deposit, Lori Province, RA; the licence expired on 06.06.2024",Лицензия выдана 06.06.2013; место: рудные тела 1 и 3 Карабердского золотого месторождения в Лорийской области РА; срок действия лицензии истёк 06.06.2024,structured_note_en+structured_note_ru,false
 translation_dcd80509cddee555,Լյուքսեմբուրգ,,,,false
 translation_48aace057da1a7c1,Լուծարման գործընթացում,,,,false
@@ -1153,7 +1184,7 @@ translation_fa7c10214441de99,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ԵՐԻՏԱՍԱՐԴԱ
 translation_bd16ed3368574080,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ԻՆՏԵՐՆԱՑԻՈՆԱԼ Փ. 10 52","Kotayk, Abovyan, Internatsional Street 10 52","Котайк, Абовян, Интернационал Улица 10 52",address_transliteration_en+address_transliteration_ru,false
 translation_f9d37e01b0e4d4a1,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ԿՈՏԱՅՔԻ 4 9","Kotayk, Abovyan, Kotayki 4 9","Котайк, Абовян, Котайки 4 9",address_transliteration_en+address_transliteration_ru,false
 translation_f9cf440440933ac4,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ԿՈՏԱՅՔԻ Փ. 25","Kotayk, Abovyan, Kotayki Street 25","Котайк, Абовян, Котайки Улица 25",address_transliteration_en+address_transliteration_ru,false
-translation_bc7fec1520351a69,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ Փ. Շ.14 ԲՆ.14","Kotayk, Abovyan, Hanrapetutyan Street Shenk14 Bnakaran14","Котайк, Абовян, Ханрапетутян Улица Шенк14 Бнакаран14",address_transliteration_en+address_transliteration_ru,false
+translation_bc7fec1520351a69,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ Փ. Շ.14 ԲՆ.14","Kotayk, Abovyan, Hanrapetutyan Street Building 14 Apartment 14","Котайк, Абовян, Ханрапетутян Улица Здание 14 Квартира 14",address_transliteration_en+address_transliteration_ru,false
 translation_6f417aaf2f74bd3b,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ՀԱՏԻՍԻ 7/11","Kotayk, Abovyan, Hatisi 7/11","Котайк, Абовян, Хатиси 7/11",address_transliteration_en+address_transliteration_ru,false
 translation_60cb0b9b596d1232,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ՆԱԻՐՅԱՆ Փ. 1/15","Kotayk, Abovyan, Nairyan Street 1/15","Котайк, Абовян, Наирян Улица 1/15",address_transliteration_en+address_transliteration_ru,false
 translation_b9d495eb069f546c,"ԿՈՏԱՅՔ, ԱԲՈՎՅԱՆ, ՍԱՐԱԼԱՆՋ 15 28","Kotayk, Abovyan, Saralanj 15 28","Котайк, Абовян, Сараландж 15 28",address_transliteration_en+address_transliteration_ru,false
@@ -1166,7 +1197,7 @@ translation_e9fc456e39736c08,"ԿՈՏԱՅՔ, ԱՌԻՆՋ, 1 Փ. 4","Kotayk, Arinj,
 translation_f18b4d490baf9161,"ԿՈՏԱՅՔ, ԱՌԻՆՋ, ՁԱԳԱՎԱՆՔԻ Փ. 83","Kotayk, Arinj, Dzagavanki Street 83","Котайк, Ариндж, Дзагаванки Улица 83",address_transliteration_en+address_transliteration_ru,false
 translation_e2d73ea1da7c4b5a,"ԿՈՏԱՅՔ, ԱՌԻՆՋ, ՊԱՐՈՒՅՐ ՍԵՎԱԿԻ ԹՂՄ. 6 Փ. 5","Kotayk, Arinj, Paruyr Sevaki Block 6 Street 5","Котайк, Ариндж, Паруйр Севаки Квартал 6 Улица 5",address_transliteration_en+address_transliteration_ru,false
 translation_1939b38b281fc598,"ԿՈՏԱՅՔ, ԱՐԱՄՈՒՍ","Kotayk, Aramus","Котайк, Арамус",address_transliteration_en+address_transliteration_ru,false
-translation_692d90395ede9f5d,"ԿՈՏԱՅՔ, ԲԱԼԱՀՈՎԻՏ, Գ.ԲԱԼԱՀՈՎԻՏ","Kotayk, Balahovit, G.Balahovit","Котайк, Балаховит, Г.Балаховит",address_transliteration_en+address_transliteration_ru,false
+translation_692d90395ede9f5d,"ԿՈՏԱՅՔ, ԲԱԼԱՀՈՎԻՏ, Գ.ԲԱԼԱՀՈՎԻՏ","Kotayk, Balahovit, Balahovit Village","Котайк, Балаховит, Село Балаховит",address_transliteration_en+address_transliteration_ru,false
 translation_f6b3b69de675327f,"ԿՈՏԱՅՔ, ԲՅՈՒՐԵՂԱՎԱՆ, 44/23","Kotayk, Byureghavan, 44/23","Котайк, Бюрегаван, 44/23",address_transliteration_en+address_transliteration_ru,false
 translation_37f01ffe7b25a8c0,"ԿՈՏԱՅՔ, ԲՅՈՒՐԵՂԱՎԱՆ, Ե.Բ.Կ. 10","Kotayk, Byureghavan, E.B.K. 10","Котайк, Бюрегаван, Е.Б.К. 10",address_transliteration_en+address_transliteration_ru,false
 translation_c179e17da74fc66d,"ԿՈՏԱՅՔ, ԲՅՈՒՐԵՂԱՎԱՆ, ԶՈՐԱՎԱՐ ԱՆԴՐԱՆԻԿԻ Փ. 31 25","Kotayk, Byureghavan, Zoravar Andraniki Street 31 25","Котайк, Бюрегаван, Зоравар Андраники Улица 31 25",address_transliteration_en+address_transliteration_ru,false
@@ -1185,12 +1216,12 @@ translation_50dbe0b9e2b9f2a6,"ԿՈՏԱՅՔ, ԾԱՂԿԱՁՈՐ, ԽԱՉԱՏՈՒՐ �
 translation_080a6551b2b95b26,"ԿՈՏԱՅՔ, ԾԱՂԿԱՁՈՐ, ՕԼԻՄՊԻԱԿԱՆ 8","Kotayk, Tsaghkadzor, Olimpiakan 8","Котайк, Цагкадзор, Олимпиакан 8",address_transliteration_en+address_transliteration_ru,false
 translation_fb3d2f71981dcc54,"ԿՈՏԱՅՔ, ԿԱԹՆԱՂԲՅՈՒՐ, 2 Փ. 11","Kotayk, Katnaghbyur, 2 Street 11","Котайк, Катнагбюр, 2 Улица 11",address_transliteration_en+address_transliteration_ru,false
 translation_15412c43696916e1,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ԵՐԵՎԱՆՅԱՆ Փ. 11 35","Kotayk, Hrazdan, Erevanyan Street 11 35","Котайк, Раздан, Ереванян Улица 11 35",address_transliteration_en+address_transliteration_ru,false
-translation_ff7387e2fae4dbbc,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ԵՐԵՎԱՆՅԱՆ Փ. 14 ԲՆ.12","Kotayk, Hrazdan, Erevanyan Street 14 Bnakaran12","Котайк, Раздан, Ереванян Улица 14 Бнакаран12",address_transliteration_en+address_transliteration_ru,false
+translation_ff7387e2fae4dbbc,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ԵՐԵՎԱՆՅԱՆ Փ. 14 ԲՆ.12","Kotayk, Hrazdan, Erevanyan Street 14 Apartment 12","Котайк, Раздан, Ереванян Улица 14 Квартира 12",address_transliteration_en+address_transliteration_ru,false
 translation_38d22046f12082ab,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ԿԵՉԱՌԵՑՈՒ","Kotayk, Hrazdan, Kecharetsu","Котайк, Раздан, Кечарецу",address_transliteration_en+address_transliteration_ru,false
 translation_d541dbd5c99b4d2d,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ԿՈՒԶՆԵՑՈՎ 8/1 17","Kotayk, Hrazdan, Kuznetsov 8/1 17","Котайк, Раздан, Кузнецов 8/1 17",address_transliteration_en+address_transliteration_ru,false
 translation_ae7a4c79976c0e84,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՄԻԿՐՈՇՐՋԱՆ 223 39","Kotayk, Hrazdan, Microdistrict 223 39","Котайк, Раздан, Микрорайон 223 39",address_transliteration_en+address_transliteration_ru,false
 translation_2520c0b7a0a686a2,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՄԻԿՐՈՇՐՋԱՆ 225 16","Kotayk, Hrazdan, Microdistrict 225 16","Котайк, Раздан, Микрорайон 225 16",address_transliteration_en+address_transliteration_ru,false
-translation_eb8e4498f4f291ad,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՄԻԿՐՈՇՐՋԱՆ 300 ԲՆ.24","Kotayk, Hrazdan, Microdistrict 300 Bnakaran24","Котайк, Раздан, Микрорайон 300 Бнакаран24",address_transliteration_en+address_transliteration_ru,false
+translation_eb8e4498f4f291ad,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՄԻԿՐՈՇՐՋԱՆ 300 ԲՆ.24","Kotayk, Hrazdan, Microdistrict 300 Apartment 24","Котайк, Раздан, Микрорайон 300 Квартира 24",address_transliteration_en+address_transliteration_ru,false
 translation_d6f2c3aad2dd2ccb,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՄԻԿՐՈՇՐՋԱՆ ԹԱՂ. 106 21","Kotayk, Hrazdan, Microdistrict Block 106 21","Котайк, Раздан, Микрорайон Квартал 106 21",address_transliteration_en+address_transliteration_ru,false
 translation_4e4a4aa4f0bc27a6,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՇԱՀՈՒՄՅԱՆ 68 23","Kotayk, Hrazdan, Shahumyan 68 23","Котайк, Раздан, Шахумян 68 23",address_transliteration_en+address_transliteration_ru,false
 translation_1adbf06991758914,"ԿՈՏԱՅՔ, ՀՐԱԶԴԱՆ, ՇԱՀՈՒՄՅԱՆ Փ. 31","Kotayk, Hrazdan, Shahumyan Street 31","Котайк, Раздан, Шахумян Улица 31",address_transliteration_en+address_transliteration_ru,false
@@ -1200,7 +1231,7 @@ translation_eccc0b027cf1a78e,"ԿՈՏԱՅՔ, ՄԱՅԱԿՈՎՍԿԻ, 12 Փ. 15 Տ."
 translation_979380026b4df2cf,"ԿՈՏԱՅՔ, ՆՈՐ ԳԵՂԻ, ՄԵՍՐՈՊ ՄԱՇՏՈՑԻ Փ. 3","Kotayk, Nor Geghi, Mesrop Mashtotsi Street 3","Котайк, Нор Геги, Месроп Маштоци Улица 3",address_transliteration_en+address_transliteration_ru,false
 translation_22e7dddeceea3eab,"ԿՈՏԱՅՔ, ՆՈՐ ԳԵՂԻ, ՖՐՈՆՏԻԿ ԹԵՎՈՍՅԱՆԻ Փ. 29","Kotayk, Nor Geghi, Frontik Tevosyani Street 29","Котайк, Нор Геги, Фронтик Тевосяни Улица 29",address_transliteration_en+address_transliteration_ru,false
 translation_ca0a4299715f2bc7,"ԿՈՏԱՅՔ, ՆՈՐ ՀԱՃՆ, 1 Փ. 6 ՓԿՂ. 4 ԱՐՏԱՐԴՐԱՄԱՍ","Kotayk, Nor Hachn, 1 Street 6 Dead-End Street 4 Artardramas","Котайк, Нор Хачн, 1 Улица 6 Тупик 4 Артардрамас",address_transliteration_en+address_transliteration_ru,false
-translation_382f7e86799f37f7,"ԿՈՏԱՅՔ, ՉԱՐԵՆՑԱՎԱՆ, 2 ԹՂՄ. 13 ԲՆ.1","Kotayk, Charentsavan, 2 Block 13 Bnakaran1","Котайк, Чаренцаван, 2 Квартал 13 Бнакаран1",address_transliteration_en+address_transliteration_ru,false
+translation_382f7e86799f37f7,"ԿՈՏԱՅՔ, ՉԱՐԵՆՑԱՎԱՆ, 2 ԹՂՄ. 13 ԲՆ.1","Kotayk, Charentsavan, 2 Block 13 Apartment 1","Котайк, Чаренцаван, 2 Квартал 13 Квартира 1",address_transliteration_en+address_transliteration_ru,false
 translation_4fd579f7560556ea,"ԿՈՏԱՅՔ, ՉԱՐԵՆՑԱՎԱՆ, 2-ՐԴ ԹԱՂ 2 ՀԱՆՐԱԿ 104","Kotayk, Charentsavan, 2-Rd Tagh 2 Hanrak 104","Котайк, Чаренцаван, 2-Рд Таг 2 Ханрак 104",address_transliteration_en+address_transliteration_ru,false
 translation_d5834ce6888fefcd,"ԿՈՏԱՅՔ, ՉԱՐԵՆՑԱՎԱՆ, 2ՄԿ.,2 ԹԱՂ. 16","Kotayk, Charentsavan, 2Mk., 2 Block 16","Котайк, Чаренцаван, 2Мк., 2 Квартал 16",address_transliteration_en+address_transliteration_ru,false
 translation_d17ff377b12329a8,"ԿՈՏԱՅՔ, ՉԱՐԵՆՑԱՎԱՆ, 6 ԹԱՂ. 8 17","Kotayk, Charentsavan, 6 Block 8 17","Котайк, Чаренцаван, 6 Квартал 8 17",address_transliteration_en+address_transliteration_ru,false
@@ -1218,12 +1249,15 @@ translation_fc0395879eb8b057,ԿՈՒՐԹԱՆ,Kurtan,Куртан,address_translit
 translation_4633e6ed52d56cb4,ԿՖՎ 2001 ծածկագիրը,,,,false
 translation_d8422ad4d2e329f3,Կազմակերպաիրավական տեսակ,,,,false
 translation_d1b4102a6e617e6d,Կազմակերպաիրավական տեսակը,,,,false
+translation_6ec82bb4f0d8e85a,"Կազմակերպության անվանումը կամ անհատ ձեռնարկատիրոջ անունը, ազգանունը",Name of the organization or first and last name of the individual entrepreneur,Наименование организации или имя и фамилия индивидуального предпринимателя,structured_note_en+structured_note_ru,false
 translation_2eef905304968241,"Կազմակերպության անվանումը կամ անհատ ձեռնարկատիրոջ, նոտարի անունը, ազգանունը",Organization name or individual entrepreneur's/notary's given name and surname,Название организации или имя и фамилия индивидуального предпринимателя/нотариуса,structured_note_en+structured_note_ru,false
 translation_c8f0c014f8287d1e,Կանադա,,,,false
 translation_d229a70992c042cc,Կապան,Kapan,Капан,address_transliteration_en+address_transliteration_ru,false
 translation_4dc6f3e89c3bccec,Կարգավիճակ,,,,false
 translation_04a5e6d3804cfbaa,Կոտայք,Kotayk,Котайк,address_transliteration_en+address_transliteration_ru,false
 translation_5150b57ab6a70736,Կորեա,,,,false
+translation_b1852f510e97fff1,Կուսակցություն,Political party,Политическая партия,structured_note_en+structured_note_ru,false
+translation_12ea60e9449d13f0,Կրոնական կազմակերպություն,Religious organization,Религиозная организация,structured_note_en+structured_note_ru,false
 translation_a2f3a3254cc2739c,Հ/Հ,,,,false
 translation_03b0541e24e50ce1,ՀԱԼԻՁՈՐ,Halidzor,Халидзор,address_transliteration_en+address_transliteration_ru,false
 translation_ab359626bba6d5a8,ՀԱՂԱՐԾԻՆ,Haghartsin,Хагарцин,address_transliteration_en+address_transliteration_ru,false
@@ -1240,6 +1274,10 @@ translation_158e9585f86e969e,ՀԱՑԻԿ,Hatsik,Хацик,address_transliteratio
 translation_ece66404790d6c5f,ՀԳ,,,,false
 translation_bbc493f4cbe0b67f,ՀԴՄ,,,,false
 translation_d14b6db769e25f89,ՀԴՄ (ՀԴՄ ստուգում),,,,false
+translation_522b892fb89a8c79,ՀԴՄ մոդել,Cash register model,Модель ККМ,structured_note_en+structured_note_ru,false
+translation_819a93d89892c3e8,ՀԴՄ-ի գործարանային համար,Cash register factory number,Заводской номер ККМ,structured_note_en+structured_note_ru,false
+translation_c15b04447cef5698,ՀԴՄ-ի գրանցման համար,Cash register registration number,Регистрационный номер ККМ,structured_note_en+structured_note_ru,false
+translation_4a83eec37166d7ca,ՀԾՀ չունեցող օտարերկրյա քաղաքացի,Foreign citizen without a public services number,Иностранный гражданин без номера публичных услуг,structured_note_en+structured_note_ru,false
 translation_c3eebe4c2e457581,ՀԿ,,,,false
 translation_347140eb7f6075ff,ՀՀ,,,,false
 translation_9bc6aa663b8f4f6a,ՀՀ 410,,,,false
@@ -1250,9 +1288,11 @@ translation_b6cf1e497ba2170f,ՀՀ ՊԵԿ խոշոր և միջին հարկ վճ�
 translation_5f0f3c8953026a62,ՀՀ ՊԵԿ խոշոր և միջին հարկ վճարողների հարկային տեսչություն-վարչությունում 2020 թվականին հաշվառվող հարկ վճարողների,Taxpayers registered with or serviced by the SRC large and medium taxpayer tax inspectorate in 2020,"Налогоплательщики, учтённые или обслуживаемые налоговой инспекцией крупных и средних налогоплательщиков КГД в 2020 году",structured_note_en+structured_note_ru,false
 translation_2490cf39b1a96a70,ՀՀ ՏԿԵ նախարարի 19.12. 2019թ. թիվ 711-Ա հրամանի հիման վրա լիցենզիան դադարեցվել է: Հրամանը վիճարկվում է դատարանում:,The licence was suspended pursuant to Order No. 711-A of the RA Minister of Territorial Administration and Infrastructure dated 19.12.2019; the order is being challenged in court,Лицензия приостановлена приказом Министра территориального управления и инфраструктуры РА № 711-А от 19.12.2019; приказ оспаривается в суде,structured_note_en+structured_note_ru,false
 translation_d924d812caa31cad,ՀՀ իրավաբանական անձի մասնաճյուղ,,,,false
+translation_0a25350ebf2979f9,ՀՀ իրավաբանական անձի ներկայացուցչություն,Representative office of an RA legal entity,Представительство юридического лица РА,structured_note_en+structured_note_ru,false
 translation_f6dc94eb531bcead,ՀՀ հարկային օրենսգրքով սահմանված պահանջները չբավարարող ուղեկցող փաստաթղթով կամ առանց ուղեկցող փաստաթղթի ապրանքների մատակարարման կամ տեղափոխության հայտնաբերմանն ուղղված օպերատիվ հետախուզական միջոցառում,Operational investigative measure to detect the supply or movement of goods with an accompanying document that does not meet RA Tax Code requirements or without such a document,"Оперативно-розыскное мероприятие по выявлению поставки или перемещения товаров с сопроводительным документом, не соответствующим требованиям Налогового кодекса РА, или без такого документа",structured_note_en+structured_note_ru,false
 translation_95d88c94f55f6824,ՀՀ տարածքային կառավարման և ենթակառուցվածքների նախարարի 13.12.2019թ. 693-Ա հրամանի համաձայն ընդերքօգտագործման իրավունքը համարվել է դադարեցված: Հրամանը վիճարկվում է դատարանում:,Subsoil use right terminated by Order No. 693-A of the RA Minister of Territorial Administration and Infrastructure dated 13.12.2019; the order is being challenged in court,Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 693-А от 13.12.2019; приказ оспаривается в суде,structured_note_en+structured_note_ru,false
 translation_aa4bf1e91cda4e8d,ՀՀ տարածքային կառավարման և ենթակառուցվածքների նախարարի 13.12.2019թ. N 693-Ա հրամանի համաձայն ընդերքօգտագործման իրավունքը համարվել է դադարեցված Սնանկ (16.12.2016 ),Subsoil use right terminated by Order No. 693-A of the RA Minister of Territorial Administration and Infrastructure dated 13.12.2019; bankrupt (16.12.2016),Право недропользования прекращено приказом Министра территориального управления и инфраструктуры РА № 693-А от 13.12.2019; банкрот (16.12.2016),structured_note_en+structured_note_ru,false
+translation_fe8f54bc402d3be0,ՀՈԱԿ,,,,false
 translation_05ff9663a9e184b4,ՀՈԿՏԵՄԲԵՐ,Hoktember,Хоктембер,address_transliteration_en+address_transliteration_ru,false
 translation_553ba4c8a0e9111e,ՀՈՎՏԱՇԱՏ,Hovtashat,Ховташат,address_transliteration_en+address_transliteration_ru,false
 translation_b4cf7ba1b2d395bb,ՀՈՎՏԱՇԵՆ,Hovtashen,Ховташен,address_transliteration_en+address_transliteration_ru,false
@@ -1263,6 +1303,8 @@ translation_6e3482371fc8c189,ՀՐԱԶԴԱՆ,Hrazdan,Раздан,address_transli
 translation_4cfeb35b1563a719,ՀՕ 408,,,,false
 translation_f1c6c7a4a0122223,ՀՕ 410,,,,false
 translation_d8927e8cbee332ce,Համաձայն ՀՀ ՏԿԵ նախարարի 2023թ. օգոստոսի 29-ի թիվ 1712-Ա հրամանի ընդերքօգտագործման իրավունքը դադարեցնելու մասին ՀՀ ՏԿԵ նախարարի 2019 թվականի դեկտեմբերի 13-ի թիվ 692-Ա հրամանը ՀՀ վճռաբեկ դատարանի 09.06.2023թ. որոշմամբ անվավեր է ճանաչվել։,"By RA Cassation Court decision of 09.06.2023, Order No. 692-A of 13 December 2019 terminating the subsoil use right was declared invalid in accordance with Order No. 1712-A of 29 August 2023.",Решением Кассационного суда РА от 09.06.2023 приказ № 692-А от 13.12.2019 о прекращении права недропользования признан недействительным в соответствии с приказом № 1712-А от 29.08.2023.,structured_note_en+structured_note_ru,false
+translation_9bbcd952846f2e3a,Համայնքային ոչ առևտրային կազմակերպություն (ՀՈԱԿ),Community non-commercial organization (CNCO),Общинная некоммерческая организация (ОНКО),structured_note_en+structured_note_ru,false
+translation_5339f8854fe3b676,Համատիրություն,Condominium,Кондоминиум,structured_note_en+structured_note_ru,false
 translation_56ad1704dd36772f,Հանքանյութի նմուշ,,,,false
 translation_5e3c9ca76f6d0bc7,"Հաշվարկը (ճշգրտված հաշվարկը), հայտարարագիրը (ճշգրտված հայտարարագիրը) ներկայացնելու ամսաթիվը (ամսաթվերը)",Date(s) of filing the calculation (adjusted calculation) or declaration (adjusted declaration),Дата(ы) подачи расчёта (уточнённого расчёта) или декларации (уточнённой декларации),structured_note_en+structured_note_ru,false
 translation_fc5081e65786ea34,Հաշվետու տարում միասնական հաշվին վերադրարձված,Refunded to the unified account in the reporting year,Возвращено на единый счёт в отчётном году,structured_note_en+structured_note_ru,false
@@ -1271,9 +1313,11 @@ translation_a14f395cf293afb5,Հաշվետու տարում վճարված գու
 translation_79ddbd254ff37673,Հաշվետու տարվա արդյունքներով Հայաստանի Հանրապետության պետական բյուջե 10 միլիոն դրամ և ավելի եկամտային հարկ վճարած հարկային գործակալների (առևտրային կազմակերպությունների) ցանկ,List of commercial tax agents that paid AMD 10 million or more in personal income tax to the RA state budget in 2018,"Список коммерческих налоговых агентов, уплативших в госбюджет РА НДФЛ в размере 10 млн драмов и более в 2018 году",structured_title_en+structured_title_ru,false
 translation_65c51f70fc846cda,Հաշվետու տարվա համար հարկային հաշվարկով (հայտարարագրով) հաշվարկված,Assessed by tax calculation (declaration) for the reporting year,Начислено налоговым расчётом (декларацией) за отчётный год,structured_note_en+structured_note_ru,false
 translation_4775e8a65e75d388,Հաշվետվություններ ներկայացնողների քանակ,Number of report filers,Количество подающих отчётность,structured_note_en+structured_note_ru,false
+translation_75848eb566fd8c3f,Հասարակական կազմակերպություն (ՀԿ),Non-governmental organization (NGO),Общественная организация (ОО),structured_note_en+structured_note_ru,false
 translation_2e6206961fa636b8,Հասարակական միավորում (ՀՄ),,,,false
 translation_34f7610f317c23a1,Հավելված 1,,,,false
 translation_b1a967d5aa968f41,Հավելված N 3 ՀՀ կառավարության 2018 թվականի հունիսի 8-ի N 666-Ն որոշման,Annex 3 to RA Government Decision No. 666-N of 8 June 2018,Приложение № 3 к постановлению Правительства РА № 666-Н от 8 июня 2018 года,structured_note_en+structured_note_ru,false
+translation_3c6aa98296ba24a1,Հարկ վճարող,Taxpayer,Налогоплательщик,structured_note_en+structured_note_ru,false
 translation_3fe73545da2a7820,Հարկ վճարողի անվանումը,,,,false
 translation_f2d1b95be5772907,Հարկ վճարողի անվանումը (անգլերեն),,,,false
 translation_bd3c56755056ee34,Հարկ վճարողի անվանումը (հայերեն),,,,false
@@ -1285,6 +1329,8 @@ translation_d5007b423137e1da,Հարկ վճարողների տեղեկատվակ�
 translation_9298e397d3ce62c9,Հարկ վճարողների տեղեկատվական ցանկերի արխիվ,Archive of taxpayer information lists,Архив информационных списков налогоплательщиков,structured_note_en+structured_note_ru,false
 translation_aa1efe23fc916da6,Հարկային մարմնի կողմից հաշվառումից հանման ենթակա հարկ վճարողների ցանկեր,Lists of taxpayers subject to deregistration by the tax authority,"Списки налогоплательщиков, подлежащих снятию с учёта налоговым органом",structured_note_en+structured_note_ru,false
 translation_61b47f26a530ad51,Հարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ ՀՀ հարկային օրենսգրքի 380.1-ին և 381-րդ հոդվածների պահանջները չբավարարող հսկիչ դրամարկղային մեքենաներ,Cash registers subject to deregistration for non-compliance with Articles 380.1 and 381 of the RA Tax Code,"Контрольно-кассовые машины, подлежащие снятию с учёта из-за несоответствия статьям 380.1 и 381 Налогового кодекса РА",structured_note_en+structured_note_ru,false
+translation_e47de7ad95841849,Հարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ ՀՀ հարկային օրենսգրքի 380.1-ին և 381-րդ հոդվածների պահանջները չբավարարող հսկիչ դրամարկղային մեքենաների,Cash registers subject to deregistration by the tax authority for non-compliance with Articles 380.1 and 381 of the RA Tax Code,"Контрольно-кассовые машины, подлежащие снятию с учёта налоговым органом из-за несоответствия статьям 380.1 и 381 Налогового кодекса РА",structured_note_en+structured_note_ru,false
+translation_75acae13003c108a,Հարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ ՀՀ քաղաքացիական օրենսգրքի 5-րդ գլխով նախատեսված կազմակերպական-իրավական ձևերին չհամապատասխանող հարկ վճարողների,Taxpayers subject to deregistration by the tax authority: not conforming to the organizational-legal forms provided by Chapter 5 of the RA Civil Code,"Налогоплательщики, подлежащие снятию с учёта налоговым органом: не соответствующие организационно-правовым формам, предусмотренным главой 5 Гражданского кодекса РА",structured_note_en+structured_note_ru,false
 translation_04e7432ee9eba4f2,Հարկային տարվա արդյունքներով 1 մլն դրամ և ավել ապառքներ կուտակած հարկ վճարողների ցանկ,List of taxpayers with accumulated tax arrears in 2024,Список налогоплательщиков с накопленной налоговой задолженностью в 2024 году,structured_title_en+structured_title_ru,false
 translation_cf0bddb7cf136a3f,Հարկային տարվա արդյունքներով ՀՀ պետական բյուջե 10 միլիոն դրամ և ավելի եկամտային հարկ վճարած հարկային գործակալների (առևտրային կազմակերպությունների),List of commercial tax agents that paid AMD 10 million or more in personal income tax to the RA state budget in 2022,"Список коммерческих налоговых агентов, уплативших в госбюджет РА НДФЛ в размере 10 млн драмов и более в 2022 году",structured_title_en+structured_title_ru,false
 translation_ae350e231ed0f6a7,Հարկային տարվա արդյունքներով ՀՀ պետական բյուջե 10 միլիոն դրամ և ավելի եկամտային հարկ վճարած հարկային գործակալների (առևտրային կազմակերպությունների) ցանկ,List of commercial tax agents that paid AMD 10 million or more in personal income tax to the RA state budget in 2024,"Список коммерческих налоговых агентов, уплативших в госбюджет РА НДФЛ в размере 10 млн драмов и более в 2024 году",structured_title_en+structured_title_ru,false
@@ -1299,6 +1345,7 @@ translation_bef0eaf52fc53f1c,Հարկային տարվա արդյունքներ�
 translation_8680f4d73133da4c,Հարկային տարվա արդյունքներով հարկային վնասներ հայտարարագրած հարկ վճարողների ցանկ,List of taxpayers that declared tax losses for 2024,"Список налогоплательщиков, заявивших налоговые убытки за 2024 год",structured_title_en+structured_title_ru,false
 translation_36a8ca43f2583e1c,Հարկային տարվա ընթացքում աշխատողի` աշխատանքի ընդունումը Հայաստանի Հանրապետության օրենսդրությամբ սահմանված կարգով չգրանցված և (կամ) գրանցման հայտ չներկայացրած հարկ վճարողների ցանկ,List of taxpayers that failed to register employment or submit registration notices as required in 2018,"Список налогоплательщиков, не зарегистрировавших приём работников или не подавших уведомления в 2018 году",structured_title_en+structured_title_ru,false
 translation_683459c8162e455b,Հարկեր և վճարներ,,,,false
+translation_06314c0af7ee45f8,Հարկման համակարգի վերաբերյալ` հարկման ռեժիմներում առկա տեղեկատվություն,Taxation system: information recorded in the taxation regimes,Система налогообложения: сведения из режимов налогообложения,structured_note_en+structured_note_ru,false
 translation_dd4ee5f401d8fb79,Հացիկ,Hatsik,Хацик,address_transliteration_en+address_transliteration_ru,false
 translation_09c5b0e1fa365f0a,Հերմոն (Ղավուշուղ),Hermon (Ghavushugh),Хермон (Гавушуг),address_transliteration_en+address_transliteration_ru,false
 translation_ffe09e9852e59b7f,Հիմնադրամ,,,,false
@@ -1360,6 +1407,10 @@ translation_3fae44440bda3743,"Մաքսատուրք, մաքսավճար",,,,false
 translation_48049634289329d3,Միանվագ վճարում,,,,false
 translation_e61235812bb1cb3f,Միանվագ վճարված,,,,false
 translation_d00235f6233130db,Միացյալ Թագավորություն,,,,false
+translation_17fc05113782ddb5,Միկրոձեռնարկատիրության ավարտ,End of microenterprise status,Окончание статуса субъекта микропредпринимательства,structured_note_en+structured_note_ru,false
+translation_329c10bc68999b6a,Միկրոձեռնարկատիրության սկիզբ,Start of microenterprise status,Начало статуса субъекта микропредпринимательства,structured_note_en+structured_note_ru,false
+translation_f56a241afb2b5b1e,Միկրոձեռնարկատիրության սուբյեկտ համարվելու ավարտ,End of microenterprise status,Окончание статуса субъекта микропредпринимательства,structured_note_en+structured_note_ru,false
+translation_8af5b1b073703f72,Միկրոձեռնարկատիրության սուբյեկտ համարվելու սկիզբ,Start of microenterprise status,Начало статуса субъекта микропредпринимательства,structured_note_en+structured_note_ru,false
 translation_59d08b5738a1cb1d,Միջազգային կազմակերպություն,,,,false
 translation_d9cbba482f886245,Մյասնիկյան,Myasnikyan,Мясникян,address_transliteration_en+address_transliteration_ru,false
 translation_cf75d8f72ac64060,Մոլիբդենի խտանյութ,,,,false
@@ -1409,6 +1460,7 @@ translation_4766ce1be4fb51b3,Ներմուծման ավելացված արժեք�
 translation_9be88dab19899b9a,Նիդերլանդներ,,,,false
 translation_e4942a233585e37d,Նիդերլանդներ Չինաստան,,,,false
 translation_971f7b89f6dcc19c,Նշումներ,,,,false
+translation_7168be13152f2fd3,Նոտար,,,,false
 translation_8eae5854a5ea6381,ՇԱՀՈՒՄՅԱՆ,Shahumyan,Шахумян,address_transliteration_en+address_transliteration_ru,false
 translation_73c8f373f2566a2b,ՇԱՂԱՏ,Shaghat,Шагат,address_transliteration_en+address_transliteration_ru,false
 translation_e9e5836c207045db,ՇԵՆԱՎԱՆ,Shenavan,Шенаван,address_transliteration_en+address_transliteration_ru,false
@@ -1438,7 +1490,7 @@ translation_98a4bafb9bbbc2ec,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, Գ. ՆԺԴԵՀԻ Փ. 1
 translation_61d9b2c7fc47816b,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԵՍԱՅԱՆ Փ. 4 5","Shirak, Gyumri, Esayan Street 4 5","Ширак, Гюмри, Есаян Улица 4 5",address_transliteration_en+address_transliteration_ru,false
 translation_f29de603724f54ec,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԹԲԻԼԻՍՅԱՆ ԽՃ. 5","Shirak, Gyumri, Tbilisyan Highway 5","Ширак, Гюмри, Тбилисян Шоссе 5",address_transliteration_en+address_transliteration_ru,false
 translation_a475f62a1f57a8cf,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԻՍԱՀԱԿՅԱՆ 8 8","Shirak, Gyumri, Isahakyan 8 8","Ширак, Гюмри, Исахакян 8 8",address_transliteration_en+address_transliteration_ru,false
-translation_cb1ad25ca3fb0a2e,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԻՍԱՀԱԿՅԱՆ Փ. 48 ԲՆ.19","Shirak, Gyumri, Isahakyan Street 48 Bnakaran19","Ширак, Гюмри, Исахакян Улица 48 Бнакаран19",address_transliteration_en+address_transliteration_ru,false
+translation_cb1ad25ca3fb0a2e,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԻՍԱՀԱԿՅԱՆ Փ. 48 ԲՆ.19","Shirak, Gyumri, Isahakyan Street 48 Apartment 19","Ширак, Гюмри, Исахакян Улица 48 Квартира 19",address_transliteration_en+address_transliteration_ru,false
 translation_c838604c109de6a0,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, Լ. ՄԱԴՈՅԱՆ Փ. 204","Shirak, Gyumri, L. Madoyan Street 204","Ширак, Гюмри, Л. Мадоян Улица 204",address_transliteration_en+address_transliteration_ru,false
 translation_ae2ae2b5c45ec032,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, Խ. ՀԱՅՐԻԿ ԽՃՂ. 5 ԱՆՑՂ. 22","Shirak, Gyumri, Kh. Hayrik Highway 5 Antsgh. 22","Ширак, Гюмри, Х. Хайрик Шоссе 5 Анцг. 22",address_transliteration_en+address_transliteration_ru,false
 translation_5f0531373249992e,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ԽՈՐԵՆԱՑՈՒ Փ. 28 28","Shirak, Gyumri, Khorenatsu Street 28 28","Ширак, Гюмри, Хоренацу Улица 28 28",address_transliteration_en+address_transliteration_ru,false
@@ -1464,7 +1516,7 @@ translation_a2505ae96891b8eb,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՋԱՄԲՈՒԼԻ Փ. 2
 translation_c749b38672d5db24,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՋԻՎԱՆՈՒ Փ. 109","Shirak, Gyumri, Jivanu Street 109","Ширак, Гюмри, Дживану Улица 109",address_transliteration_en+address_transliteration_ru,false
 translation_588a09e7a6252eb4,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՍՊԱՆԴԱՐՅԱՆ Փ. 19Ա","Shirak, Gyumri, Spandaryan Street 19A","Ширак, Гюмри, Спандарян Улица 19А",address_transliteration_en+address_transliteration_ru,false
 translation_b6e0b5cf505f2160,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՎԱՐԴ ԲԱՂ 4 ԹՂՄ. 1 ՄԿՐՇ. 8 55","Shirak, Gyumri, Vard Bagh 4 Block 1 Microdistrict 8 55","Ширак, Гюмри, Вард Баг 4 Квартал 1 Микрорайон 8 55",address_transliteration_en+address_transliteration_ru,false
-translation_28230491f4f5298b,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, Տ. ՃԱՐՏԱՐԱՊԵՏԻ Փ. 14 9","Shirak, Gyumri, House Chartarapeti Street 14 9","Ширак, Гюмри, Дом Чартарапети Улица 14 9",address_transliteration_en+address_transliteration_ru,false
+translation_28230491f4f5298b,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, Տ. ՃԱՐՏԱՐԱՊԵՏԻ Փ. 14 9","Shirak, Gyumri, T. Chartarapeti Street 14 9","Ширак, Гюмри, Т. Чартарапети Улица 14 9",address_transliteration_en+address_transliteration_ru,false
 translation_e5aded18d89ecab9,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՏԵՐ-ԳԱԲՐԻԵԼՅԱՆ 62","Shirak, Gyumri, Ter-Gabrielyan 62","Ширак, Гюмри, Тер-Габриелян 62",address_transliteration_en+address_transliteration_ru,false
 translation_01072236ef13b8cc,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՓԱՆՅԱՆ 1 1","Shirak, Gyumri, Panyan 1 1","Ширак, Гюмри, Панян 1 1",address_transliteration_en+address_transliteration_ru,false
 translation_a00ec7c80635273b,"ՇԻՐԱԿ, ԳՅՈՒՄՐԻ, ՕՐՋՈՆԻԿԻՁԵ 219","Shirak, Gyumri, Orjonikidze 219","Ширак, Гюмри, Орджоникидзе 219",address_transliteration_en+address_transliteration_ru,false
@@ -1536,8 +1588,11 @@ translation_2855878c88d1ca57,ՊՈԱԿ,,,,false
 translation_e5423b87df2006f8,ՊՌՈՇՅԱՆ,Proshyan,Прошян,address_transliteration_en+address_transliteration_ru,false
 translation_54614969128b326b,ՊՏՂՆԻ,Ptghni,Птгни,address_transliteration_en+address_transliteration_ru,false
 translation_1e5c0bc36f065dfb,ՊՏՂՈՒՆՔ,Ptghunk,Птгунк,address_transliteration_en+address_transliteration_ru,false
+translation_a7bbbaf085433f28,Պետական (իշխանության տեղական մարմնի) ձեռնարկություն,State (local government body) enterprise,Государственное предприятие (местного органа власти),structured_note_en+structured_note_ru,false
+translation_b010825a7aad9159,Պետական գրանցման (հաշվառման) համարը,State registration (record) number,Номер государственной регистрации (учёта),structured_note_en+structured_note_ru,false
 translation_bb655f6c6f2c4165,Պետական եկամուտների կոմիտեի կողմից ներկայացվող հրապարակային հաշվետվության ձևը,Public reporting form submitted by the State Revenue Committee,"Форма публичной отчётности, представляемая Комитетом государственных доходов",structured_note_en+structured_note_ru,false
 translation_fb60b81b63951c28,Պետական կառավարչական հիմնարկ,,,,false
+translation_d6abb61906179d51,Պետական ոչ առևտրային կազմակերպություն,State non-commercial organization,Государственная некоммерческая организация,structured_note_en+structured_note_ru,false
 translation_8659ade749714d42,Պետական ոչ առևտրային կազմակերպություն (ՊՈԱԿ),State non-commercial organization (SNCO),Государственная некоммерческая организация (ГНКО),structured_note_en+structured_note_ru,false
 translation_97be8d5c121f978b,Պերու,,,,false
 translation_5521fc7d343c1375,Պիրիտի հանքաքարի նմուշ`լաբորատոր անալիզների համար,,,,false
@@ -1548,7 +1603,7 @@ translation_261f304330a638e0,Պղնձի խտանյութի նմուշ,,,,false
 translation_821970a0f426103d,ՋԱՆՖԻԴԱ,Janfida,Джанфида,address_transliteration_en+address_transliteration_ru,false
 translation_bc1650b694d90232,ՋԵՐՄՈՒԿ,Jermuk,Джермук,address_transliteration_en+address_transliteration_ru,false
 translation_5171fb320ea45c98,ՋՈՒՋԵՎԱՆ,Jujevan,Джуджеван,address_transliteration_en+address_transliteration_ru,false
-translation_bca3be813c4b4113,ՋՈՒՋԵՒԱՆ,Jujeւan,Джуджеւан,address_transliteration_en+address_transliteration_ru,false
+translation_bca3be813c4b4113,ՋՈՒՋԵՒԱՆ,Jujevan,Джуджеван,address_transliteration_en+address_transliteration_ru,false
 translation_d617cf0fc2489b7c,ՋՐԱԲԵՐ,Jraber,Джрабер,address_transliteration_en+address_transliteration_ru,false
 translation_196a27ef7cc48db6,ՋՐԱՇԵՆ,Jrashen,Джрашен,address_transliteration_en+address_transliteration_ru,false
 translation_e4e6d2ecdf9f2a70,ՋՐԱՌԱՏ,Jrarat,Джрарат,address_transliteration_en+address_transliteration_ru,false
@@ -1556,6 +1611,8 @@ translation_0f99e6517774c5d1,ՋՐՎԱԺ,Jrvazh,Джрваж,address_transliterat
 translation_8c85c10c5e68bff2,ՋՐՎԵԺ,Jrvezh,Джрвеж,address_transliteration_en+address_transliteration_ru,false
 translation_880e02b1459b5325,Ջերմուկ,Jermuk,Джермук,address_transliteration_en+address_transliteration_ru,false
 translation_f0411fc2c543f6a8,Ջրօգտագործման թույլտվության տրամադրման պետական տուրք,State duty for issuance of a water use permit,Государственная пошлина за выдачу разрешения на водопользование,structured_note_en+structured_note_ru,false
+translation_aa14b59d85c0c08e,Ջրօգտագործողների ընկերություն (ՋՕԸ),Water users' association (WUA),Общество водопользователей,structured_note_en+structured_note_ru,false
+translation_3fe11d56db551fa3,Ջրօգտագործողների միություն (ՋՕՄ),Union of water users,Союз водопользователей,structured_note_en+structured_note_ru,false
 translation_7373a60ca75224e3,ՌԱՆՉՊԱՐ,Ranchpar,Ранчпар,address_transliteration_en+address_transliteration_ru,false
 translation_9f28b8d7aa3236ca,ՌԻՆԴ,Rind,Ринд,address_transliteration_en+address_transliteration_ru,false
 translation_6ea0c13d6243a2c6,Ռոյալթի,,,,false
@@ -1592,7 +1649,7 @@ translation_d234b98afd5efdc0,"ՍՅՈՒՆԻՔ, ԳՈՐԻՍ, ՕՐԲԵԼՅԱՆՆԵՐ
 translation_82e52a99c1757d4c,"ՍՅՈՒՆԻՔ, ԽՆՁՈՐԵՍԿ","Syunik, Khndzoresk","Сюник, Хндзореск",address_transliteration_en+address_transliteration_ru,false
 translation_a5de99a39ee291fb,"ՍՅՈՒՆԻՔ, ԽՆՁՈՐԵՍԿ, ՍԱՐԻԹԱՂ 15 Փ. 10","Syunik, Khndzoresk, Saritagh 15 Street 10","Сюник, Хндзореск, Саритаг 15 Улица 10",address_transliteration_en+address_transliteration_ru,false
 translation_4edcdeb39b40bbdc,"ՍՅՈՒՆԻՔ, ԾԱՎ","Syunik, Tsav","Сюник, Цав",address_transliteration_en+address_transliteration_ru,false
-translation_859f1cb7af95ebdb,"ՍՅՈՒՆԻՔ, ԿԱՊԱՆ, ԲԱՂԱԲԵՐԴԻ ԹՂՄ. 27/1 ԲՆ.1","Syunik, Kapan, Baghaberdi Block 27/1 Bnakaran1","Сюник, Капан, Багаберди Квартал 27/1 Бнакаран1",address_transliteration_en+address_transliteration_ru,false
+translation_859f1cb7af95ebdb,"ՍՅՈՒՆԻՔ, ԿԱՊԱՆ, ԲԱՂԱԲԵՐԴԻ ԹՂՄ. 27/1 ԲՆ.1","Syunik, Kapan, Baghaberdi Block 27/1 Apartment 1","Сюник, Капан, Багаберди Квартал 27/1 Квартира 1",address_transliteration_en+address_transliteration_ru,false
 translation_574521aa03de4a87,"ՍՅՈՒՆԻՔ, ԿԱՊԱՆ, Գ.ՆԺԴԵՀ Փ. 10","Syunik, Kapan, G.Nzhdeh Street 10","Сюник, Капан, Г.Нждех Улица 10",address_transliteration_en+address_transliteration_ru,false
 translation_b9a20b01b543f417,"ՍՅՈՒՆԻՔ, ԿԱՊԱՆ, Հ. ԱՎԵՏԻՍՅԱՆ Փ. 1Ա 31","Syunik, Kapan, H. Avetisyan Street 1A 31","Сюник, Капан, Х. Аветисян Улица 1А 31",address_transliteration_en+address_transliteration_ru,false
 translation_2540668b0f6e8763,"ՍՅՈՒՆԻՔ, ԿԱՊԱՆ, ՇԱՀՈՒՄՅԱՆ Փ. 1","Syunik, Kapan, Shahumyan Street 1","Сюник, Капан, Шахумян Улица 1",address_transliteration_en+address_transliteration_ru,false
@@ -1623,6 +1680,7 @@ translation_92148aaa3806433a,Սերբիա,,,,false
 translation_839b989471d34188,Սինգապուր,,,,false
 translation_ca48b54179984e94,Սլովակիա,,,,false
 translation_8f3c028a2e353d5f,Սնանկ,,,,false
+translation_e0f487d4700887b0,Սպառողական կոպերատիվ,Consumer cooperative,Потребительский кооператив,structured_note_en+structured_note_ru,false
 translation_0bbca77716d43e6f,Ստուգման ակտի (ակտերի) (ուսումնասիրության արձանագրության) ամսաթիվը (ամսաթվերը),Date(s) of the inspection act(s) or study report,Дата(ы) акта(ов) проверки или протокола исследования,structured_note_en+structured_note_ru,false
 translation_da27c2c29d01d733,Ստուգման ակտի (ակտերի) (ուսումնասիրության արձանագրության) համարը (համարները),Number(s) of the inspection act(s) or study report,Номер(а) акта(ов) проверки или протокола исследования,structured_note_en+structured_note_ru,false
 translation_81cb564f00d39aad,Ստուգման ակտով (ակտերով) (ուսումնասիրության արձանագրությամբ) հաշվարկված (ներառյալ տույժերը և տուգանքները),"Assessed by inspection act(s) or study report, including fines and penalties","Начислено актом(ами) проверки или протоколом исследования, включая штрафы и пени",structured_note_en+structured_note_ru,false
@@ -1673,6 +1731,7 @@ translation_1daad5a1f963efae,Վարչական ակտի ամսաթիվը,Administ
 translation_78ef8b18cbfe5011,Վերամշակված ոսկու ձուլակտոր,,,,false
 translation_27827ad68fb29075,Վճարված է 19.12.2024թ.,,,,false
 translation_435eacc807223d12,Վճարված հարկեր,,,,false
+translation_719d682bfb377320,Վստահության վրա հիմնված (կոմանդիտային) ընկերակցություն (ԿԸ),Limited partnership (LP),Товарищество на вере (коммандитное товарищество),structured_note_en+structured_note_ru,false
 translation_fdbc038169776832,Վրաստան,,,,false
 translation_49628bc7bd0a3a8b,Տ Ե Ղ Ե Կ Ա Ն Ք,,,,false
 translation_b5d9673c127d2ed7,ՏԱԹԵՎ,Tatev,Татев,address_transliteration_en+address_transliteration_ru,false
@@ -1757,6 +1816,10 @@ translation_4b0b99c9290883e9,ՑԱՆԿ 2025 թվականի հարկային տա�
 translation_b9c2df13c54d5cf5,ՑԱՆԿ 2025 թվականի հարկային տարվա արդյունքներով Հայաստանի Հանրապետության պետական բյուջե 10 միլիոն դրամ և ավելի եկամտային հարկ վճարած հարկային գործակալների (առևտրային կազմակերպությունների),List of commercial tax agents paying AMD 10 million or more in personal income tax to the RA state budget for 2025,"Список коммерческих налоговых агентов, уплативших НДФЛ в размере 10 млн драмов и более в госбюджет РА за 2025 год",structured_note_en+structured_note_ru,false
 translation_b28b388000e64c9a,ՑԱՆԿ 2025 թվականի հարկային տարվա արդյունքներով Հայաստանի Հանրապետության պետական բյուջե 50 միլիոն դրամ և ավելի շահութահարկ վճարած հարկ վճարողների,List of taxpayers paying AMD 50 million or more in profit tax to the RA state budget for 2025,"Список налогоплательщиков, уплативших налог на прибыль в размере 50 млн драмов и более в госбюджет РА за 2025 год",structured_note_en+structured_note_ru,false
 translation_31a033caceff60a4,ՑԱՆԿ ՀՀ ԿԱ ՊԵԿ խոշոր և միջին հարկ վճարողների հարկային տեսչություն-վարչության կողմից 2018 թվականին սպասարկվող հարկ վճարողների,Taxpayers registered with or serviced by the SRC large and medium taxpayer tax inspectorate in 2018,"Налогоплательщики, учтённые или обслуживаемые налоговой инспекцией крупных и средних налогоплательщиков КГД в 2018 году",structured_note_en+structured_note_ru,false
+translation_d156d8f99232f4b8,Ցանկ,,,,false
+translation_347211dfe4061c75,Ցանկ 2023 թվականի համար միկրոձեռնարկատիրության սուբյեկտ համարվելու վերաբերյալ հայտարարություն ներկայացրած հարկ վճարողների,List of taxpayers that filed a declaration to be treated as a microenterprise entity for 2023,"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на 2023 год",structured_note_en+structured_note_ru,false
+translation_e7d7fa19d1898b6a,Ցանկ 2024 թվականի համար միկրոձեռնարկատիրության սուբյեկտ համարվելու վերաբերյալ հայտարարություն ներկայացրած հարկ վճարողների,List of taxpayers that filed a declaration to be treated as a microenterprise entity for 2024,"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на 2024 год",structured_note_en+structured_note_ru,false
+translation_600dbe153a107e1e,Ցանկ` 2017թ. «Հարկային հաշվետվություններ չներկայացրած կազմակերպությունները լուծարելու և անհատ ձեռնարկատերերին պետական հաշվառումից հանելու մասին» ՀՀ օրենքով լուծարված (պետական հաշվառումից հանված) հարկ վճարողների,List of taxpayers liquidated (removed from state registration) under the 2017 RA law on liquidating organizations that failed to file tax reports and deregistering individual entrepreneurs,"Список налогоплательщиков, ликвидированных (снятых с государственного учёта) по закону РА 2017 года о ликвидации организаций, не представивших налоговую отчётность, и снятии с учёта индивидуальных предпринимателей",structured_title_en+structured_title_ru,false
 translation_8c902580d83b9d05,Ցանկ` 2018թ. հունվար-դեկտեմբեր ամիսների արդյունքներով առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–December 2018,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–декабрь 2018 года",structured_title_en+structured_title_ru,false
 translation_466b0ea24374e3e5,Ցանկ` 2018թ. հունվար-հունիս ամիսների արդյունքներով առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–June 2018,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–июнь 2018 года",structured_title_en+structured_title_ru,false
 translation_64b0753c3fcdfed5,Ցանկ` 2018թ. հունվար-մարտ ամիսների արդյունքներով առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–March 2018,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–март 2018 года",structured_title_en+structured_title_ru,false
@@ -1800,6 +1863,13 @@ translation_0cd6e2c89d65b127,Ցանկ` առաջին 1000 խոշոր հարկ վ�
 translation_01c0f16f30c07be2,Ցանկ` առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից 2020թ. հունվար-հունիս ամիսների ընթացքում վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–June 2020,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–июнь 2020 года",structured_title_en+structured_title_ru,false
 translation_4aec1732c3ee0b10,Ցանկ` առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից 2020թ. հունվար-մարտ ամիսների ընթացքում վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–March 2020,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–март 2020 года",structured_title_en+structured_title_ru,false
 translation_8bfe3eb3277d7d04,Ցանկ` առաջին 1000 խոշոր հարկ վճարողների և նրանց կողմից 2020թ. հունվար-սեպտեմբեր ամիսների ընթացքում վճարված հարկերի մեծությունների,List of taxes paid by the first 1000 major taxpayers in January–September 2020,"Список налогов, уплаченных первыми 1000 крупнейшими налогоплательщиками за январь–сентябрь 2020 года",structured_title_en+structured_title_ru,false
+translation_f39439b01668e729,Ցանկ՝ 2023 թվականի համար միկրոձեռնարկատիրության սուբյեկտ համարվելու վերաբերյալ հայտարարություն ներկայացրած հարկ վճարողների,List of taxpayers that filed a declaration to be treated as a microenterprise entity for 2023,"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на 2023 год",structured_title_en+structured_title_ru,false
+translation_134bbe724c1632b2,Ցանկ՝ 2024 թվականի համար միկրոձեռնարկատիրության սուբյեկտ համարվելու վերաբերյալ հայտարարություն ներկայացրած հարկ վճարողների,List of taxpayers that filed a declaration to be treated as a microenterprise entity for 2024,"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на 2024 год",structured_title_en+structured_title_ru,false
+translation_71b26fc95600dd14,Ցանկ՝ 2025 թվականի համար միկրոձեռնարկատիրության սուբյեկտ համարվելու վերաբերյալ հայտարարություն ներկայացրած հարկ վճարողների,List of taxpayers that filed a declaration to be treated as a microenterprise entity for 2025,"Список налогоплательщиков, подавших заявление о признании субъектом микропредпринимательства на 2025 год",structured_title_en+structured_title_ru,false
+translation_a3c7270a5d44e1bd,Ցանկ՝ hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ ՀՀ հարկային օրենսգրքի 380.1-ին և 381-րդ հոդվածների պահանջները չբավարարող հսկիչ դրամարկղային մեքենաների,List of cash registers subject to deregistration by the tax authority for non-compliance with Articles 380.1 and 381 of the RA Tax Code,"Список контрольно-кассовых машин, подлежащих снятию с учёта налоговым органом из-за несоответствия статьям 380.1 и 381 Налогового кодекса РА",structured_note_en+structured_note_ru,false
+translation_84996779408a240c,Ցանկ՝ hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ ՀՀ քաղաքացիական օրենսգրքի 5-րդ գլխով նախատեսված կազմակերպական-իրավական ձևերին չհամապատասխանող հարկ վճարողների,List of taxpayers subject to deregistration by the tax authority: not conforming to the organizational-legal forms provided by Chapter 5 of the RA Civil Code,"Список налогоплательщиков, подлежащих снятию с учёта налоговым органом: не соответствующие организационно-правовым формам, предусмотренным главой 5 Гражданского кодекса РА",structured_note_en+structured_note_ru,false
+translation_d2a6712ca6eae31f,"Ցանկ՝ hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ հարկային մարմնում հաշվառված, սակայն ՀՀ ԱՆ իրավաբանական անձանց պետական ռեգիստրի գործակալության կողմից պետական գրանցում (հաշվառում) չունեցող հարկ վճարողների",List of taxpayers subject to deregistration by the tax authority: registered with the tax authority but lacking state registration with the State Register Agency of Legal Entities of the RA Ministry of Justice,"Список налогоплательщиков, подлежащих снятию с учёта налоговым органом: состоящие на учёте в налоговом органе, но не имеющие государственной регистрации в Агентстве государственного регистра юридических лиц Минюста РА",structured_note_en+structured_note_ru,false
+translation_881cff96b61d5138,"Ցանկ՝ hարկային մարմնի կողմից հաշվառումից հանման ենթակա՝ հարկային մարմնում հաշվառված, սակայն ՀՀ կենտրոնական բանկի կողմից պետական գրանցում (հաշվառում) չունեցող հարկ վճարողների",List of taxpayers subject to deregistration by the tax authority: registered with the tax authority but lacking state registration with the Central Bank of the RA,"Список налогоплательщиков, подлежащих снятию с учёта налоговым органом: состоящие на учёте в налоговом органе, но не имеющие государственной регистрации в Центральном банке РА",structured_note_en+structured_note_ru,false
 translation_881a4a1fa38282a5,Ցանկ՝ մետաղական օգտակար հանածոյի արդյունահանման թույլտվություն ստացած ընդերքօգտագործող հարկ վճարողների արտահանած ապրանքների,Goods exported in 2022 by subsoil-using taxpayers licensed to extract metallic minerals,"Товары, экспортированные в 2022 году недропользователями с лицензией на добычу металлических полезных ископаемых",structured_title_en+structured_title_ru,false
 translation_2ff91e9d782fe2bf,Ցանկ՝ մետաղական օգտակար հանածոյի արդյունահանման թույլտվություն ստացած ընդերքօգտագործող հարկ վճարողների արտահանված ապրանքների,Goods exported in 2025 by subsoil-using taxpayers licensed to extract metallic minerals,"Товары, экспортированные в 2025 году недропользователями с лицензией на добычу металлических полезных ископаемых",structured_title_en+structured_title_ru,false
 translation_c8a3f2c14e7692b4,Ցանկ՝ մետաղական օգտակար հանածոյի արդյունահանման թույլտվություն ստացած ընդերքօգտագործող հարկ վճարողների տարվա արդյունքներով վճարած հարկերի և վճարների,Taxes and payments paid in 2022 by subsoil-using taxpayers licensed to extract metallic minerals,"Налоги и платежи, уплаченные в 2022 году недропользователями с лицензией на добычу металлических полезных ископаемых",structured_title_en+structured_title_ru,false
@@ -1811,34 +1881,77 @@ translation_4015d10cd1f22bb9,ՓԱՆԻԿ,Panik,Паник,address_transliteration
 translation_f87fc0e61818c786,ՓԱՐԱՔԱՐ,Parakar,Паракар,address_transliteration_en+address_transliteration_ru,false
 translation_c23ad333ca742a6a,ՓԱՐՊԻ,Parpi,Парпи,address_transliteration_en+address_transliteration_ru,false
 translation_4d87fc9aa1532144,ՓԲԸ,,,,false
+translation_6aa1953b5db773ac,ՓԲԸ `դուստր տնտեսական,"Closed joint-stock company, subsidiary company","Закрытое акционерное общество, дочернее хозяйственное общество",structured_note_en+structured_note_ru,false
 translation_c0b3195bc5724d44,ՓՀՎ ՀՏՎ,,,,false
 translation_3c7afc6ef8cda228,ՓՇԱՏԱՎԱՆ,Pshatavan,Пшатаван,address_transliteration_en+address_transliteration_ru,false
 translation_80878cbbb70f4ab5,ՓՈՔՐ ՄԱՆԹԱՇ,Pokr Mantash,Покр Манташ,address_transliteration_en+address_transliteration_ru,false
 translation_f08cd40621c8d552,ՓՈՔՐ ՄԱՍՐԻԿ,Pokr Masrik,Покр Масрик,address_transliteration_en+address_transliteration_ru,false
+translation_aa5b2ac0e62644b1,Փակ բաժնետիրական ընկերություն,Closed joint-stock company,Закрытое акционерное общество,structured_note_en+structured_note_ru,false
 translation_abe4b3dbee507baf,Փակ բաժնետիրական ընկերություն (ՓԲԸ),,,,false
+translation_7fb2d89e9719b5dd,"Փոփոխություն-1՝ 2019թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2019 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2019 год",structured_title_en+structured_title_ru,false
+translation_be788178acc2c414,"Փոփոխություն-1՝ 2020թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2020 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2020 год",structured_title_en+structured_title_ru,false
+translation_7234e0497e4cac03,"Փոփոխություն-1՝ 2021թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2021 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2021 год",structured_title_en+structured_title_ru,false
+translation_451d83525c6913dc,"Փոփոխություն-1՝ 2022թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2022 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2022 год",structured_title_en+structured_title_ru,false
+translation_e31b54a6309b69ac,"Փոփոխություն-1՝ 2023թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2023 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2023 год",structured_title_en+structured_title_ru,false
+translation_98bd07e20cd5dcec,"Փոփոխություն-1՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_517abd899ad64662,"Փոփոխություն-1՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_d6433f1037e03ccb,"Փոփոխություն-1՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 1 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 1 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_7d364d22124b9168,"Փոփոխություն-2՝ 2019թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2019 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2019 год",structured_title_en+structured_title_ru,false
+translation_c65bd8d2f8c6b8d3,"Փոփոխություն-2՝ 2020թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2020 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2020 год",structured_title_en+structured_title_ru,false
+translation_f5899dbf97f74bbd,"Փոփոխություն-2՝ 2021թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2021 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2021 год",structured_title_en+structured_title_ru,false
+translation_be89d8e4b4d1fe24,"Փոփոխություն-2՝ 2022թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2022 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2022 год",structured_title_en+structured_title_ru,false
+translation_d89ed4f7d7aa3192,"Փոփոխություն-2՝ 2023թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2023 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2023 год",structured_title_en+structured_title_ru,false
+translation_049dbe0860a7a445,"Փոփոխություն-2՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_8fdd0ef0e90c2315,"Փոփոխություն-2՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_7f8ed6b8f2f61e66,"Փոփոխություն-2՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 2 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 2 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_ea2ed899be286810,"Փոփոխություն-3՝ 2019թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2019 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2019 год",structured_title_en+structured_title_ru,false
+translation_3f9a8ea942314b08,"Փոփոխություն-3՝ 2020թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2020 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2020 год",structured_title_en+structured_title_ru,false
+translation_5528e2ca0c258a32,"Փոփոխություն-3՝ 2023թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2023 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2023 год",structured_title_en+structured_title_ru,false
+translation_7b2443f2196c52c7,"Փոփոխություն-3՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_a5e63935a6aebbe5,"Փոփոխություն-3՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_090e3f0c2fe15844,"Փոփոխություն-3՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 3 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 3 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_421b67a1686613a7,"Փոփոխություն-4՝ 2023թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 4 to the 2023 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 4 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2023 год",structured_title_en+structured_title_ru,false
+translation_35c43fdf79537e64,"Փոփոխություն-4՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 4 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 4 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_37cffd9de36adc59,"Փոփոխություն-4՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 4 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 4 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_02ee79a1ad26de63,"Փոփոխություն-4՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 4 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 4 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_3c51deaf9f38e2ac,"Փոփոխություն-5՝ 2023թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 5 to the 2023 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 5 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2023 год",structured_title_en+structured_title_ru,false
+translation_9dc60575d780db13,"Փոփոխություն-5՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 5 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 5 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_d8b5a4124c43e112,"Փոփոխություն-5՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 5 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 5 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_9da07bbce06fca1e,"Փոփոխություն-5՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 5 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 5 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_d5f3ee235e06507a,"Փոփոխություն-6՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 6 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 6 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_3be21e3298681c1b,"Փոփոխություն-6՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 6 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 6 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_3d54129de96b4f75,"Փոփոխություն-6՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 6 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 6 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_e4c55ed368f8e7a8,"Փոփոխություն-7՝ 2024թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 7 to the 2024 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 7 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2024 год",structured_title_en+structured_title_ru,false
+translation_8a96626734a08d9e,"Փոփոխություն-7՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 7 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 7 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_5f0db896a408a5be,"Փոփոխություն-7՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 7 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 7 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_ab05f5e4aaa6182b,"Փոփոխություն-8՝ 2025թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 8 to the 2025 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 8 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2025 год",structured_title_en+structured_title_ru,false
+translation_c81bfb1023b5fea9,"Փոփոխություն-8՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 8 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 8 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_6759f961242b9612,"Փոփոխություն-9՝ 2026թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment 9 to the 2026 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение 9 в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2026 год",structured_title_en+structured_title_ru,false
+translation_795ab2be7a0f4b11,"Փոփոխություն՝ 2018թ. ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment to the 2018 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2018 год",structured_title_en+structured_title_ru,false
+translation_9e81cf126cb48b14,"Փոփոխություն՝ 2019թ. ընթացքում ՀՀ-ում հավատարմագրված դիվանագիտական ներկայացուցչությունների և հյուպատոսական հիմնարկների, դրանց հավասարեցված միջազգային կազմակերպությունների ցանկի",Amendment to the 2019 list of diplomatic missions and consular posts accredited in the Republic of Armenia and of international organizations equated to them,"Изменение в список аккредитованных в Республике Армения дипломатических представительств и консульских учреждений, а также приравненных к ним международных организаций на 2019 год",structured_title_en+structured_title_ru,false
 translation_a2a78b8390dc1bea,Ք ՎԱՅՔ,K Vayk,К Вайк,address_transliteration_en+address_transliteration_ru,false
-translation_b2ac3a9dbccd982c,Ք. Գորիս,K. Goris,К. Горис,address_transliteration_en+address_transliteration_ru,false
-translation_cd353f80cf0a539f,Ք. ԵՐԵՎԱՆ,K. Erevan,К. Ереван,address_transliteration_en+address_transliteration_ru,false
-translation_12253e5301d25b01,Ք. ՄԱՍԻՍ,K. Masis,К. Масис,address_transliteration_en+address_transliteration_ru,false
-translation_f4ea55766c2739c9,Ք. Մասիս,K. Masis,К. Масис,address_transliteration_en+address_transliteration_ru,false
-translation_a701f5bcfd68e790,Ք. Չարենցավան,K. Charentsavan,К. Чаренцаван,address_transliteration_en+address_transliteration_ru,false
-translation_998c0ef10e27bd43,Ք.ԱԲՈՎՅԱՆ,K.Abovyan,К.Абовян,address_transliteration_en+address_transliteration_ru,false
-translation_a8fe55de18940f7c,Ք.ԱՐՏԱՇԱՏ,K.Artashat,К.Арташат,address_transliteration_en+address_transliteration_ru,false
-translation_bc4a1401f5246258,Ք.Աշտարակ,K.Ashtarak,К.Аштарак,address_transliteration_en+address_transliteration_ru,false
-translation_46717d0077f2ae33,Ք.Ապարան,K.Aparan,К.Апаран,address_transliteration_en+address_transliteration_ru,false
-translation_32ed15f10a6c0159,Ք.ԲՅՈՒՐԵՂԱՎԱՆ,K.Byureghavan,К.Бюрегаван,address_transliteration_en+address_transliteration_ru,false
-translation_f350376c7ca720cd,Ք.ԳՅՈՒՄՐԻ,K.Gyumri,К.Гюмри,address_transliteration_en+address_transliteration_ru,false
-translation_71e1c5eb58d6da4f,Ք.ԳՈՐԻՍ,K.Goris,К.Горис,address_transliteration_en+address_transliteration_ru,false
-translation_9b4a6399f0581906,Ք.Գյումրի,K.Gyumri,К.Гюмри,address_transliteration_en+address_transliteration_ru,false
-translation_9c28b32b16559bdf,Ք.Գորիս,K.Goris,К.Горис,address_transliteration_en+address_transliteration_ru,false
-translation_92125c1c8bf74ceb,Ք.Երևան,K.Ereւan,К.Ереւан,address_transliteration_en+address_transliteration_ru,false
-translation_1d7165e6f8081c1d,Ք.ԷՋՄԻԱԾԻՆ,K.Ejmiatsin,К.Эджмиацин,address_transliteration_en+address_transliteration_ru,false
-translation_5578604ab2f29cae,Ք.ԾԱՂԿԱՁՈՐ,K.Tsaghkadzor,К.Цагкадзор,address_transliteration_en+address_transliteration_ru,false
-translation_1af3088408e6ef6b,Ք.ՄԱՍԻՍ,K.Masis,К.Масис,address_transliteration_en+address_transliteration_ru,false
-translation_e78d1200945a2ec2,Ք.ՆՈՎՈՍԻԲԻՐՍԿ,K.Novosibirsk,К.Новосибирск,address_transliteration_en+address_transliteration_ru,false
-translation_67025cd44e935177,Ք.ՍԻՍԻԱՆ,K.Sisian,К.Сисиан,address_transliteration_en+address_transliteration_ru,false
-translation_9761ad7daf278e8c,Ք.ՎԵԴԻ,K.Vedi,К.Веди,address_transliteration_en+address_transliteration_ru,false
-translation_569548cd42a4d918,Ք.ՏԱՇԻՐ,K.Tashir,К.Ташир,address_transliteration_en+address_transliteration_ru,false
+translation_b2ac3a9dbccd982c,Ք. Գորիս,Goris City,Город Горис,address_transliteration_en+address_transliteration_ru,false
+translation_cd353f80cf0a539f,Ք. ԵՐԵՎԱՆ,Yerevan City,Город Ереван,address_transliteration_en+address_transliteration_ru,false
+translation_12253e5301d25b01,Ք. ՄԱՍԻՍ,Masis City,Город Масис,address_transliteration_en+address_transliteration_ru,false
+translation_f4ea55766c2739c9,Ք. Մասիս,Masis City,Город Масис,address_transliteration_en+address_transliteration_ru,false
+translation_a701f5bcfd68e790,Ք. Չարենցավան,Charentsavan City,Город Чаренцаван,address_transliteration_en+address_transliteration_ru,false
+translation_998c0ef10e27bd43,Ք.ԱԲՈՎՅԱՆ,Abovyan City,Город Абовян,address_transliteration_en+address_transliteration_ru,false
+translation_a8fe55de18940f7c,Ք.ԱՐՏԱՇԱՏ,Artashat City,Город Арташат,address_transliteration_en+address_transliteration_ru,false
+translation_bc4a1401f5246258,Ք.Աշտարակ,Ashtarak City,Город Аштарак,address_transliteration_en+address_transliteration_ru,false
+translation_46717d0077f2ae33,Ք.Ապարան,Aparan City,Город Апаран,address_transliteration_en+address_transliteration_ru,false
+translation_32ed15f10a6c0159,Ք.ԲՅՈՒՐԵՂԱՎԱՆ,Byureghavan City,Город Бюрегаван,address_transliteration_en+address_transliteration_ru,false
+translation_f350376c7ca720cd,Ք.ԳՅՈՒՄՐԻ,Gyumri City,Город Гюмри,address_transliteration_en+address_transliteration_ru,false
+translation_71e1c5eb58d6da4f,Ք.ԳՈՐԻՍ,Goris City,Город Горис,address_transliteration_en+address_transliteration_ru,false
+translation_9b4a6399f0581906,Ք.Գյումրի,Gyumri City,Город Гюмри,address_transliteration_en+address_transliteration_ru,false
+translation_9c28b32b16559bdf,Ք.Գորիս,Goris City,Город Горис,address_transliteration_en+address_transliteration_ru,false
+translation_92125c1c8bf74ceb,Ք.Երևան,Yerevan City,Город Ереван,address_transliteration_en+address_transliteration_ru,false
+translation_1d7165e6f8081c1d,Ք.ԷՋՄԻԱԾԻՆ,Ejmiatsin City,Город Эджмиацин,address_transliteration_en+address_transliteration_ru,false
+translation_5578604ab2f29cae,Ք.ԾԱՂԿԱՁՈՐ,Tsaghkadzor City,Город Цагкадзор,address_transliteration_en+address_transliteration_ru,false
+translation_1af3088408e6ef6b,Ք.ՄԱՍԻՍ,Masis City,Город Масис,address_transliteration_en+address_transliteration_ru,false
+translation_e78d1200945a2ec2,Ք.ՆՈՎՈՍԻԲԻՐՍԿ,Novosibirsk City,Город Новосибирск,address_transliteration_en+address_transliteration_ru,false
+translation_67025cd44e935177,Ք.ՍԻՍԻԱՆ,Sisian City,Город Сисиан,address_transliteration_en+address_transliteration_ru,false
+translation_9761ad7daf278e8c,Ք.ՎԵԴԻ,Vedi City,Город Веди,address_transliteration_en+address_transliteration_ru,false
+translation_569548cd42a4d918,Ք.ՏԱՇԻՐ,Tashir City,Город Ташир,address_transliteration_en+address_transliteration_ru,false
 translation_fc0027d1ff5ec91d,ՔԱՂՍԻ,Kaghsi,Кагси,address_transliteration_en+address_transliteration_ru,false
 translation_2f372b561b3f00b0,ՔԱՂՑՐԱՇԵՆ,Kaghtsrashen,Кагцрашен,address_transliteration_en+address_transliteration_ru,false
 translation_7ee22b26cd4ee436,ՔԱՆԱՔԵՌ-ԶԵՅԹՈՒՆ,Kanaker-Zeytun,Канакер-Зейтун,address_transliteration_en+address_transliteration_ru,false
@@ -1857,6 +1970,8 @@ translation_62d9d162070ca6d3,ՕՁՈՒՆ,Odzun,Одзун,address_transliteration
 translation_b675544a5a0a8308,ՕՇԱԿԱՆ,Oshakan,Ошакан,address_transliteration_en+address_transliteration_ru,false
 translation_eed143fda912ca93,Օտար. իրավաբ. անձի մասնաճյուղ,,,,false
 translation_c22f41e3c1a5e835,Օտարերկրյա իրավաբանական անձի մասնաճյուղ,Branch of a foreign legal entity,Филиал иностранного юридического лица,structured_note_en+structured_note_ru,false
+translation_85c2661bdc7af0fc,Օրենքով նախատեսված այլ ձև,Other form provided by law,"Иная форма, предусмотренная законом",structured_note_en+structured_note_ru,false
+translation_cf812c37b4eab4b5,Օրենքով նախատեսված այլ ձևեր (ԱՈԱԿ),Other forms provided by law (other non-commercial organization),"Иные формы, предусмотренные законом (иная некоммерческая организация)",structured_note_en+structured_note_ru,false
 translation_a85c4cfa63832be9,Ֆեռոմոլիբդեն,,,,false
 translation_2a724a6893aada64,Ֆինլանդիա,,,,false
 translation_5d91b83fda051f67,՝,,,,false
@@ -1873,70 +1988,70 @@ translation_c52e7524ca96a325,"բազային տուրքի 10,000-ապատիկ",,
 translation_13d9c5d6c34706aa,բազային տուրքի 10000-ապատիկ,,,,false
 translation_d7ba33f710899144,բազային տուրքի 10000-ապատիկի չափով,,,,false
 translation_40657474e2fb5dbe,բազային տուրքի 50-ապատիկ,,,,false
-translation_fd88ce372fe4eef2,գ. Ախուրյան,G. Akhuryan,Г. Ахурян,address_transliteration_en+address_transliteration_ru,false
-translation_19697fc82452745b,գ. Ակներ,G. Akner,Г. Акнер,address_transliteration_en+address_transliteration_ru,false
-translation_8f9a31d0ab3a2a2e,գ. Աղձք,G. Aghdzk,Г. Агдзк,address_transliteration_en+address_transliteration_ru,false
-translation_c3ace16134b51b50,գ. Ավշար,G. Avshar,Г. Авшар,address_transliteration_en+address_transliteration_ru,false
-translation_dee351e98e9d3ad0,գ. Արագածավան,G. Aragatsavan,Г. Арагацаван,address_transliteration_en+address_transliteration_ru,false
-translation_825058b855ef9921,գ. Արտենի,G. Arteni,Г. Артени,address_transliteration_en+address_transliteration_ru,false
-translation_5c7b1406ffe4a1db,գ. Եղեգնուտ,G. Eghegnut,Г. Егегнут,address_transliteration_en+address_transliteration_ru,false
-translation_bfc8faed000057bb,գ. Զարինջա,G. Zarinja,Г. Заринджа,address_transliteration_en+address_transliteration_ru,false
-translation_291374946a5bf7c9,գ. Լենուղի,G. Lenughi,Г. Ленуги,address_transliteration_en+address_transliteration_ru,false
-translation_4058b98d630b7673,գ. Կաթնաղբյուր,G. Katnaghbyur,Г. Катнагбюр,address_transliteration_en+address_transliteration_ru,false
-translation_1fa232d03e5af926,գ. Հացիկ,G. Hatsik,Г. Хацик,address_transliteration_en+address_transliteration_ru,false
-translation_c769b7d4ee4e2658,գ. Հնաբերդ,G. Hnaberd,Г. Хнаберд,address_transliteration_en+address_transliteration_ru,false
-translation_fc4278fc282242a2,գ. Մխչյան,G. Mkhchyan,Г. Мхчян,address_transliteration_en+address_transliteration_ru,false
-translation_6da39ae4eb17b83b,գ. Մրգաշատ,G. Mrgashat,Г. Мргашат,address_transliteration_en+address_transliteration_ru,false
-translation_db11c925c99f1f84,գ. Նոր Գեղի,G. Nor Geghi,Г. Нор Геги,address_transliteration_en+address_transliteration_ru,false
-translation_5d3242e914a189bc,գ. Նոր-Գեղի,G. Nor-Geghi,Г. Нор-Геги,address_transliteration_en+address_transliteration_ru,false
-translation_61fc92c7d8b11ca2,գ. Շաքի,G. Shaki,Г. Шаки,address_transliteration_en+address_transliteration_ru,false
-translation_f0e6db52e73ac5dd,գ. Ոստան,G. Ostan,Г. Остан,address_transliteration_en+address_transliteration_ru,false
-translation_69771414fae621e5,գ. Ջրվեժ,G. Jrvezh,Г. Джрвеж,address_transliteration_en+address_transliteration_ru,false
-translation_77b5926795d10789,գ. Վ. Արտաշատ,G. V. Artashat,Г. В. Арташат,address_transliteration_en+address_transliteration_ru,false
-translation_9eca30d41c58d54e,գ. Վերիշեն,G. Verishen,Г. Веришен,address_transliteration_en+address_transliteration_ru,false
-translation_359bdb4d90cad620,գ. Քարակերտ,G. Karakert,Г. Каракерт,address_transliteration_en+address_transliteration_ru,false
-translation_8d31a0f9b1cdae04,գ.Աղին,G.Aghin,Г.Агин,address_transliteration_en+address_transliteration_ru,false
-translation_95c1ad7f1336d5d9,գ.Այնթապ,G.Ayntap,Г.Айнтап,address_transliteration_en+address_transliteration_ru,false
-translation_5ebab53227bc18ec,գ.Առինջ,G.Arinj,Г.Ариндж,address_transliteration_en+address_transliteration_ru,false
-translation_ef81dda2d50230b3,գ.Ավշար,G.Avshar,Г.Авшар,address_transliteration_en+address_transliteration_ru,false
-translation_e4ba5eada513739b,գ.Արագած,G.Aragats,Г.Арагац,address_transliteration_en+address_transliteration_ru,false
-translation_c667a2076749850c,գ.Արագածավան,G.Aragatsavan,Г.Арагацаван,address_transliteration_en+address_transliteration_ru,false
-translation_ad89cf2297569afc,գ.Արագածոտն,G.Aragatsotn,Г.Арагацотн,address_transliteration_en+address_transliteration_ru,false
-translation_6f568bf644ab6438,գ.Արալեզ,G.Aralez,Г.Аралез,address_transliteration_en+address_transliteration_ru,false
-translation_d83d9a53552b1b5e,գ.Արարատ,G.Ararat,Г.Арарат,address_transliteration_en+address_transliteration_ru,false
-translation_93faca5fd89a11f8,գ.Արգավանդ,G.Argavand,Г.Аргаванд,address_transliteration_en+address_transliteration_ru,false
-translation_e2627b43d1173c8a,գ.Արզնի,G.Arzni,Г.Арзни,address_transliteration_en+address_transliteration_ru,false
-translation_f22e8daca6a3a3cf,գ.Բազում,G.Bazum,Г.Базум,address_transliteration_en+address_transliteration_ru,false
-translation_285210ed46020c7d,գ.Բալահովիտ,G.Balahovit,Г.Балаховит,address_transliteration_en+address_transliteration_ru,false
-translation_755ce2b52b1bf6b5,գ.Գեղանիստ,G.Geghanist,Г.Геганист,address_transliteration_en+address_transliteration_ru,false
-translation_1332c37d9789b7ec,գ.Գեղհովիտ,G.Geghhovit,Г.Гегховит,address_transliteration_en+address_transliteration_ru,false
-translation_6b384645b7f1abdf,գ.Գողթ,G.Goght,Г.Гогт,address_transliteration_en+address_transliteration_ru,false
-translation_d9716454d249553d,գ.Գոռավան,G.Goravan,Г.Гораван,address_transliteration_en+address_transliteration_ru,false
-translation_08bca103f9225f5b,գ.Դարակերտ,G.Darakert,Г.Даракерт,address_transliteration_en+address_transliteration_ru,false
-translation_1ea654833b5c027c,գ.Զոլաքար,G.Zolakar,Г.Золакар,address_transliteration_en+address_transliteration_ru,false
-translation_7a6200dd9b84af4a,գ.Իծաքար,G.Itsakar,Г.Ицакар,address_transliteration_en+address_transliteration_ru,false
-translation_6ef1b187b3ad7cbb,գ.Լեռնահովիտ,G.Lernahovit,Г.Лернаховит,address_transliteration_en+address_transliteration_ru,false
-translation_aeb8c7354bda7bff,գ.Լճաշեն,G.Lchashen,Г.Лчашен,address_transliteration_en+address_transliteration_ru,false
-translation_d89d97186b6e43f1,գ.Լուկաշին,G.Lukashin,Г.Лукашин,address_transliteration_en+address_transliteration_ru,false
-translation_6ef3f71c719329c4,գ.Խնձորեսկ,G.Khndzoresk,Г.Хндзореск,address_transliteration_en+address_transliteration_ru,false
-translation_f3d31d7097ecda64,գ.Կարբի,G.Karbi,Г.Карби,address_transliteration_en+address_transliteration_ru,false
-translation_fddf250fa4df7993,գ.Հաղթանակ,G.Haghtanak,Г.Хагтанак,address_transliteration_en+address_transliteration_ru,false
-translation_065778f960babfe1,գ.Հացավան,G.Hatsavan,Г.Хацаван,address_transliteration_en+address_transliteration_ru,false
-translation_5978e14257550495,գ.Հովտաշատ,G.Hovtashat,Г.Ховташат,address_transliteration_en+address_transliteration_ru,false
-translation_601eac22d2ced8b7,գ.Մխչյան,G.Mkhchyan,Г.Мхчян,address_transliteration_en+address_transliteration_ru,false
-translation_1078de81f478fcad,գ.Նավուր,G.Navur,Г.Навур,address_transliteration_en+address_transliteration_ru,false
-translation_b51d14e983c4e1a2,գ.Նոր Խարբերդ,G.Nor Kharberd,Г.Нор Харберд,address_transliteration_en+address_transliteration_ru,false
-translation_683ce2d7eeed0b97,գ.Նորակերտ,G.Norakert,Г.Норакерт,address_transliteration_en+address_transliteration_ru,false
-translation_bc2caafdb875a3f0,գ.Նորապատ,G.Norapat,Г.Норапат,address_transliteration_en+address_transliteration_ru,false
-translation_250063608aab1926,գ.Շաքի,G.Shaki,Г.Шаки,address_transliteration_en+address_transliteration_ru,false
-translation_c486c8ab0e0b7a32,գ.Ոստան,G.Ostan,Г.Остан,address_transliteration_en+address_transliteration_ru,false
-translation_3f7da679e9e863e5,գ.Պտղնի,G.Ptghni,Г.Птгни,address_transliteration_en+address_transliteration_ru,false
-translation_5161e795df4a669a,գ.Ջրվեժ,G.Jrvezh,Г.Джрвеж,address_transliteration_en+address_transliteration_ru,false
-translation_8d70fc43706b063f,գ.Վերին Գետաշեն,G.Verin Getashen,Г.Верин Геташен,address_transliteration_en+address_transliteration_ru,false
-translation_879835a793477cb4,գ.Վերին Պտղնի,G.Verin Ptghni,Г.Верин Птгни,address_transliteration_en+address_transliteration_ru,false
-translation_f06b7dd8fc444378,գ.Փարպի,G.Parpi,Г.Парпи,address_transliteration_en+address_transliteration_ru,false
-translation_94fb4381884a330e,գ.Քարաշեն,G.Karashen,Г.Карашен,address_transliteration_en+address_transliteration_ru,false
-translation_37a16372b887f830,գ.Օշական,G.Oshakan,Г.Ошакан,address_transliteration_en+address_transliteration_ru,false
+translation_fd88ce372fe4eef2,գ. Ախուրյան,Akhuryan Village,Село Ахурян,address_transliteration_en+address_transliteration_ru,false
+translation_19697fc82452745b,գ. Ակներ,Akner Village,Село Акнер,address_transliteration_en+address_transliteration_ru,false
+translation_8f9a31d0ab3a2a2e,գ. Աղձք,Aghdzk Village,Село Агдзк,address_transliteration_en+address_transliteration_ru,false
+translation_c3ace16134b51b50,գ. Ավշար,Avshar Village,Село Авшар,address_transliteration_en+address_transliteration_ru,false
+translation_dee351e98e9d3ad0,գ. Արագածավան,Aragatsavan Village,Село Арагацаван,address_transliteration_en+address_transliteration_ru,false
+translation_825058b855ef9921,գ. Արտենի,Arteni Village,Село Артени,address_transliteration_en+address_transliteration_ru,false
+translation_5c7b1406ffe4a1db,գ. Եղեգնուտ,Eghegnut Village,Село Егегнут,address_transliteration_en+address_transliteration_ru,false
+translation_bfc8faed000057bb,գ. Զարինջա,Zarinja Village,Село Заринджа,address_transliteration_en+address_transliteration_ru,false
+translation_291374946a5bf7c9,գ. Լենուղի,Lenughi Village,Село Ленуги,address_transliteration_en+address_transliteration_ru,false
+translation_4058b98d630b7673,գ. Կաթնաղբյուր,Katnaghbyur Village,Село Катнагбюр,address_transliteration_en+address_transliteration_ru,false
+translation_1fa232d03e5af926,գ. Հացիկ,Hatsik Village,Село Хацик,address_transliteration_en+address_transliteration_ru,false
+translation_c769b7d4ee4e2658,գ. Հնաբերդ,Hnaberd Village,Село Хнаберд,address_transliteration_en+address_transliteration_ru,false
+translation_fc4278fc282242a2,գ. Մխչյան,Mkhchyan Village,Село Мхчян,address_transliteration_en+address_transliteration_ru,false
+translation_6da39ae4eb17b83b,գ. Մրգաշատ,Mrgashat Village,Село Мргашат,address_transliteration_en+address_transliteration_ru,false
+translation_db11c925c99f1f84,գ. Նոր Գեղի,Nor Geghi Village,Село Нор Геги,address_transliteration_en+address_transliteration_ru,false
+translation_5d3242e914a189bc,գ. Նոր-Գեղի,Nor-Geghi Village,Село Нор-Геги,address_transliteration_en+address_transliteration_ru,false
+translation_61fc92c7d8b11ca2,գ. Շաքի,Shaki Village,Село Шаки,address_transliteration_en+address_transliteration_ru,false
+translation_f0e6db52e73ac5dd,գ. Ոստան,Ostan Village,Село Остан,address_transliteration_en+address_transliteration_ru,false
+translation_69771414fae621e5,գ. Ջրվեժ,Jrvezh Village,Село Джрвеж,address_transliteration_en+address_transliteration_ru,false
+translation_77b5926795d10789,գ. Վ. Արտաշատ,V. Artashat Village,Село В. Арташат,address_transliteration_en+address_transliteration_ru,false
+translation_9eca30d41c58d54e,գ. Վերիշեն,Verishen Village,Село Веришен,address_transliteration_en+address_transliteration_ru,false
+translation_359bdb4d90cad620,գ. Քարակերտ,Karakert Village,Село Каракерт,address_transliteration_en+address_transliteration_ru,false
+translation_8d31a0f9b1cdae04,գ.Աղին,Aghin Village,Село Агин,address_transliteration_en+address_transliteration_ru,false
+translation_95c1ad7f1336d5d9,գ.Այնթապ,Ayntap Village,Село Айнтап,address_transliteration_en+address_transliteration_ru,false
+translation_5ebab53227bc18ec,գ.Առինջ,Arinj Village,Село Ариндж,address_transliteration_en+address_transliteration_ru,false
+translation_ef81dda2d50230b3,գ.Ավշար,Avshar Village,Село Авшар,address_transliteration_en+address_transliteration_ru,false
+translation_e4ba5eada513739b,գ.Արագած,Aragats Village,Село Арагац,address_transliteration_en+address_transliteration_ru,false
+translation_c667a2076749850c,գ.Արագածավան,Aragatsavan Village,Село Арагацаван,address_transliteration_en+address_transliteration_ru,false
+translation_ad89cf2297569afc,գ.Արագածոտն,Aragatsotn Village,Село Арагацотн,address_transliteration_en+address_transliteration_ru,false
+translation_6f568bf644ab6438,գ.Արալեզ,Aralez Village,Село Аралез,address_transliteration_en+address_transliteration_ru,false
+translation_d83d9a53552b1b5e,գ.Արարատ,Ararat Village,Село Арарат,address_transliteration_en+address_transliteration_ru,false
+translation_93faca5fd89a11f8,գ.Արգավանդ,Argavand Village,Село Аргаванд,address_transliteration_en+address_transliteration_ru,false
+translation_e2627b43d1173c8a,գ.Արզնի,Arzni Village,Село Арзни,address_transliteration_en+address_transliteration_ru,false
+translation_f22e8daca6a3a3cf,գ.Բազում,Bazum Village,Село Базум,address_transliteration_en+address_transliteration_ru,false
+translation_285210ed46020c7d,գ.Բալահովիտ,Balahovit Village,Село Балаховит,address_transliteration_en+address_transliteration_ru,false
+translation_755ce2b52b1bf6b5,գ.Գեղանիստ,Geghanist Village,Село Геганист,address_transliteration_en+address_transliteration_ru,false
+translation_1332c37d9789b7ec,գ.Գեղհովիտ,Geghhovit Village,Село Гегховит,address_transliteration_en+address_transliteration_ru,false
+translation_6b384645b7f1abdf,գ.Գողթ,Goght Village,Село Гогт,address_transliteration_en+address_transliteration_ru,false
+translation_d9716454d249553d,գ.Գոռավան,Goravan Village,Село Гораван,address_transliteration_en+address_transliteration_ru,false
+translation_08bca103f9225f5b,գ.Դարակերտ,Darakert Village,Село Даракерт,address_transliteration_en+address_transliteration_ru,false
+translation_1ea654833b5c027c,գ.Զոլաքար,Zolakar Village,Село Золакар,address_transliteration_en+address_transliteration_ru,false
+translation_7a6200dd9b84af4a,գ.Իծաքար,Itsakar Village,Село Ицакар,address_transliteration_en+address_transliteration_ru,false
+translation_6ef1b187b3ad7cbb,գ.Լեռնահովիտ,Lernahovit Village,Село Лернаховит,address_transliteration_en+address_transliteration_ru,false
+translation_aeb8c7354bda7bff,գ.Լճաշեն,Lchashen Village,Село Лчашен,address_transliteration_en+address_transliteration_ru,false
+translation_d89d97186b6e43f1,գ.Լուկաշին,Lukashin Village,Село Лукашин,address_transliteration_en+address_transliteration_ru,false
+translation_6ef3f71c719329c4,գ.Խնձորեսկ,Khndzoresk Village,Село Хндзореск,address_transliteration_en+address_transliteration_ru,false
+translation_f3d31d7097ecda64,գ.Կարբի,Karbi Village,Село Карби,address_transliteration_en+address_transliteration_ru,false
+translation_fddf250fa4df7993,գ.Հաղթանակ,Haghtanak Village,Село Хагтанак,address_transliteration_en+address_transliteration_ru,false
+translation_065778f960babfe1,գ.Հացավան,Hatsavan Village,Село Хацаван,address_transliteration_en+address_transliteration_ru,false
+translation_5978e14257550495,գ.Հովտաշատ,Hovtashat Village,Село Ховташат,address_transliteration_en+address_transliteration_ru,false
+translation_601eac22d2ced8b7,գ.Մխչյան,Mkhchyan Village,Село Мхчян,address_transliteration_en+address_transliteration_ru,false
+translation_1078de81f478fcad,գ.Նավուր,Navur Village,Село Навур,address_transliteration_en+address_transliteration_ru,false
+translation_b51d14e983c4e1a2,գ.Նոր Խարբերդ,Nor Kharberd Village,Село Нор Харберд,address_transliteration_en+address_transliteration_ru,false
+translation_683ce2d7eeed0b97,գ.Նորակերտ,Norakert Village,Село Норакерт,address_transliteration_en+address_transliteration_ru,false
+translation_bc2caafdb875a3f0,գ.Նորապատ,Norapat Village,Село Норапат,address_transliteration_en+address_transliteration_ru,false
+translation_250063608aab1926,գ.Շաքի,Shaki Village,Село Шаки,address_transliteration_en+address_transliteration_ru,false
+translation_c486c8ab0e0b7a32,գ.Ոստան,Ostan Village,Село Остан,address_transliteration_en+address_transliteration_ru,false
+translation_3f7da679e9e863e5,գ.Պտղնի,Ptghni Village,Село Птгни,address_transliteration_en+address_transliteration_ru,false
+translation_5161e795df4a669a,գ.Ջրվեժ,Jrvezh Village,Село Джрвеж,address_transliteration_en+address_transliteration_ru,false
+translation_8d70fc43706b063f,գ.Վերին Գետաշեն,Verin Getashen Village,Село Верин Геташен,address_transliteration_en+address_transliteration_ru,false
+translation_879835a793477cb4,գ.Վերին Պտղնի,Verin Ptghni Village,Село Верин Птгни,address_transliteration_en+address_transliteration_ru,false
+translation_f06b7dd8fc444378,գ.Փարպի,Parpi Village,Село Парпи,address_transliteration_en+address_transliteration_ru,false
+translation_94fb4381884a330e,գ.Քարաշեն,Karashen Village,Село Карашен,address_transliteration_en+address_transliteration_ru,false
+translation_37a16372b887f830,գ.Օշական,Oshakan Village,Село Ошакан,address_transliteration_en+address_transliteration_ru,false
 translation_8b50f57cf82a8458,գյուղ,Village,Село,address_transliteration_en+address_transliteration_ru,false
 translation_477eb0078a8a70b6,գյուղ Աղվանի,Village Aghvani,Село Агвани,address_transliteration_en+address_transliteration_ru,false
 translation_574368f9a91dd379,գյուղ Առինջ,Village Arinj,Село Ариндж,address_transliteration_en+address_transliteration_ru,false
@@ -1946,7 +2061,7 @@ translation_200d38a507b397d8,գյուղ Մերձավան,Village Merdzavan,Се�
 translation_a6486b376ef68625,գր,,,,false
 translation_1d50e8810e99d071,դադարեցվել է ՀՀ ՏԿԵ նախարարի 31.07.2020թ. N 1033-Ա հրամանի համաձայն,Terminated in accordance with Order No. 1033-A of the RA Minister of Territorial Administration and Infrastructure dated 31.07.2020,Прекращено в соответствии с приказом Министра территориального управления и инфраструктуры РА № 1033-А от 31.07.2020,structured_note_en+structured_note_ru,false
 translation_89d0a08df8eee0c9,եկամտային հարկը,,,,false
-translation_64982a10c24d8715,երևան,Ereւan,Ереւан,address_transliteration_en+address_transliteration_ru,false
+translation_64982a10c24d8715,երևան,Yerevan,Ереван,address_transliteration_en+address_transliteration_ru,false
 translation_1266afb2e8dd1586,էլեկտրոնային եղանակով հաշվետվություններ ներկայացնողների կողմից վճարված հարկեր /մլն.դրամ/,Taxes paid by electronic report filers (million AMD),"Налоги, уплаченные подающими отчётность в электронной форме (млн драмов)",structured_note_en+structured_note_ru,false
 translation_c9bf5a1b81f34a43,էլեկտրոնային եղանակով հաշվետվություններ ներկայացնողների քանակ,Number of electronic report filers,Количество подающих отчётность в электронной форме,structured_note_en+structured_note_ru,false
 translation_47783f9b0d0ad82f,ընդամենը,,,,false
@@ -1954,6 +2069,7 @@ translation_82c5ef406ee789c3,լիցենզիա,,,,false
 translation_4a375d481a0b7bfa,խախտում կա,,,,false
 translation_5a4245e7729a6c02,խախտում չի հայտնաբերվել,,,,false
 translation_ce5cf4a17b331baf,խախտում չկա,,,,false
+translation_e47edf11964a3c4b,կազմ.իրավ.ձևը չհամապ.,Non-conforming organizational-legal form,Несоответствующая организационно-правовая форма,structured_note_en+structured_note_ru,false
 translation_7ae0503fa95069b5,կգ,,,,false
 translation_86cb7a412fa65504,հազ.դրամ,,,,false
 translation_060d62822fb5a6ea,հայտնաբերվել է խախտում,,,,false
@@ -1967,32 +2083,32 @@ translation_c0faae01c022ecc9,որից,,,,false
 translation_cff95d15914b4441,որից`,,,,false
 translation_64d2fc5d860dee1b,պետական բյուջեի եկամուտներ հարկային մարմնի մասով,State budget revenue administered by the tax authority,Доходы государственного бюджета по налоговому органу,structured_note_en+structured_note_ru,false
 translation_6bfa53b0e1e986f3,պետական բյուջեի եկամուտներ մաքսային մարմնի մասով,State budget revenue administered by the customs authority,Доходы государственного бюджета по таможенному органу,structured_note_en+structured_note_ru,false
-translation_90e6b80706a76918,ք. Արմավիր,K. Armavir,К. Армавир,address_transliteration_en+address_transliteration_ru,false
-translation_c65c07c4940a00e9,ք. Արտաշատ,K. Artashat,К. Арташат,address_transliteration_en+address_transliteration_ru,false
-translation_043b1e3a3baf83e1,ք. Գյումրի,K. Gyumri,К. Гюмри,address_transliteration_en+address_transliteration_ru,false
-translation_93ceb2fec9008f92,ք. Գորիս,K. Goris,К. Горис,address_transliteration_en+address_transliteration_ru,false
-translation_87af7c480455254e,ք. Դիլիջան,K. Dilijan,К. Дилиджан,address_transliteration_en+address_transliteration_ru,false
-translation_8dcf3469a2cd3302,ք. Եղվարդ,K. Eghvard,К. Егвард,address_transliteration_en+address_transliteration_ru,false
-translation_90ba58b5bc13a6b3,ք. Երևան,K. Ereւan,К. Ереւан,address_transliteration_en+address_transliteration_ru,false
-translation_6de44db8ba755192,"ք. Երևան,",K. Ereւan,К. Ереւан,address_transliteration_en+address_transliteration_ru,false
-translation_4c0360f1617c8e02,ք. Էջմիածին,K. Ejmiatsin,К. Эджмиацин,address_transliteration_en+address_transliteration_ru,false
-translation_6c6d2d0c4977fe89,ք. Թալին,K. Talin,К. Талин,address_transliteration_en+address_transliteration_ru,false
-translation_6b3a4e5b432d1771,ք. Իջևան,K. Ijeւan,К. Иджеւан,address_transliteration_en+address_transliteration_ru,false
-translation_8992da9983e51dea,ք. Ծաղկաձոր,K. Tsaghkadzor,К. Цагкадзор,address_transliteration_en+address_transliteration_ru,false
-translation_0643fbc0c47cb7d8,ք. Նոր-Գեղի,K. Nor-Geghi,К. Нор-Геги,address_transliteration_en+address_transliteration_ru,false
-translation_11313a3edfc3715f,ք. Չարենցավան,K. Charentsavan,К. Чаренцаван,address_transliteration_en+address_transliteration_ru,false
-translation_13e870838b5c6586,ք. Վաղարշապատ,K. Vagharshapat,К. Вагаршапат,address_transliteration_en+address_transliteration_ru,false
-translation_9becad6b1f653cbe,ք. Վեդի,K. Vedi,К. Веди,address_transliteration_en+address_transliteration_ru,false
-translation_b748a37e30143ac7,ք. Տաշիր,K. Tashir,К. Ташир,address_transliteration_en+address_transliteration_ru,false
-translation_ff4df1706794bc26,ք.Աբովյան,K.Abovyan,К.Абовян,address_transliteration_en+address_transliteration_ru,false
-translation_9100adb12d689a13,ք.Աշտարակ,K.Ashtarak,К.Аштарак,address_transliteration_en+address_transliteration_ru,false
-translation_e27d56e6498dacb6,ք.Արարատ,K.Ararat,К.Арарат,address_transliteration_en+address_transliteration_ru,false
-translation_7766ba9062210ee6,ք.Բյուրեղավան,K.Byureghavan,К.Бюрегаван,address_transliteration_en+address_transliteration_ru,false
-translation_149ec3aa0c467b21,ք.Գյումրի,K.Gyumri,К.Гюмри,address_transliteration_en+address_transliteration_ru,false
-translation_ff12f6a800bced74,ք.Եղվարդ,K.Eghvard,К.Егвард,address_transliteration_en+address_transliteration_ru,false
-translation_b0b615e8781d823e,ք.Հրազդան,K.Hrazdan,К.Храздан,address_transliteration_en+address_transliteration_ru,false
-translation_13f792a2bef5dee7,ք.Մասիս,K.Masis,К.Масис,address_transliteration_en+address_transliteration_ru,false
-translation_9d44d356d121b0f5,ք.Չարենցավան,K.Charentsavan,К.Чаренцаван,address_transliteration_en+address_transliteration_ru,false
-translation_f00ff784266d0024,"ք.Սեվան, Գագարին","K.Sevan, Gagarin","К.Севан, Гагарин",address_transliteration_en+address_transliteration_ru,false
-translation_962e95829d015ea3,ք.Սեւան,K.Seւan,К.Сеւан,address_transliteration_en+address_transliteration_ru,false
-translation_e20a1065980b42cf,ք.Վանաձոր,K.Vanadzor,К.Ванадзор,address_transliteration_en+address_transliteration_ru,false
+translation_90e6b80706a76918,ք. Արմավիր,Armavir City,Город Армавир,address_transliteration_en+address_transliteration_ru,false
+translation_c65c07c4940a00e9,ք. Արտաշատ,Artashat City,Город Арташат,address_transliteration_en+address_transliteration_ru,false
+translation_043b1e3a3baf83e1,ք. Գյումրի,Gyumri City,Город Гюмри,address_transliteration_en+address_transliteration_ru,false
+translation_93ceb2fec9008f92,ք. Գորիս,Goris City,Город Горис,address_transliteration_en+address_transliteration_ru,false
+translation_87af7c480455254e,ք. Դիլիջան,Dilijan City,Город Дилижан,address_transliteration_en+address_transliteration_ru,false
+translation_8dcf3469a2cd3302,ք. Եղվարդ,Yeghvard City,Город Егвард,address_transliteration_en+address_transliteration_ru,false
+translation_90ba58b5bc13a6b3,ք. Երևան,Yerevan City,Город Ереван,address_transliteration_en+address_transliteration_ru,false
+translation_6de44db8ba755192,"ք. Երևան,",Yerevan City,Город Ереван,address_transliteration_en+address_transliteration_ru,false
+translation_4c0360f1617c8e02,ք. Էջմիածին,Ejmiatsin City,Город Эджмиацин,address_transliteration_en+address_transliteration_ru,false
+translation_6c6d2d0c4977fe89,ք. Թալին,Talin City,Город Талин,address_transliteration_en+address_transliteration_ru,false
+translation_6b3a4e5b432d1771,ք. Իջևան,Ijevan City,Город Иджеван,address_transliteration_en+address_transliteration_ru,false
+translation_8992da9983e51dea,ք. Ծաղկաձոր,Tsaghkadzor City,Город Цагкадзор,address_transliteration_en+address_transliteration_ru,false
+translation_0643fbc0c47cb7d8,ք. Նոր-Գեղի,Nor-Geghi City,Город Нор-Геги,address_transliteration_en+address_transliteration_ru,false
+translation_11313a3edfc3715f,ք. Չարենցավան,Charentsavan City,Город Чаренцаван,address_transliteration_en+address_transliteration_ru,false
+translation_13e870838b5c6586,ք. Վաղարշապատ,Vagharshapat City,Город Вагаршапат,address_transliteration_en+address_transliteration_ru,false
+translation_9becad6b1f653cbe,ք. Վեդի,Vedi City,Город Веди,address_transliteration_en+address_transliteration_ru,false
+translation_b748a37e30143ac7,ք. Տաշիր,Tashir City,Город Ташир,address_transliteration_en+address_transliteration_ru,false
+translation_ff4df1706794bc26,ք.Աբովյան,Abovyan City,Город Абовян,address_transliteration_en+address_transliteration_ru,false
+translation_9100adb12d689a13,ք.Աշտարակ,Ashtarak City,Город Аштарак,address_transliteration_en+address_transliteration_ru,false
+translation_e27d56e6498dacb6,ք.Արարատ,Ararat City,Город Арарат,address_transliteration_en+address_transliteration_ru,false
+translation_7766ba9062210ee6,ք.Բյուրեղավան,Byureghavan City,Город Бюрегаван,address_transliteration_en+address_transliteration_ru,false
+translation_149ec3aa0c467b21,ք.Գյումրի,Gyumri City,Город Гюмри,address_transliteration_en+address_transliteration_ru,false
+translation_ff12f6a800bced74,ք.Եղվարդ,Yeghvard City,Город Егвард,address_transliteration_en+address_transliteration_ru,false
+translation_b0b615e8781d823e,ք.Հրազդան,Hrazdan City,Город Раздан,address_transliteration_en+address_transliteration_ru,false
+translation_13f792a2bef5dee7,ք.Մասիս,Masis City,Город Масис,address_transliteration_en+address_transliteration_ru,false
+translation_9d44d356d121b0f5,ք.Չարենցավան,Charentsavan City,Город Чаренцаван,address_transliteration_en+address_transliteration_ru,false
+translation_f00ff784266d0024,"ք.Սեվան, Գագարին","Sevan City, Gagarin","Город Севан, Гагарин",address_transliteration_en+address_transliteration_ru,false
+translation_962e95829d015ea3,ք.Սեւան,Sevan City,Город Севан,address_transliteration_en+address_transliteration_ru,false
+translation_e20a1065980b42cf,ք.Վանաձոր,Vanadzor City,Город Ванадзор,address_transliteration_en+address_transliteration_ru,false

@@ -12,6 +12,9 @@ from .common import (
     location,
 )
 
+# Extra descriptive columns that only some workbooks publish, located by their header text.
+ATTRIBUTE_HEADERS = {"Կարգավիճակ": "taxpayer_status_hy", "Կազմակերպաիրավական տեսակ": "legal_form_hy"}
+
 
 def parse_list_sheet(file: dict, sheet: dict, rows) -> ParseResult:
     family = file["family"]
@@ -22,6 +25,11 @@ def parse_list_sheet(file: dict, sheet: dict, rows) -> ParseResult:
     location_col = None if register else 4
     excluded = set()
     data_rows = []
+    attribute_cols = {
+        col: ATTRIBUTE_HEADERS[label]
+        for values in rows.values() for col, value in values.items()
+        if isinstance(value, str) and (label := clean_text(value)) in ATTRIBUTE_HEADERS
+    }
     for row_num, values in sorted(rows.items()):
         tin = clean_tin(values.get(tin_col))
         rank_no = as_int(values.get(1))
@@ -43,6 +51,10 @@ def parse_list_sheet(file: dict, sheet: dict, rows) -> ParseResult:
             "location_id": location(result, values.get(location_col)) if location_col else None,
             "tax_office_hy": clean_text(values.get(4)) if register else None,
         }
+        for col, key in attribute_cols.items():
+            if isinstance(values.get(col), str):
+                record[key] = clean_text(values[col])
+                excluded.add((row_num, col))
         result.entries.append(record)
         data_rows.append(row_num)
         consume(result, rows, row_num, 1)

@@ -9,9 +9,9 @@ log = logging.getLogger(__name__)
 
 
 class Client:
-    def __init__(self, delay: float = config.HTTP_DELAY):
+    def __init__(self, delay: float = config.HTTP_DELAY, user_agent: str = config.USER_AGENT):
         self.session = requests.Session()
-        self.session.headers["User-Agent"] = config.USER_AGENT
+        self.session.headers["User-Agent"] = user_agent
         self.delay = delay
         self._last = 0.0
 

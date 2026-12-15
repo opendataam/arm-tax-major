@@ -31,10 +31,12 @@ def read_csv(path) -> dict[str, dict]:
 def translation_map() -> dict[str, dict]:
     records = read_csv(LABELS_PATH)
     for source_text, override in read_csv(OVERRIDES_PATH).items():
+        # An override has priority, but it counts as reviewed only when a person has said so in its own row.
+        reviewed = (override.get("reviewed") or "").strip().casefold() in ("1", "true", "yes")
         records[source_text] = {
             "text_id": stable_id("translation", source_text), "hy": source_text,
             "en": override.get("en"), "ru": override.get("ru"),
-            "method": "manual_override", "reviewed": "true",
+            "method": "manual_override", "reviewed": "true" if reviewed else "false",
         }
     return records
 
@@ -68,7 +70,8 @@ def required_texts(db_path=None) -> list[str]:
         "SELECT title_hy FROM meta_section",
         "SELECT s.title_hy FROM meta_sheet s JOIN meta_file f USING (file_id) WHERE f.family <> 'mining_payments'",
         "SELECT name_hy FROM dim_location",
-        "SELECT tax_office_hy FROM list_entry",
+        "SELECT tax_office_hy FROM list_entry UNION ALL SELECT taxpayer_status_hy FROM list_entry UNION ALL SELECT legal_form_hy FROM list_entry",
+        "SELECT legal_form_hy FROM registry_entry",
         "SELECT product_hy FROM mining_export UNION ALL SELECT unit_hy FROM mining_export UNION ALL SELECT notes_hy FROM mining_export",
         "SELECT country_hy FROM mining_export_country",
         "SELECT tax_name_hy FROM mining_tax_payment UNION ALL SELECT notes_hy FROM mining_tax_payment",

@@ -1,5 +1,5 @@
 from ..utils import clean_text
-from .common import ParseResult, as_int, clean_tin, collect_notes, consume, excel_date, is_number
+from .common import ParseResult, as_int, clean_code, clean_tin, collect_notes, consume, excel_date, is_number
 
 
 def parse_inspection_sheet(file: dict, sheet: dict, rows) -> ParseResult:
@@ -43,7 +43,7 @@ def parse_inspection_sheet(file: dict, sheet: dict, rows) -> ParseResult:
                 "reference_year": file["reference_year"], "event_type_hy": sheet["name"], "rank_no": rank_no,
                 "taxpayer_tin": tin, "taxpayer_name_hy": name,
                 "legal_form_hy": clean_text(values.get(4)),
-                "event_date": excel_date(values.get(5)), "event_date_raw": clean_text(values.get(5)),
+                "event_date": excel_date(values.get(5)), "event_date_raw": clean_code(values.get(5)),
                 "result_amount": float(values[6]) if is_number(values.get(6)) else None,
                 "tax_regime_hy": clean_text(values.get(7)),
             })

@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      # The DuckDB snapshot is a Git LFS object. CI does not download it: the database is rebuilt
+      # from the versioned raw files, which also proves that the snapshot is reproducible.
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: python -m pip install -e '.[dev]'
+      - name: Lint
+        run: make lint
+      - name: Rebuild the database offline
+        run: make build
+      - name: Unit tests and database checks
+        run: make test
+      - name: Quality checks
+        run: make qc

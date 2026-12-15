@@ -16,8 +16,20 @@ FAMILY_NAMES = {
     "mining_payments": ("Ընդերքօգտագործողների վճարումներ", "Payments by subsoil users", "Платежи недропользователей", "Annual taxpayer worksheets covering taxes, payments and state duties."),
     "inspections": ("Թեմատիկ ստուգումներ և ուսումնասիրություններ", "Thematic inspections and studies", "Тематические проверки и исследования", "Legacy quarterly summary and taxpayer-level inspection results."),
     "electronic_reporting": ("Էլեկտրոնային հաշվետվություն", "Electronic reporting", "Электронная отчётность", "One quarterly statistical note on electronic filing and taxes paid."),
+    "microenterprise": ("Միկրոձեռնարկատիրության սուբյեկտ համարվելու հայտարարություն ներկայացրած հարկ վճարողներ", "Taxpayers that filed a microenterprise declaration", "Налогоплательщики, подавшие заявление о статусе субъекта микропредпринимательства", "Annual attachment lists of taxpayers that declared microenterprise status, with the start and end of the status."),
+    "deregistration": ("Հաշվառումից հանման ենթակա հարկ վճարողներ", "Taxpayers subject to deregistration", "Налогоплательщики, подлежащие снятию с учёта", "Attachment lists of taxpayers the tax authority is to deregister, one list per reason."),
+    "cash_register_deregistration": ("Հաշվառումից հանման ենթակա հսկիչ դրամարկղային մեքենաներ", "Cash registers subject to deregistration", "Контрольно-кассовые машины, подлежащие снятию с учёта", "Attachment list of non-compliant cash registers: one row per device."),
+    "liquidated_taxpayers": ("Լուծարված (պետական հաշվառումից հանված) հարկ վճարողներ", "Liquidated (deregistered) taxpayers", "Ликвидированные (снятые с государственного учёта) налогоплательщики", "Attachment list of taxpayers liquidated under the 2017 law, with registration numbers and addresses."),
+    "diplomatic_missions": ("Դիվանագիտական ներկայացուցչություններ", "Diplomatic missions", "Дипломатические представительства", "PDF lists of accredited diplomatic missions and their amendments; catalogued and downloaded, not parsed."),
     "other": ("Այլ", "Other", "Прочее", "Other linked taxpayer information publications."),
 }
+
+# Families whose worksheets follow the rank/TIN/name layout handled by parsers.lists.
+LIST_FAMILIES = {
+    "major_taxpayers", "profit_tax", "income_tax", "tax_debt", "tax_losses", "unregistered_employees", "taxpayer_register",
+}
+# Attachment lists whose columns are located by header text, handled by parsers.registries.
+REGISTRY_FAMILIES = {"microenterprise", "deregistration", "cash_register_deregistration", "liquidated_taxpayers"}
 
 UNITS = {
     "thousand_amd": ("հազար դրամ", "thousand AMD", "тысяча драмов"),
@@ -43,8 +55,10 @@ MAJOR_METRICS = {
 @dataclass
 class ParseResult:
     sheet_type: str
-    target_table: str
+    target_table: str | None
+    parse_status: str = "parsed"
     entries: list = field(default_factory=list)
+    registry_entries: list = field(default_factory=list)
     major_payments: list = field(default_factory=list)
     exports: list = field(default_factory=list)
     export_countries: list = field(default_factory=list)
@@ -60,7 +74,7 @@ class ParseResult:
     @property
     def parsed_rows(self) -> int:
         return sum(len(getattr(self, name)) for name in (
-            "entries", "exports", "mining_reports", "mining_tax_payments", "mining_state_duties",
+            "entries", "registry_entries", "exports", "mining_reports", "mining_tax_payments", "mining_state_duties",
             "inspection_events", "summary_observations",
         ))
 
