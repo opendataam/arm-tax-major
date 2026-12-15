@@ -3,7 +3,7 @@ import unittest
 
 import duckdb
 
-from arm_tax_major import config, licences, reference, register, translations
+from arm_tax_major import config, karg, licences, reference, register, translations
 from arm_tax_major.utils import read_json
 
 ARMENIAN = "[Ա-֏]"
@@ -190,7 +190,8 @@ class DatabaseTest(unittest.TestCase):
             SELECT column_name FROM information_schema.columns WHERE table_name = 'v_major_taxpayer' ORDER BY ordinal_position
         """)]
         added = ["taxpayer_name_en", "taxpayer_name_ru", "taxpayer_name_method", "nace_section", "nace_division",
-                 "sector_hy", "sector_en", "sector_ru", "sector_basis"]
+                 "sector_hy", "sector_en", "sector_ru", "sector_basis", "karg_name_en", "karg_name_ru", "karg_nace_code",
+                 "karg_nace_name_hy", "karg_nace_name_en", "karg_nace_name_ru", "karg_enrichment_status"]
         before = ["entry_id", "file_id", "content_id", "source_order", "reference_year", "reference_month", "is_archive",
                   "is_recalculated", "url", "sheet_index", "row_num", "rank_no", "taxpayer_tin", "taxpayer_name_hy",
                   "location_hy", "location_en", "location_ru", "total_1000_amd", "tax_authority_1000_amd", "customs_1000_amd",
@@ -203,6 +204,17 @@ class DatabaseTest(unittest.TestCase):
                 self.assertEqual(rows, keys)
         self.assertEqual(self.query("SELECT count(*) FROM v_major_taxpayer"),
                          self.query("SELECT count(*) FROM list_entry WHERE family = 'major_taxpayers'"))
+
+    def test_karg_catalogue_is_synchronized(self):
+        self.assertEqual(karg.catalog_issues(self.connection), [])
+        statuses = dict(self.query("SELECT check_name, status FROM qc_summary WHERE check_name LIKE 'karg_%'"))
+        if self.query("SELECT count(*) FROM karg_company") != [(0,)]:
+            self.assertEqual(statuses.get("karg_fetch_errors"), "OK")
+            self.assertEqual(statuses.get("karg_target_coverage"), "OK")
+        self.assertEqual(self.query("""
+            SELECT DISTINCT karg_enrichment_status FROM v_taxpayer
+            WHERE karg_enrichment_status NOT IN ('enriched', 'names_only', 'partial', 'error', 'pending', 'deferred')
+        """), [])
 
     def test_reference_files_follow_the_ranked_taxpayers(self):
         ranked = register.selected_tins(self.connection)
