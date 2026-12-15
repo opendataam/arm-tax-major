@@ -21,14 +21,16 @@ make all              # catalog → fetch → build → enrich-karg → translat
 make clean            # remove only generated working/temporary DuckDB files
 ```
 
+Make selects the virtual-environment interpreter on both POSIX and Windows. Direct `python` examples assume an activated environment.
+
 `make all` runs an initial build to discover required texts and target TINs, then Karg enrichment, translation and a final build. The initial build also works without a Karg catalogue. The register/reference commands below are separate. When `labels.csv` and `karg_companies.json` already cover the current snapshot, these steps make no network requests.
 
-For a completely offline rebuild of the delivered snapshot use `make build && make docs && make qc`. The versioned catalog, translations, raw workbooks and DuckDB file are sufficient; DuckDB is stored through Git LFS. No network is needed after the Git LFS objects have been retrieved. `PYTHONPATH=src .venv/bin/python -m arm_tax_major catalog --offline` rebuilds the three manifests from the saved pages without contacting SRC.
+For a completely offline rebuild of the delivered snapshot use `make build && make docs && make qc`. The versioned catalog, translations, raw workbooks and DuckDB file are sufficient; DuckDB is stored through Git LFS. No network is needed after the Git LFS objects have been retrieved. `PYTHONPATH=src python -m arm_tax_major catalog --offline` rebuilds the three manifests from the saved pages without contacting SRC.
 
 ## Source refresh
 
 1. Run `make catalog`. Review diffs in `data/catalog/pages.json`, `sections.json` and `files.json`. A file that disappeared from the page is not dropped: it stays in `files.json` with `is_listed = false` and is reported by the `delisted_files` check.
-2. Run `make fetch`. The command writes each file to `.part`, validates the XLSX/ZIP members, the XLS/OLE2 signature or the PDF header and end-of-file marker and renames it only after success. Existing files with retained URL/checksum metadata are reused. `PYTHONPATH=src .venv/bin/python -m arm_tax_major fetch --refresh` requests every listed file again and replaces a file whose content changed under the same URL; the previous copy remains in the Git history.
+2. Run `make fetch`. The command writes each file to `.part`, validates the XLSX/ZIP members, the XLS/OLE2 signature or the PDF header and end-of-file marker and renames it only after success. Existing files with retained URL/checksum metadata are reused. `PYTHONPATH=src python -m arm_tax_major fetch --refresh` requests every listed file again and replaces a file whose content changed under the same URL; the previous copy remains in the Git history.
 3. Run `make build`. A new layout either raises a parser error or leaves a non-formula numeric cell unconsumed, causing a fatal QC error. Do not suppress that check. A file of a family without a parser does not fail the build: its sheets are loaded as `raw_only` and reported by the `unparsed_sheets` warning.
 4. Inspect the diff and source workbook, then adapt the owning parser under `src/arm_tax_major/parsers/`.
 5. Run `make enrich-karg` to resume collection of ranking TINs, then translate new labels with `make translate` or `make translate-local`, rebuild and regenerate docs.
@@ -63,8 +65,8 @@ The local command uses `entai2965/nllb-200-distilled-600M-ctranslate2` through C
 Install optional dependencies:
 
 ```bash
-uv pip install --python .venv/bin/python -e '.[dev,local]'
-# or, without uv: .venv/bin/python -m pip install -e '.[dev,local]'
+uv pip install --python .venv -e '.[dev,local]'
+# or, without uv: python -m pip install -e '.[dev,local]'
 ```
 
 Download the model files into the ignored directory:

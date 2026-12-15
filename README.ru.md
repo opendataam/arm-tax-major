@@ -91,7 +91,7 @@ make build       # только если база отсутствует или 
 make notebooks   # запуск JupyterLab в docs/
 ```
 
-Откройте тетрадку на нужном языке и выберите **Run → Run All Cells**. Русскую версию можно открыть напрямую командой `.venv/bin/jupyter lab docs/ru/getting_started.ipynb`. Тетрадки автоматически находят `data/arm_tax_major.duckdb` и подключаются к ней только для чтения.
+Откройте тетрадку на нужном языке и выберите **Run → Run All Cells**. Русскую версию можно открыть напрямую командой `python -m jupyterlab docs/ru/getting_started.ipynb` в активированном окружении. Тетрадки автоматически находят `data/arm_tax_major.duckdb` и подключаются к ней только для чтения.
 
 ## Основные объекты
 

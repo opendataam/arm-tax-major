@@ -91,7 +91,7 @@ make build       # միայն եթե բազան բացակայում է կամ �
 make notebooks   # JupyterLab-ի գործարկում docs/-ում
 ```
 
-JupyterLab-ում բացեք ցանկալի լեզվի նոթբուքը և ընտրեք **Run → Run All Cells**։ Հայերեն տարբերակը ուղղակի բացելու համար գործարկեք `.venv/bin/jupyter lab docs/hy/getting_started.ipynb`։ Նոթբուքերը ինքնուրույն գտնում են `data/arm_tax_major.duckdb`-ը և միանում միայն ընթերցման համար։
+JupyterLab-ում բացեք ցանկալի լեզվի նոթբուքը և ընտրեք **Run → Run All Cells**։ Հայերեն տարբերակը ուղղակի բացելու համար ակտիվացված միջավայրում գործարկեք `python -m jupyterlab docs/hy/getting_started.ipynb`։ Նոթբուքերը ինքնուրույն գտնում են `data/arm_tax_major.duckdb`-ը և միանում միայն ընթերցման համար։
 
 ## Հիմնական օբյեկտներ
 

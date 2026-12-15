@@ -91,7 +91,7 @@ make build       # only if the database is missing or needs an intentional rebui
 make notebooks   # start JupyterLab in docs/
 ```
 
-Open the notebook for your language and choose **Run → Run All Cells**. To open the English notebook directly, run `.venv/bin/jupyter lab docs/en/getting_started.ipynb`. The notebooks locate `data/arm_tax_major.duckdb` automatically and connect to it read-only.
+Open the notebook for your language and choose **Run → Run All Cells**. To open the English notebook directly, run `python -m jupyterlab docs/en/getting_started.ipynb` in the activated environment. The notebooks locate `data/arm_tax_major.duckdb` automatically and connect to it read-only.
 
 ## Main objects
 
