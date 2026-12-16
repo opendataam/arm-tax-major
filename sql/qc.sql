@@ -310,6 +310,33 @@ SELECT 'reference_reviewed', 'OK',
            || ' sector rows are marked as checked by a person; the rest is unreviewed generated data';
 
 INSERT INTO qc_summary
+SELECT 'reference_name_evidence', 'OK',
+       count(*) FILTER (WHERE method = 'official') || ' official names; '
+           || count(*) FILTER (WHERE note LIKE '%spelling not confirmed%') || ' unconfirmed spellings; '
+           || count(*) FILTER (WHERE reviewed) || ' reviewed by a person'
+FROM reference_taxpayer_name;
+
+INSERT INTO qc_summary
+SELECT 'reference_sector_evidence', 'OK',
+       count(*) FILTER (WHERE basis IN ('mining_register', 'licence_register', 'state_register')) || ' register-backed labels; '
+           || count(*) FILTER (WHERE basis = 'web_source') || ' web-backed; '
+           || count(*) FILTER (WHERE basis = 'model_knowledge') || ' model-knowledge; '
+           || count(*) FILTER (WHERE basis = 'unknown') || ' unknown'
+FROM reference_taxpayer_sector;
+
+INSERT INTO qc_summary
+WITH annual AS (
+    SELECT v.taxpayer_tin, v.total_1000_amd FROM v_major_taxpayer_latest v
+    WHERE v.reference_month = 12
+      AND v.reference_year = (SELECT max(reference_year) FROM v_major_taxpayer_latest WHERE reference_month = 12)
+)
+SELECT 'reference_unknown_payment_share', CASE WHEN count(*) FILTER (WHERE s.nace_section IS NULL) = 0 THEN 'OK' ELSE 'WARN' END,
+       count(*) FILTER (WHERE s.nace_section IS NULL) || ' annual-list taxpayers are unknown; they paid '
+           || round(100 * coalesce(sum(a.total_1000_amd) FILTER (WHERE s.nace_section IS NULL), 0) / sum(a.total_1000_amd), 1)
+           || '% of the annual-list total'
+FROM annual a LEFT JOIN reference_taxpayer_sector s USING (taxpayer_tin);
+
+INSERT INTO qc_summary
 SELECT 'reference_sector_tax_mix', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
        count(*) || ' sector labels look odd against the tax mix of the latest annual ranking; see v_sector_tax_mix_check'
 FROM v_sector_tax_mix_check;

@@ -89,6 +89,8 @@ The English and Russian taxpayer names and the sector labels are reference data 
 
 The build checks what can be checked mechanically. `reference_unknown_tin`, `reference_name_script` and `reference_sector_codes` are errors: a TIN absent from the taxpayer lists, an empty name, Armenian letters in `name_en` or `name_ru`, Cyrillic letters in `name_en`, a code outside NACE Rev. 2. `reference_name_coverage` and `reference_sector_coverage` report coverage by TIN count and by payment share and warn when a ranked taxpayer has no row, `reference_reviewed` counts the rows checked by a person, `reference_name_spelling` warns when the Armenian spelling a row was written for is no longer published, and `reference_sector_tax_mix` warns about labels that look odd against the tax mix (`v_sector_tax_mix_check`); it currently flags 13 labels, all outside ranks 1–300. Four of them are carriers and forwarders, which pay customs duties when they clear goods; the labels are left as they are for a person to check.
 
+Additional evidence metrics are stored in `qc_summary`: `reference_name_evidence` separates official names, unconfirmed spellings and human review; `reference_sector_evidence` counts register-backed, web-backed, model-knowledge and unknown labels; `reference_unknown_payment_share` reports the annual-list payment share that remains unclassified. These metrics distinguish coverage from evidence quality.
+
 ## Known source limitations
 
 - Annual membership lists do not publish individual tax, debt or loss amounts.

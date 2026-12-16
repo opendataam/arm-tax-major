@@ -11,6 +11,7 @@ def main() -> None:
     parser.add_argument("--year", type=int, default=2025, help="register, snapshot, reference: year of the annual ranking that leads the selection of taxpayers")
     parser.add_argument("--top", type=int, default=0, help="register, snapshot, reference: number of taxpayers taken from the top of the selection; 0 takes every ranked taxpayer")
     parser.add_argument("--path", help="snapshot: Parquet snapshot of the State Register of Legal Entities")
+    parser.add_argument("--live-all", action="store_true", help="register: refresh every selected TIN online, including cached and snapshot answers")
     parser.add_argument("--verbose", action="store_true")
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO, format="%(levelname)s %(message)s")
@@ -34,7 +35,7 @@ def main() -> None:
         from .licences import fetch_lists
         from .register import fetch_names
         fetch_lists()
-        fetch_names(args.year, args.top)
+        fetch_names(args.year, args.top, live_all=args.live_all)
     elif args.command == "snapshot":
         from .register import extract_snapshot
         if not args.path:
