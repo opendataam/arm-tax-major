@@ -1,34 +1,24 @@
 rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
-13,20594896.384,02899159,«ԻՄՎԲԱՄ»,sector,unknown,not in the State Register snapshot; no other evidence found,,false
 41,7974652.352999999,01224623,«ԱՐԹ ՎԱՅՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 44,7762012.986,00029448,«ԱՆԴԱԿՈ»,sector,G 46,low confidence (model_knowledge): importer and distributor of spirits and tobacco,,false
-76,4768194.141,01021128,«ԴԻ-ԴԻ-ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 82,4093839.248,09426423,«ԱԳ ԻՄՊԵՔՍ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 92,3717408.541,09209297,«ԱՐՊԱՆԻՎ»,sector,F,low confidence (model_knowledge): construction company,,false
 97,3641501.3099999996,02854335,«ՆՈՐ ԿՅԱՆՔ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 115,2984952.938,02604633,«ԻԿՕ ՄԱՇԻՆԵՐԻ»,sector,F 43,low confidence (state_register): activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22); both model passes read the name as a construction machinery dealer (G46),,false
-119,2874550.826,02269566,«ԿԴՎ ԱՐՄՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 128,2766238.604,01074953,«ԱՌԿՈՍ ԹՐԵՅԴ»,sector,unknown,not in the State Register snapshot; no other evidence found,,false
-135,2650081.092,01273185,«ԱՐՄ ԿՈՆՍՏՐԱԿՏ 1»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-138,2617108.972,01291675,ԼՈՒՅՍԵՐ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 140,2610736.229,00196864,«ՊՐԵՄԻՈՒՄ ՄԱՇԻՆԵՐԻ ԷՅ ԷՄ»,sector,G 46,low confidence (model_knowledge): machinery dealer,,false
 144,2551142.218,00858578,«ԱՍԷԴԼ»,name,Asedl LLC | Аседл ООО,spelling not confirmed; the name may be an abbreviation,,false
 150,2421323.8619999997,03313458,«ՍԱՆ ՖՈՒԴ»,name,San Food LLC | Сан Фуд ООО,spelling not confirmed; ՍԱՆ may stand for Sun,,false
-150,2421323.8619999997,03313458,«ՍԱՆ ՖՈՒԴ»,sector,unknown,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section C, but the match is not firm: https://www.spyur.am/en/companies/sun-food/26673",,false
-153,2309970.4299999997,00064445,ՎԻԿԱՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-154,2300808.352,00232621,«ԿԱՐՈԼԻՆԱ ԻՆԹԵՐՆԵՅՇՆԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 160,2194873.106,05558321,ԲԱԳԱՐԻՈ ԳՈԼԴ,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 165,2134517.464,00178968,«ՇԻՆՎԵԿՏՈՐ»,sector,F,low confidence (model_knowledge): construction company,,false
 168,2092997.143,02652493,«ԱՏԼԱՆՏ ԳՐՈՒՊ»,sector,F,"low confidence (web_source): spyur keyword is building construction; Yerevan, Rostomi 30; an older snapshot carried a freight-transport keyword; read via search-index extract (site refuses direct fetch)",https://www.spyur.am/en/companies/55334,false
 171,2079248.1010000003,02901285,«ԷՅՄ ԲԱՐՁՐ ԹԵՔՆՈԼՈՋԻ ԷՅԷՄ»,sector,unknown,not in the State Register snapshot; no other evidence found,,false
 173,2035534.193,00465627,«ԷԿՈՎԻԼ»,name,Ecoville LLC | Эковиль ООО,spelling not confirmed,,false
 178,1983355.9569999997,02305683,«ԻՄԵՋԻՆԼԱՅՎ»,sector,J 62,"low confidence (state_register): activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); the company runs live casino studios, which both model passes put under R92",,false
-183,1877918.135,00877141,«ԻՍՈԼԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 186,1855759.8409999998,00000592,«ԵՐԵՎԱՆԻ «ԼՈՒՍԱՏԵԽՆԻԿ»,sector,F,"low confidence (web_source): OJSC est. 1955, former experimental lighting-engineering plant; spyur now classifies it under building construction; single classification, not confirmed elsewhere; read via search-index extract (site refuses direct fetch)",https://www.spyur.am/ru/companies/lusatechnik/199,false
 199,1795150.091,02673501,Էյփլ Դիստրիբյուշն Ինտերնեյշնլ,sector,J,"low confidence (web_source): Apple entity appointed as commissionaire for App Store marketing and end-user download of apps, Armenia appears in the exhibit region lists; matched by unmistakable name; section J versus G not settled; read via search-index extract",https://developer.apple.com/support/downloads/terms/exhibits/Exhibits-to-Schedule-2-and-3-English-UK.pdf,false
 204,1763680.067,00239053,«ՊՎ-ԵՐԵՎԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 207,1729698.4260000002,00440378,«ԱՊԱՌԱԺ»,sector,unknown,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section F, but the match is not firm: https://www.spyur.am/am/yellow_pages/yp/alpha/478/",,false
-209,1694093.154,02585881,«ԴԱՎԱՐՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 212,1683608.654,00112776,«ԷԼՄԱՐԿԵՏ»,sector,G 47,low confidence (model_knowledge): electronics retailer,,false
 214,1673741.148,00841568,«ՓԻՐԱԼՅԱՆ»,sector,C,"low confidence (web_source): manufacture of shoes per a 2016 gov.am news item (gov.am/en/news/item/8531, now 404 on direct fetch); spyur lists the LLC at Griboyedov 25/5, Yerevan; read via search-index extract (site refuses direct fetch)",https://www.spyur.am/am/companies/piralyan/28091,false
 220,1622889.543,03506865,«ԱՐՄԵՆ-ՀԱՄԻԿ ԵՂԲԱՅՐՆԵՐ ՀՁ»,sector,G,"low confidence (web_source): Food import and trade (poultry, oil, cereals, meat) plus own coffee, tea and stew production; Hetq article matched by name, Kotayk and taxpayer rank; main activity between G and C not settled",https://hetq.am/en/article/168660,false
@@ -37,25 +27,17 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 230,1546193.271,01214053,«ԿԱՖԵ ԴՅՈՒ ԲՐԱԶԻԼ»,name,Cafe du Brasil LLC | Кафе дю Бразиль ООО,spelling not confirmed,,false
 230,1546193.271,01214053,«ԿԱՖԵ ԴՅՈՒ ԲՐԱԶԻԼ»,sector,G 46,low confidence (model_knowledge): coffee importer,,false
 231,1544032.926,01848326,«ԷՅՉ ԷՅ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-232,1533489.775,00014742,ԳԱԶԱՎԻԿ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 233,1531439.971,02237048,«ՄԻ ԸՆԴ ԳԱ»,name,Mi and Ga LLC | Ми энд Га ООО,spelling not confirmed; ԸՆԴ stands for an ampersand,,false
 235,1514270.96,02585633,«ԳՐԻՏՏԻ»,sector,G,"low confidence (web_source): Operates the LaGalleria luxury fashion boutique chain, official representative of fashion brands; third-party directory matched by name and Armenia; read via search-index extract",https://village.ai/company/lagalleria,false
 243,1471419.269,07613905,«ՖԱՐՄ ՍԻՍԱՐ»,name,Farm Sisar LLC | Фарм Сисар ООО,spelling not confirmed; ՖԱՐՄ may stand for Farm or Pharm,,false
 244,1465785.524,08236308,ՏԵԽ ՍԵՐՎԻՍԵՍ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-245,1462115.8730000001,02292634,«ՄԷՏԱ»,sector,unknown,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section G, but the match is not firm: https://www.spyur.am/en/companies/meta/55641",,false
-253,1436691.793,01837957,«ԵՎՐՈՄԱՔՍ»,sector,unknown,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section G, but the match is not firm: https://www.spyur.am/en/companies/83491",,false
 254,1428951.411,02560091,«ՌԵՆԿՈ ԱՐՄԷՍՏԵՅՏ»,sector,L 68,low confidence (model_knowledge): real estate arm of the Renco group,,false
 260,1389180.6900000002,04446844,«ՍԻԳՆԻՖԻՔԸՆԹ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-261,1381379.47,00870486,«ԷՅ ԴԻ ԷՅ ԹԵՔ»,sector,unknown,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section F, but the match is not firm: https://www.spyur.am/en/companies/ada-tech/29509",,false
 264,1361483.682,72966983,ԳՈՀԱՐ ՍԱՀԱԿՅԱՆ ՌԱԶՄԻԿԻ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-268,1343921.6050000002,00230008,«ԱԷՐՈԴԻՆԱՄԻՔՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-269,1343820.771,02687332,«ԷԿՈՔԻՄՍԻՆԹԵԶ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 270,1343451.517,08218849,«ՍԻՆԵՐԳԻԱ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 272,1321022.0779999997,00912583,«ԷՅՋԻ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 274,1310912.8229999999,02856125,ՕՊՏ-ՎԻԺՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
-275,1302447.128,01308546,«ԷՆԵՐՋԻ ՍԹՈՔ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 279,1282803.997,00531201,Վ ՕԻԼ,sector,G,low confidence (model_knowledge): fuel trader by its name,,false
-280,1282789.795,02239171,«ՄԵՀՐԱԲՅԱՆ ԵՎ ՈՐԴԻՆԵՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found,,false
 284,1257449.824,00449313,«ՋԱԿՈ ԱՎՏՈԴԵՏ»,sector,G 45,low confidence (model_knowledge): car parts trader,,false
 285,1255346.435,02550253,«ԻՆԳԼԻՇ ԹՐԵՅԴ ՀԱՈՒԶ»,sector,G 46,low confidence (model_knowledge): importer of alcoholic drinks,,false
 290,1235118.53,02247256,«ՕԱԶԻՍ ԿՈՄՊՅՈՒՏԵՐ»,sector,G 47,low confidence (model_knowledge): computer retailer,,false
