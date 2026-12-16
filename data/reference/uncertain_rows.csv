@@ -193,7 +193,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 596,613761.9859999999,01564042,«ԷՅՉ ԱՅ ՈՒԱՅ»,name,HIY LLC | Эйч Ай Уай ООО,spelling not confirmed: letter abbreviation read as H-I-Y,,false
 596,613761.9859999999,01564042,«ԷՅՉ ԱՅ ՈՒԱՅ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched HIY LLC with Armenia and spyur; only similarly named firms (Hey Armenia tour; Hyur Service) found; not evidence.,,false
 598,609094.404,00877357,«ԶԵԼԸՍ»,sector,C,low confidence (state_register): activity code 26.20.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section J (known: software development; formerly Instigate Mobile),,false
-600,606882.373,01229446,«ԷՍՋԻԱՅ-ԻՆՎԵՍՏ»,name,SGI-Invest LLC | Эсджиай-Инвест ООО,spelling not confirmed: abbreviation read as S-G-I,,false
 600,606882.373,01229446,«ԷՍՋԻԱՅ-ԻՆՎԵՍՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched SGI-Invest LLC Armenia; no Armenian entity found; only foreign namesakes.,,false
 604,604446.935,00169022,«ՓԵԹ ՀԱՈՒՍ»,sector,unknown,"a weak hint of section G (name: pet supplies shop) that the second draft does not confirm; web search: Spyur lists PET HOUSE pet shop (also pet hotel) in Yerevan; no legal form shown so match rests on name; read via search-index extract; page https://www.spyur.am/en/yellow_pages/yp/alpha/305/; the match is not firm, so the page is not used",,false
 608,599506.806,00007154,ԱՐԹՈՒՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Artun OJSC Yerevan; no page found; only other firms (Artstrom; Artex; Artcon).,,false
@@ -782,7 +781,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1663,,00094014,«ԴԵԼՖՈՒՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1664,,01554332,«Ի ԷՄ ՍԻ»,name,EMC CJSC | И Эм Си ЗАО,spelling not confirmed: Latin letters E M C assumed from the Armenian letter names,,false
 1664,,01554332,«Ի ԷՄ ՍԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-1665,,02245165,«ԹԻ ԱՅ ԹԻ ՌԻՉՄՈՆԴ ՎԻՐՋԻՆԻԱ ՅՈՒ ԷՍ ԷՅ»,name,TIT Richmond Virginia USA LLC | Ти Ай Ти Ричмонд Вирджиния Ю Эс Эй ООО,spelling not confirmed: Latin letters T I T assumed; formerly Softex,,false
 1665,,02245165,«ԹԻ ԱՅ ԹԻ ՌԻՉՄՈՆԴ ՎԻՐՋԻՆԻԱ ՅՈՒ ԷՍ ԷՅ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1670,,01801041,«ՌԱՖԱՅԵԼ-ՏԱԹԵՎ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1671,,02581925,«ԱԿՏԻ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
@@ -985,7 +983,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2095,,09217829,«ԼԼ ՖԻՇ»,sector,G,low confidence (state_register): activity code 46.38.1 declared in the State Register (snapshot of 2023-11-22); the model draft points to section A (name: fish),,false
 2096,,02833396,«ԲԻՄ ՀԵՏԱԶՈՏԱԿԱՆ ԵՎ ԶԱՐԳԱՑՄԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆ»,sector,J,low confidence (state_register): activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section M (name: research and development),,false
 2100,,01401592,«ԳԱՕՄ ԳՐՈՒՊ»,name,Gaom Group CJSC | Гаом Груп ЗАО,spelling not confirmed: Gaom may be an abbreviation GAOM,,false
-2101,,00061961,«ԱՅ ՔՅՈՒ ԷՍ»,name,IQS LLC | Ай Кью Эс ООО,spelling not confirmed: letters IQS read from the Armenian spelling,,false
 2101,,00061961,«ԱՅ ՔՅՈՒ ԷՍ»,sector,unknown,a weak hint of section J (name: earlier name Informatic Solution) that the second draft does not confirm; not checked on the web,,false
 2102,,00080346,«ՆՈՐԱՄՈՒՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2103,,00483411,«ԴԱՄ ՄԱՍՏԵՌ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
@@ -1425,7 +1422,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2819,,00881199,ԱՐ-ԱՐ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2820,,02588365,ՌՈՅԱԼ ԻՆՏԵՐԻՈՐՍ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2822,,27983084,ԺԻՐԱՅՐ ՄԱՐՏԻՐՈՍՅԱՆ ՆՈՐԱՅՐԻ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
-2823,,00043772,«ՖԱՐՄ ԹՐԱՍՏ»,name,Pharm Trust LLC | Фарм Траст ООО,spelling not confirmed: Pharm or Farm,,false
 2823,,00043772,«ՖԱՐՄ ԹՐԱՍՏ»,sector,G,low confidence (model_knowledge): name: pharm (probably pharmaceutical wholesale); the second draft agrees,,false
 2825,,00110935,ՎԵՎԻ ՄԵԿ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2827,,00250792,ԻՆՏԵԼԼԿՈՐՍ,name,Intellcors LLC | Интеллкорс ООО,spelling not confirmed: coined word,,false

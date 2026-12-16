@@ -395,11 +395,22 @@ def keep(existing: dict | None, generated: dict | None, weak: tuple) -> dict | N
 
     A reviewed row is never replaced. A hand-written row gives way only to stronger evidence: every
     generated names row is official, and a register-based sector replaces nothing but an ``unknown``.
+    Live register evidence replaces a snapshot and the newer live check wins; a snapshot never replaces a live name.
     An activity word in the name fills a gap and never overrides a row somebody wrote, an ``unknown`` included.
     """
     if existing and generated and generated.get("basis") == "name_keyword":
         return existing
     if existing and (boolean(existing["reviewed"]) or not generated):
+        return existing
+    if existing and generated and existing.get("method") == generated.get("method") == "official":
+        old_note, new_note = existing.get("note") or "", generated.get("note") or ""
+        old_live, new_live = "register site on" in old_note, "register site on" in new_note
+        if old_live != new_live:
+            return generated if new_live else existing
+        old_date = re.search(r"\d{4}-\d{2}-\d{2}", old_note)
+        new_date = re.search(r"\d{4}-\d{2}-\d{2}", new_note)
+        if new_date and (not old_date or new_date.group() >= old_date.group()):
+            return generated
         return existing
     if existing and existing.get(weak[0]) not in weak[1]:
         return existing

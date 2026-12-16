@@ -250,6 +250,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 395,878763.372,09400653,ԿԱՊԱՆԻ «ՆՈՐՈԳՇԻՆ»,name_ru,Капанский Норогшин ООО,transliterated,Капан Норогшин,medium,spelling,,false
 395,878763.372,09400653,ԿԱՊԱՆԻ «ՆՈՐՈԳՇԻՆ»,nace,F,model_knowledge,unknown,,one_unknown,,false
 398,875530.7319999998,02856631,«ՌԵԼՈՒՄ»,nace,J,state_register,unknown,,one_unknown,,false
+401,873151.4639999999,05502622,ՄԵԾՆ ԷՐԻԿ,name_en,BRAWERK LLC,official,Metsn Erik,medium,different,https://e-register.moj.am/en/companies/28523389,false
+401,873151.4639999999,05502622,ՄԵԾՆ ԷՐԻԿ,name_ru,БРАВЕРК ООО,official,Мецн Эрик,medium,different,https://e-register.moj.am/en/companies/28523389,false
 403,872049.54,02504956,«ԱՐՄԵՆԻԱ» ՀՅՈՒՐԱՆՈՑԱՅԻՆ ՀԱՄԱԼԻՐ,name_en,Armenia Hotel Complex CJSC,translated,Armenia Hotel,high,different,,false
 403,872049.54,02504956,«ԱՐՄԵՆԻԱ» ՀՅՈՒՐԱՆՈՑԱՅԻՆ ՀԱՄԱԼԻՐ,name_ru,Гостиничный комплекс Армения ЗАО,translated,Гостиница Армения,high,different,,false
 405,867437.9859999999,02900508,«ՍԻ ԷՄ ՇԻՓՓԻՆԳ»,nace,G 45,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/cma/48092/,false
@@ -312,6 +314,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 473,750612.095,03545562,«ԷՍԷՌ ՖՈՒԴ»,nace,C 10,state_register,unknown,,one_unknown,,false
 474,747684.615,00233358,ԷԿՈ ՄՈԹՈՐՍ ԳՐՈՒՊ,nace,G 45,state_register,unknown,,one_unknown,,false
 475,747512.459,00410121,«ԳԻՆԱՓ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/ginap/27068,false
+476,747177.341,01002503,«ՎԱԼԱՆ ԳՐՈՒՊ»,name_ru,ВАЛАН ГРУПП ООО,official,Валан Груп,medium,spelling,https://e-register.moj.am/en/companies/39106915,false
 476,747177.341,01002503,«ՎԱԼԱՆ ԳՐՈՒՊ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 478,747070.119,02535733,«ԻՆԳՈ ԱՐՄԵՆԻԱ» ԱՊԱՀՈՎԱԳՐԱԿԱՆ,name_ru,Страховая компания ИНГО Армения,known_brand,ИНГО Армения Страхование,high,different,,false
 479,746736.7779999999,01003221,«ԲԻՆԱՄ»,nace,G 45,state_register,unknown,,one_unknown,,false
@@ -349,8 +352,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 528,687734.1849999999,00907592,ԲԵՍԹ ԲԱՅ ԱՐՄ,nace,unknown,unknown,G 47,low,one_unknown,,false
 529,685722.421,00801721,«ՀՈՐԻԶՈՆ-95»,nace,F,model_knowledge,unknown,,one_unknown,,false
 530,683352.158,01836962,«ՎԱՆԴ-ՍԱ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/vand-sa/5677,false
-533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_en,Dzilli Group LLC,transliterated,Zilli Group,low,spelling,,false
-533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_ru,Дзилли Груп ООО,transliterated,Зилли Груп,low,spelling,,false
+533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_en,DZILLI GROUP LLC,official,Zilli Group,low,spelling,https://e-register.moj.am/en/companies/39267363,false
+533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_ru,ДЗИЛЛИ ГРУП ООО,official,Зилли Груп,low,spelling,https://e-register.moj.am/en/companies/39267363,false
 533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/dzilli-group/25282,false
 535,675627.6460000001,01363797,«ԲԵՍՏ ՖՐՈՒԻԹՍ ԿՈՄՊԱՆԻ»,name_ru,БЕСТ ФРУИТС КОМПАНИ ООО,official,Бест Фрутс Компани,medium,spelling,https://e-register.moj.am/en/companies/55483452,false
 538,673937.1029999999,01034025,«ՔՈԳՆԱՅԶ ԷՆՋԻՆԻՐԻՆԳ»,name_en,COGNAIZE ENGINEERING LLC,known_brand,Cognise Engineering,low,spelling,,false
@@ -625,8 +628,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 904,413446.947,02612321,«ԶԵՆՆԻ»,nace,C 15,state_register,unknown,,one_unknown,,false
 905,413061.713,06956254,ԳՅՈՒԼԲԵՆԿՅԱՆ 30,nace,I 55,state_register,unknown,,one_unknown,,false
 910,409032.316,03552319,ԴԻ ՓԻ ԷՄ,nace,M 74,state_register,unknown,,one_unknown,,false
-912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_en,Service for the Protection of Historical Environment and Cultural Museum-Reservations SNCO,translated,Service for the Protection of Historical and Cultural Reserves-Museums and Historical Environment,medium,different,,false
-912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_ru,Служба охраны исторической среды и историко-культурных музеев-заповедников ГНКО,translated,Служба охраны историко-культурных заповедников-музеев и исторической среды,medium,different,,false
+912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_en,SERVICE FOR THE MANAGEMENT OF MONUMENTS AND ARCHAEOLOGICAL SITE MUSEUMS SNCO,official,Service for the Protection of Historical and Cultural Reserves-Museums and Historical Environment,medium,different,https://e-register.moj.am/en/companies/10021262,false
+912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_ru,СЛУЖБА УПРАВЛЕНИЯ ПАМЯТНИКАМИ И АРХЕОЛОГИЧЕСКИМИ МУЗЕЯМИ ГНКО,official,Служба охраны историко-культурных заповедников-музеев и исторической среды,medium,different,https://e-register.moj.am/en/companies/10021262,false
 913,407437.272,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,name_en,Farm Nairi LLC,transliterated,Pharm Nairi,medium,spelling,,false
 914,406848.155,00868357,ԷՖ ՆԵԹ,nace,J,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/f-net-telecom/28367,false
 916,404606.131,01000327,ՏԵՔՍՈՒՈՐԼԴ,name_ru,Тексуорлд ООО,transliterated,Тексворлд,low,spelling,,false
@@ -943,7 +946,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1363,,01036492,«ԲՐԵՆԴ ՈՒԱՆ»,nace,R 90,state_register,unknown,,one_unknown,,false
 1364,,02876749,«ԼԻՆԿԻՋՅՈՒՍ»,nace,M 74,state_register,unknown,,one_unknown,,false
 1366,,00070111,ՎԻԼ-ՎԱՀ,nace,G 47,state_register,unknown,,one_unknown,,false
-1370,,02708149,«ՖԵՐԹԻԼԻԹԻ ՍԵՆԹՐ ՕՖ ԱՐՄԵՆԻԱ»,name_ru,Фертилити Сентр оф Армения ООО,transliterated,Центр фертильности Армении,medium,different,,false
+1370,,02708149,«ՖԵՐԹԻԼԻԹԻ ՍԵՆԹՐ ՕՖ ԱՐՄԵՆԻԱ»,name_ru,ФЕРТИЛИТИ ЦЕНТР ОФ АРМЕНИЯ ООО,official,Центр фертильности Армении,medium,different,https://e-register.moj.am/en/companies/39343740,false
 1372,,01060547,ԱՎԱՆՏԳԱՐԴ,nace,G 45,state_register,unknown,,one_unknown,,false
 1373,,01570449,«ԷԼԻՏ ՊԼԱԶԱ»,nace,L,model_knowledge,unknown,,one_unknown,,false
 1375,,02889569,«ԱՅՄՈԹՈՐՍ.ԷՅԷՄ»,nace,G 45,state_register,unknown,,one_unknown,,false
@@ -1011,8 +1014,6 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1464,,00405431,ԴԱՏԱ-ԲԺՇԿԱԿԱՆ ԳԻՏԱԳՈՐԾՆԱԿԱՆ ԿԵՆՏՐՈՆ,name_ru,Научно-практический центр судебной медицины ГНКО,translated,Судебно-медицинский научно-практический центр,medium,different,,false
 1466,,04439618,«ԱՎԱ ԳՐԱՆԻՏ»,nace,B 08,state_register,unknown,,one_unknown,,false
 1467,,05020542,«ՄՈԴՈՒԼ»,nace,F 41,state_register,unknown,,one_unknown,,false
-1470,,03545983,«Ա ՏՈԲԱԿԿՈ ՔՈՄՓԱՆԻ»,name_en,ARMENIAN TOBACCO COMPANY LLC,transliterated,A Tobacco Company,medium,spelling,,false
-1470,,03545983,«Ա ՏՈԲԱԿԿՈ ՔՈՄՓԱՆԻ»,name_ru,Армениан Тобако Компани ООО,transliterated,А Тобакко Компани,medium,different,,false
 1470,,03545983,«Ա ՏՈԲԱԿԿՈ ՔՈՄՓԱՆԻ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 1472,,02864354,«ԹԻԲԻ ԱՐՄ»,nace,G 46,state_register,unknown,,one_unknown,,false
 1473,,02564342,ԲԵՅԶ ՄԵԹԸԼՍ ՓԲԸ-Ի ԵՐԵՎԱՆԻ ՄԱՍՆԱՃՅՈՒՂ,name_en,Yerevan Branch of Base Metals,known_brand,Base Metals Yerevan Branch,medium,different,,false
@@ -1056,6 +1057,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1527,,02512069,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՓՈՐՁԱԳԻՏԱԿԱՆ ԿԵՆՏՐՈՆ »,nace,M,model_knowledge,unknown,,one_unknown,,false
 1529,,00173114,«ՏՐԱՆՍԿՈՎԿԱՍՅԱՆ ԴԻՍՏՐԻԲՈՒՑԻՈՆ ԸԿԵՐՈՒԹՅՈՒՆ ԱՄ»,nace,G 46,state_register,unknown,,one_unknown,,false
 1532,,00122813,«ԱՐՄԵՆԻԱ» ԷՅՐՎԵՅԶ» ԱՎԻԱԸՆԿԵՐՈՒԹՅՈՒՆ,name_ru,Армения Эйрвейз ЗАО,known_brand,Армения Эйруэйз,high,spelling,,false
+1534,,00008921,ՀՀ ԳԻՏՈՒԹՅՈՒՆՆԵՐԻ ԱԶԳԱՅԻՆ ԱԿԱԴԵՄԻԱՅԻ Ա.Բ. ՆԱԼԲԱՆԴՅԱՆԻ ԱՆՎԱՆ ՔԻՄԻԱԿԱՆ ՖԻԶԻԿԱՅԻ ԻՆՍՏԻՏՈՒՏ,name_en,A.B. NALBANDYANI ANVAN QIMIAKAN FIZIKAYI INSTITUT SNCO,official,A.B. Nalbandyan Institute of Chemical Physics of the National Academy of Sciences of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/10026681,false
+1534,,00008921,ՀՀ ԳԻՏՈՒԹՅՈՒՆՆԵՐԻ ԱԶԳԱՅԻՆ ԱԿԱԴԵՄԻԱՅԻ Ա.Բ. ՆԱԼԲԱՆԴՅԱՆԻ ԱՆՎԱՆ ՔԻՄԻԱԿԱՆ ՖԻԶԻԿԱՅԻ ԻՆՍՏԻՏՈՒՏ,name_ru,А.Б. НАЛБАНДЙАНИ АНВАН КИМИАКАН ФИЗИКАЙИ ИНСТИТУТ ГНКО,official,Институт химической физики имени А.Б. Налбандяна Национальной академии наук Республики Армения,high,different,https://e-register.moj.am/en/companies/10026681,false
 1535,,00141574,«ՓՐԱԵՄԻՈՒՄ ՌԱ»,nace,J 62,state_register,unknown,,one_unknown,,false
 1536,,02663198,«ՊԱՐԿ ԳՐՈՒՊ»,nace,R 93,state_register,unknown,,one_unknown,,false
 1538,,09426165,ՍՊԱՐՏ,nace,G 47,state_register,unknown,,one_unknown,,false
@@ -1113,8 +1116,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1607,,30952539,ԱՐԹՈՒՐ ԴԱՆԻԵԼՅԱՆ Գրիշայի,name_en,Artur Danielyan Grishayi SP,transliterated,Artur Danielyan Grisha,high,spelling,,false
 1607,,30952539,ԱՐԹՈՒՐ ԴԱՆԻԵԼՅԱՆ Գրիշայի,name_ru,Артур Даниелян Гришаи ИП,transliterated,Артур Даниелян Гриша,high,spelling,,false
 1609,,02676654,ԲԵԳՐԱՈՒՆԴ ՓՐՈԴԱՔՇՆ,nace,R,state_register,unknown,,one_unknown,,false
-1613,,01243384,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ «ԹՈՔԱԲԱՆՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԿԵՆՏՐՈՆ»,name_en,National Center of Pulmonology of the Ministry of Health of the Republic of Armenia SNCO,translated,National Center of Toxicology,high,different,,false
-1613,,01243384,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ «ԹՈՔԱԲԱՆՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԿԵՆՏՐՈՆ»,name_ru,Национальный центр пульмонологии Министерства здравоохранения Республики Армения ГНКО,translated,Национальный центр токсикологии,high,different,,false
+1613,,01243384,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ «ԹՈՔԱԲԱՆՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԿԵՆՏՐՈՆ»,name_en,NATIONAL CENTER FOR PULMONOLOGY OF MINISTRY OF HEALTH OF THE REPUBLIC OF ARMENIA CLOSED JOINT STOCK COMPANY CJSC,official,National Center of Toxicology,high,different,https://e-register.moj.am/en/companies/39301953,false
+1613,,01243384,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ «ԹՈՔԱԲԱՆՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԿԵՆՏՐՈՆ»,name_ru,НАЦИОНАЛЬНЫЙ ЦЕНТР ПУЛЬМОНОЛОГИИ МИНИСТЕРСТВА ЗДРАВООХРАНЕНИЯ РЕСПУБЛИКИ АРМЕНИЯ ЗАО,official,Национальный центр токсикологии,high,different,https://e-register.moj.am/en/companies/39301953,false
 1614,,04428586,«ՊՐԻՄԱՎՏՈ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1615,,00214906,«ՍԻԹԻ ԼԱՅՆ»,nace,J 59,state_register,unknown,,one_unknown,,false
 1616,,08266751,ԹԱՆԿԱՐԺԵՔ ԺԱՄԱՆԱԿ,name_en,TANKARZHEQ ZHAMANAK LLC,official,Priceless Time,medium,different,https://e-register.moj.am/en/companies/54361941,false
@@ -1123,8 +1126,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1619,,09215858,«ԻՆՏԵՐ ՄՈՏՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown,,false
 1623,,01276348,ԼԻՈՆ ԱՎՏՈ,nace,H,state_register,unknown,,one_unknown,,false
 1624,,00002752,«ՎՊԷԿՏԻ»,nace,L 68,state_register,unknown,,one_unknown,,false
-1626,,08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,name_en,ARMENIAN BRANCH OF CHINA NATIONAL ELECTRIC ENGINEERING GO.,known_brand,China National Electric Engineering Armenia Branch,medium,different,,false
-1626,,08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,name_ru,Армянский филиал Китайской национальной электроинженерной компании,known_brand,Армянский филиал Чайна Нэшнл Электрик Инжиниринг,medium,different,,false
+1626,,08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,name_en,ARMENIAN BRANCH OF CHINA NATIONAL ELECTRIC ENGINEERING GO. LTD FCBR,official,China National Electric Engineering Armenia Branch,medium,different,https://e-register.moj.am/en/companies/53471673,false
+1626,,08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,name_ru,ИKОТ,official,Армянский филиал Чайна Нэшнл Электрик Инжиниринг,medium,different,https://e-register.moj.am/en/companies/53471673,false
 1627,,00099892,«ՆՈՐԱՄՈՒԾՈՒԹՅԱՆ ԵՎ ՁԵՌՆԵՐԵՑՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԿԵՆՏՐՈՆ»,nace,unknown,unknown,P 85,medium,one_unknown,,false
 1628,,03813125,«ԻՆՏԵՐ ԱԿՎԱ ԳՐՈՒՊ»,nace,A 03,state_register,unknown,,one_unknown,,false
 1629,,02641447,ՊԱՐԳԵՎ ՍՊԸ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_en,Armenian Branch of Pargev,transliterated,Pargev Armenian Branch,medium,different,,false
@@ -1150,7 +1153,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1663,,00094014,«ԴԵԼՖՈՒՍ»,name_ru,Делфус ООО,transliterated,Дельфус,medium,spelling,,false
 1664,,01554332,«Ի ԷՄ ՍԻ»,name_en,EMC CJSC,transliterated,IMC,medium,different,,false
 1664,,01554332,«Ի ԷՄ ՍԻ»,name_ru,И Эм Си ЗАО,transliterated,Ай Эм Си,medium,different,,false
-1665,,02245165,«ԹԻ ԱՅ ԹԻ ՌԻՉՄՈՆԴ ՎԻՐՋԻՆԻԱ ՅՈՒ ԷՍ ԷՅ»,name_ru,Ти Ай Ти Ричмонд Вирджиния Ю Эс Эй ООО,transliterated,ТИТ Ричмонд Вирджиния США,low,spelling,,false
+1665,,02245165,«ԹԻ ԱՅ ԹԻ ՌԻՉՄՈՆԴ ՎԻՐՋԻՆԻԱ ՅՈՒ ԷՍ ԷՅ»,name_ru,ТИ АЙ ТИ РИЧМОНД ВИРДЖИНИЯ Ю ЭС ЭЙ ООО,official,ТИТ Ричмонд Вирджиния США,low,spelling,https://e-register.moj.am/en/companies/39305750,false
 1667,,00472046,ԴԱՎԱՔՍ,nace,N 81,state_register,unknown,,one_unknown,,false
 1670,,01801041,«ՌԱՖԱՅԵԼ-ՏԱԹԵՎ»,name_en,Rafayel-Tatev LLC,transliterated,Raphael-Tatev,medium,spelling,,false
 1673,,00513295,ԱՐԻԱԼԼ,nace,G 46,state_register,unknown,,one_unknown,,false
@@ -1194,6 +1197,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1718,,05557087,«ԷԱ ԳՐՈՒՊ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1719,,01313966,ՌՍ ԱՎՏՈ,nace,G 45,state_register,unknown,,one_unknown,,false
 1720,,00193815,2020 ԱՐԱԲԿԻՐ,nace,F 43,state_register,unknown,,one_unknown,,false
+1721,,01018348,«ԲԵՄԻ ԱՎՏՈԻՄՊՈՐՏ»,name_en,BEMI GROUP LLC,official,Bemi Auto Import,medium,different,https://e-register.moj.am/en/companies/52251250,false
+1721,,01018348,«ԲԵՄԻ ԱՎՏՈԻՄՊՈՐՏ»,name_ru,БЕМИ ГРУПП ООО,official,Беми Авто Импорт,medium,different,https://e-register.moj.am/en/companies/52251250,false
 1724,,04434537,«ԱԱԼ ԻՄՊՈՐՏ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1725,,05548465,«ՔԱՐՍ ՍԻԹԻ ԳՐՈՒՊ»,nace,J,state_register,unknown,,one_unknown,,false
 1726,,01328379,«Ն.Գ. ԴՐԱՅՎ»,nace,G 45,state_register,unknown,,one_unknown,,false
@@ -1204,6 +1209,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1736,,00508192,«ՎԵԳԱՍ ԷՔՍՊՈՐՏ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1737,,02294595,«ՍՅՈՒՆ ԳՐՈՒՊ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1741,,05557284,«ՄԵԳԱՎԱ»,nace,G 46,state_register,unknown,,one_unknown,,false
+1742,,03523012,«ՄՈՒԼՏԻ ԳԱԶ»,name_en,CITY ENERGY GAS LLC,official,Multi Gas,medium,different,https://e-register.moj.am/en/companies/39032111,false
+1742,,03523012,«ՄՈՒԼՏԻ ԳԱԶ»,name_ru,СИТИ ЭНЕРДЖИ ГАЗ ООО,official,Мульти Газ,medium,different,https://e-register.moj.am/en/companies/39032111,false
 1742,,03523012,«ՄՈՒԼՏԻ ԳԱԶ»,nace,G,model_knowledge,unknown,,one_unknown,,false
 1743,,09219891,ԱԲԱՋՅԱՆ,nace,G 46,state_register,unknown,,one_unknown,,false
 1745,,02676971,«037 ԳՐՈՒՊ»,nace,G 45,state_register,unknown,,one_unknown,,false
@@ -1431,6 +1438,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2098,,25404619,ԳԵՎՈՐԳ ԵՐԻՑՅԱՆ,nace,N 79,state_register,unknown,,one_unknown,,false
 2099,,00175506,«ԹԱՅԴՓՈՒԼ ԼԱԲՍ ԵՎՐՈՊԱ»,nace,J 62,state_register,unknown,,one_unknown,,false
 2100,,01401592,«ԳԱՕՄ ԳՐՈՒՊ»,nace,D 35,state_register,unknown,,one_unknown,,false
+2101,,00061961,«ԱՅ ՔՅՈՒ ԷՍ»,name_ru,АЙ КЮ ЭС ООО,official,Ай Кью Эс,medium,spelling,https://e-register.moj.am/en/companies/37481655,false
 2102,,00080346,«ՆՈՐԱՄՈՒՏ»,name_ru,Норамут ООО,transliterated,Нораамут,medium,spelling,,false
 2104,,00801189,«ԵՐԵՎԱՆԻ ՔԻՄԻԱ ԴԵՂԱԳՈՐԾԱԿԱՆ ՖԻՐՄԱ»,name_en,Yerevan Chemical-Pharmaceutical Firm OJSC,translated,Yerevan Chemistry Pharmaceutical Firm,high,spelling,,false
 2105,,02291554,«ԹԵՆ-ՎԵԲ ԱՅՈ»,nace,J 62,state_register,unknown,,one_unknown,,false
@@ -1527,7 +1535,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2233,,06939507,«ՈՓՅԱՆ ԵՂԲԱՅՐՆԵՐ»,name_en,Vopyan Brothers LLC,translated,Opyan Brothers,medium,spelling,,false
 2233,,06939507,«ՈՓՅԱՆ ԵՂԲԱՅՐՆԵՐ»,name_ru,Братья Вопян ООО,translated,Братья Опян,medium,spelling,,false
 2234,,00118721,«ԱՏ-ՄԵՏԱԼՍ»,nace,B 07,mining_register,unknown,,one_unknown,,false
-2235,,01203271,ՀԱՅԱՍՏԱՆԻ ԿԻՆՈՅԻ ՀԻՄՆԱԴՐԱՄ,name_en,Cinema Foundation of Armenia SNCO,translated,Armenian Cinema Foundation,high,different,,false
+2235,,01203271,ՀԱՅԱՍՏԱՆԻ ԿԻՆՈՅԻ ՀԻՄՆԱԴՐԱՄ,name_en,CINEMA FOUNDATION OF ARMENIA Fund,official,Armenian Cinema Foundation,high,different,https://e-register.moj.am/en/companies/2422863,false
 2235,,01203271,ՀԱՅԱՍՏԱՆԻ ԿԻՆՈՅԻ ՀԻՄՆԱԴՐԱՄ,nace,J,model_knowledge,unknown,,one_unknown,,false
 2237,,08624487,«ԲԵԼԼԻ»,nace,G 46,state_register,unknown,,one_unknown,,false
 2239,,00031518,«ՀԵԼԻՔՍ ԿՈՆՍԱԼՏԻՆԳ»,nace,J,model_knowledge,M 70,medium,different,,false
@@ -1566,6 +1574,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2305,,02832214,«ՏՍ ԻՄՊԻԱՆՏԻ» ՍՊ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_en,Armenian Branch of TS Impianti,transliterated,TS Implant Armenian Branch,low,different,,false
 2305,,02832214,«ՏՍ ԻՄՊԻԱՆՏԻ» ՍՊ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_ru,Армянский филиал компании ТС Импианти,transliterated,ТС Имплант армянский филиал,low,different,,false
 2307,,02509667,«ՀԱՅՋՐՄՈՒՂԿՈՅՈՒՂԻ»,name_ru,Армводоканал ЗАО,translated,Армянский водоканал,medium,spelling,,false
+2309,,02558239,«ՍՈՎՌԱՆՈ»,name_en,S.A.N.S. LLC,official,Sovrano,medium,different,https://e-register.moj.am/en/companies/37513311,false
+2309,,02558239,«ՍՈՎՌԱՆՈ»,name_ru,С.А.Н.С. ООО,official,Соврано,medium,different,https://e-register.moj.am/en/companies/37513311,false
 2309,,02558239,«ՍՈՎՌԱՆՈ»,nace,G,model_knowledge,unknown,,one_unknown,,false
 2310,,00850387,«ՖԱՍԹ ՔԱՐԹ»,name_en,Fast Cart LLC,transliterated,Fast Card,medium,spelling,,false
 2310,,00850387,«ՖԱՍԹ ՔԱՐԹ»,name_ru,Фаст Карт ООО,transliterated,Фаст Кард,medium,spelling,,false
@@ -1599,6 +1609,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2350,,87656118,ԱՏՈՄ ԳՐԻԳՈՐՅԱՆ ԳՐԻՇԱՅԻ,nace,H 49,state_register,unknown,,one_unknown,,false
 2351,,08404037,«ԹԻՎ 1 ՇԻՆՎԱՐՉՈՒԹՅՈՒՆ»,name_en,Construction Department No. 1 OJSC,translated,Construction Administration No. 1,medium,different,,false
 2351,,08404037,«ԹԻՎ 1 ՇԻՆՎԱՐՉՈՒԹՅՈՒՆ»,name_ru,Стройуправление № 1 ОАО,translated,Строительное управление № 1,medium,different,,false
+2353,,01806173,«ՄԱԼԱԹԻԱ-ՍԵԲԱՍՏԻԱ ԱՌՈՂՋՈՒԹՅԱՆ ԿԵՆՏՐՈՆ»,name_en,MALATIA-SEBASTIA HEALTH CENTER CJSC,official,Malatia-Sebastia Health Centre,medium,spelling,https://e-register.moj.am/en/companies/39022443,false
 2356,,08800705,«ՎԱՐԴԵՆԻՍԻ ՆՅԱՐԴԱՀՈԳԵԲԱՆԱԿԱՆ ՏՈՒՆ-ԻՆՏԵՐՆԱՏ»,name_en,Vardenis Neuropsychological Boarding House SNCO,translated,Vardenis Psychoneurological Boarding Home,medium,spelling,,false
 2358,,02583939,«ՖԱՐՄԴՈՄ»,name_en,Farmdom LLC,transliterated,Pharmdom,medium,spelling,,false
 2360,,00459428,«ՏԻԿՈ ՀՈԼԴԻՆԳ»,nace,G 46,state_register,unknown,,one_unknown,,false
@@ -1664,9 +1675,12 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2458,,01306154,«ԱՐՄԻՖՈՒԴ»,nace,C 10,state_register,unknown,,one_unknown,,false
 2461,,00129804,«ԷՅ ԲԻ ՍԻ ՖԱՐՄԱՑԻԱ»,name_ru,Эй Би Си Фармация ООО,transliterated,АВС Фармация,medium,different,,false
 2462,,00921524,«ԿԱՅԾԱԿ-1»,nace,F 41,state_register,unknown,,one_unknown,,false
+2467,,02522157,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Ministry of Defence of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/49975583,false
+2467,,02522157,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Министерство обороны Республики Армения,high,different,https://e-register.moj.am/en/companies/49975583,false
 2468,,01507079,ՀՀ ԿԱ ԱԶԳԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_en,NATIONAL SECURITY SERVICE OF THE REPUBLICE OF ARMENIA STATE BODY,official,National Security Service of the Republic of Armenia,high,spelling,https://e-register.moj.am/en/companies/54406799,false
 2468,,01507079,ՀՀ ԿԱ ԱԶԳԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_ru,СЛУЖБА НАЦИОНАЛЬНОЙ БЕЗОПАСНОСТИ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,Служба национальной безопасности Республики Армения,high,spelling,https://e-register.moj.am/en/companies/54406799,false
-2472,,02204739,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_ru,Уголовно-исполнительная служба Министерства юстиции Республики Армения,translated,Пенитенциарная служба Министерства юстиции Республики Армения,high,spelling,,false
+2472,,02204739,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Penitentiary Service of the Ministry of Justice of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/10043358,false
+2472,,02204739,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Пенитенциарная служба Министерства юстиции Республики Армения,high,different,https://e-register.moj.am/en/companies/10043358,false
 2473,,02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,name_en,STATE BODY,official,Department of the Investigative Committee of the Republic of Armenia,medium,different,https://e-register.moj.am/en/companies/49151621,false
 2473,,02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Департамент Следственного комитета Республики Армения,medium,different,https://e-register.moj.am/en/companies/49151621,false
 2473,,02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,nace,M,state_register,O 84,high,different,,false
@@ -1677,23 +1691,37 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2477,,01840082,ՀՀ ՈՍՏ.ՃԱՆԱՊԱՐՀԱՅԻՆ ՈՍՏԻԿԱՆՈՒԹ.ԾԱՌԱՅ.,name_ru,Служба дорожной полиции Полиции Республики Армения,translated,Дорожно-патрульная служба полиции Республики Армения,medium,different,,false
 2478,,02593108,«ԵՐԵՎԱՆԻ ՔԱՂԱՔԱՊԵՏԱՐԱՆԻ ԱՇԽԱՏԱԿԱԶՄ» ՀԱՄԱՅՆՔԱՅԻՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ,name_en,Staff of the Yerevan Municipality Community Administrative Institution,translated,Staff of Yerevan Municipality,high,different,,false
 2478,,02593108,«ԵՐԵՎԱՆԻ ՔԱՂԱՔԱՊԵՏԱՐԱՆԻ ԱՇԽԱՏԱԿԱԶՄ» ՀԱՄԱՅՆՔԱՅԻՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ,name_ru,Общинное управленческое учреждение Аппарат мэрии Еревана,translated,Аппарат мэрии Еревана,high,different,,false
+2479,,02506634,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԴԱՏԱԽԱԶՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Prosecutor's Office of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/10024622,false
+2479,,02506634,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԴԱՏԱԽԱԶՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Прокуратура Республики Армения,high,different,https://e-register.moj.am/en/companies/10024622,false
+2480,,00008519,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԱՇԽԱՏԱԿԱԶՄ»,name_en,STATE BODY,official,Staff of the National Assembly of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39342449,false
+2480,,00008519,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԱՇԽԱՏԱԿԱԶՄ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Аппарат Национального собрания Республики Армения,high,different,https://e-register.moj.am/en/companies/39342449,false
 2482,,02511761,ՀՀ Ոստիկանության Երևան Քաղաքի Վարչություն,name_ru,Управление города Еревана Полиции Республики Армения,translated,Управление полиции города Еревана Республики Армения,high,spelling,,false
-2483,,02534328,«ԿԱԴԱՍՏՐԻ ԿՈՄԻՏԵ»,name_ru,Комитет кадастра,translated,Кадастровый комитет,high,different,,false
+2483,,02534328,«ԿԱԴԱՍՏՐԻ ԿՈՄԻՏԵ»,name_en,STATE BODY,official,Cadastre Committee,high,different,https://e-register.moj.am/en/companies/39109374,false
+2483,,02534328,«ԿԱԴԱՍՏՐԻ ԿՈՄԻՏԵ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Кадастровый комитет,high,different,https://e-register.moj.am/en/companies/39109374,false
 2485,,02629081,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՖԻՆԱՆՍՆԵՐԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,nace,M,state_register,O 84,high,different,,false
-2488,,02698732,"«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿՐԹՈՒԹՅԱՆ,ԳԻՏՈՒԹՅԱՆ, ՄՇԱԿՈՒՅԹԻ ԵՎ ՍՊՈՐՏԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»",name_en,"Ministry of Education, Science, Culture and Sports of the Republic of Armenia",translated,"Ministry of Education, Science, Culture and Sport of the Republic of Armenia",high,spelling,,false
+2488,,02698732,"«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿՐԹՈՒԹՅԱՆ,ԳԻՏՈՒԹՅԱՆ, ՄՇԱԿՈՒՅԹԻ ԵՎ ՍՊՈՐՏԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»",name_en,STATE BODY,official,"Ministry of Education, Science, Culture and Sport of the Republic of Armenia",high,different,https://e-register.moj.am/en/companies/51653660,false
+2488,,02698732,"«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿՐԹՈՒԹՅԱՆ,ԳԻՏՈՒԹՅԱՆ, ՄՇԱԿՈՒՅԹԻ ԵՎ ՍՊՈՐՏԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»",name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,"Министерство образования, науки, культуры и спорта Республики Армения",high,different,https://e-register.moj.am/en/companies/51653660,false
+2490,,01223338,«ՀԱՐԿԱԴԻՐ ԿԱՏԱՐՈՒՄՆ ԱՊԱՀՈՎՈՂ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Compulsory Enforcement Service,medium,different,https://e-register.moj.am/en/companies/10046233,false
+2490,,01223338,«ՀԱՐԿԱԴԻՐ ԿԱՏԱՐՈՒՄՆ ԱՊԱՀՈՎՈՂ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Служба принудительного исполнения,medium,different,https://e-register.moj.am/en/companies/10046233,false
 2491,,01569613,ՀՀ ՈՍՏԻԿԱՆՈՒԹՅԱՆ ԱՆՁՆԱԳՐԱՅԻՆ ԵՎ ՎԻԶԱՆԵՐԻ ՎԱՐՉՈՒԹՅՈՒՆ,name_ru,Паспортно-визовое управление Полиции Республики Армения,translated,Управление паспортов и виз полиции Республики Армения,high,different,,false
 2493,,02507509,«ՀՀ ԱԶԳԱՅԻՆ ՎԻՃԱԿԱԳՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԱՇԽԱՏԱԿԱԶՄ ՊԵՏԱԿԱՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ»,name_en,THE STATISTICAL COMMITTEE OF THE REPUBLIC OF ARMENIA STATE BODY,official,Staff of the National Statistical Service of the Republic of Armenia,medium,different,https://e-register.moj.am/en/companies/39123345,false
 2493,,02507509,«ՀՀ ԱԶԳԱՅԻՆ ՎԻՃԱԿԱԳՐԱԿԱՆ ԾԱՌԱՅՈՒԹՅԱՆ ԱՇԽԱՏԱԿԱԶՄ ՊԵՏԱԿԱՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ»,name_ru,СТАТИСТИЧЕСКИЙ КОМИТЕТ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,Аппарат Национальной статистической службы Республики Армения,medium,different,https://e-register.moj.am/en/companies/39123345,false
 2496,,02511702,ՀՀ ՈՍՏԻԿԱՆՈՒԹՅԱՆ ԿՕ և ՀՁ ՊԱՀՊԱՆՈՒԹՅԱՆ ԳՈՒՆԴ,name_en,KO and HDz Protection Regiment of the Police of the Republic of Armenia,translated,Police Protection Regiment KO and HZ of the Republic of Armenia,low,different,,false
 2496,,02511702,ՀՀ ՈՍՏԻԿԱՆՈՒԹՅԱՆ ԿՕ և ՀՁ ՊԱՀՊԱՆՈՒԹՅԱՆ ԳՈՒՆԴ,name_ru,Полк охраны КО и ХДз Полиции Республики Армения,translated,Полк охраны КО и ХЗ полиции Республики Армения,low,spelling,,false
-2499,,02565518,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱԿԱՆ ԱՐԴՅՈՒՆԱԲԵՐՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,name_ru,Министерство высокотехнологичной промышленности Республики Армения,translated,Министерство высокотехнологической промышленности Республики Армения,high,spelling,,false
+2498,,00454227,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՍՆՆԴԱՄԹԵՐՔԻ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,name_en,STATE BODY,official,Food Safety Inspection Body of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39381194,false
+2498,,00454227,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՍՆՆԴԱՄԹԵՐՔԻ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Инспекционный орган по безопасности пищевых продуктов Республики Армения,high,different,https://e-register.moj.am/en/companies/39381194,false
+2499,,02565518,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱԿԱՆ ԱՐԴՅՈՒՆԱԲԵՐՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Ministry of High-Tech Industry of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39056034,false
+2499,,02565518,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱԿԱՆ ԱՐԴՅՈՒՆԱԲԵՐՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Министерство высокотехнологической промышленности Республики Армения,high,different,https://e-register.moj.am/en/companies/39056034,false
 2504,,02536701,ԱՇԽԱՏ.ԵՎ ԶԲԱՂՎԱԾ.ՀԱՆՐԱՊ.ԾԱՌԱՅ.,name_en,Republican Service of Labour and Employment,translated,Republican Labour and Employment Service,low,different,,false
 2505,,02590728,«ՎԻՎԱՌՈ ԲԵԹԻՆԳ»,name_ru,Виваро Беттинг ООО,known_brand,Виваро Бетинг,medium,spelling,,false
-2506,,00061508,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՇՎԵՔՆՆԻՉ ՊԱԼԱՏ»,name_ru,Аудиторская палата Республики Армения,translated,Контрольная палата Республики Армения,high,different,,false
+2506,,00061508,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՇՎԵՔՆՆԻՉ ՊԱԼԱՏ»,name_en,STATE BODY,official,Audit Chamber of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39267469,false
+2506,,00061508,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՇՎԵՔՆՆԻՉ ՊԱԼԱՏ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Контрольная палата Республики Армения,high,different,https://e-register.moj.am/en/companies/39267469,false
 2507,,02639318,«ԱԿՎԻԼՈՆ ԹՐԵՅԴ»,name_en,Akvilon Trade CJSC,transliterated,Aquilon Trade,medium,spelling,,false
 2510,,01510288,«ՆՈՒՇԻԿՅԱՆ ԱՍՈՑԻԱՑԻԱ»,name_ru,Нушикян Ассоциация ООО,transliterated,Ассоциация Нушикян,medium,different,,false
-2511,,00189782,"«ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ, ՏԵԽՆԻԿԱԿԱՆ ԵՎ ՀՐԴԵՀԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»",name_ru,"Инспекционный орган по градостроительству, технической и пожарной безопасности",translated,Инспекционный орган по техническому и пожарной безопасности в градостроительстве,low,different,,false
-2512,,00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,name_ru,Инспекционный орган здравоохранения и труда Республики Армения,translated,Инспекционный орган по здравоохранению и труду Республики Армения,high,spelling,,false
+2511,,00189782,"«ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ, ՏԵԽՆԻԿԱԿԱՆ ԵՎ ՀՐԴԵՀԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»",name_en,STATE BODY,official,Urban Development Technical and Fire Safety Inspection Body,low,different,https://e-register.moj.am/en/companies/51260317,false
+2511,,00189782,"«ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ, ՏԵԽՆԻԿԱԿԱՆ ԵՎ ՀՐԴԵՀԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»",name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Инспекционный орган по техническому и пожарной безопасности в градостроительстве,low,different,https://e-register.moj.am/en/companies/51260317,false
+2512,,00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,name_en,STATE BODY,official,Health and Labour Inspection Body of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/51404104,false
+2512,,00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Инспекционный орган по здравоохранению и труду Республики Армения,high,different,https://e-register.moj.am/en/companies/51404104,false
 2512,,00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,nace,Q,state_register,O 84,medium,different,,false
 2513,,00160079,«ՍԱԲԱՐԿՈ»,nace,R 92,state_register,unknown,,one_unknown,,false
 2515,,00213885,«ՍԵՎՆ ԳՐՈՒՊ»,name_en,SEVEN GROUP LLC,transliterated,Sevn Group,low,spelling,,false
@@ -1702,10 +1730,14 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2520,,00006505,«ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՆԱԽԱԳԱՀԻ ԱՇԽԱՏԱԿԱԶՄ»,name_en,Staff of the President of the Republic,translated,Staff of the President of the Republic of Armenia,high,spelling,,false
 2520,,00006505,«ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՆԱԽԱԳԱՀԻ ԱՇԽԱՏԱԿԱԶՄ»,name_ru,Аппарат Президента Республики,translated,Аппарат президента Республики Армения,high,spelling,,false
 2521,,37489811,ԴԵՐԵՆԻԿ ՀԱՅՐԱՊԵՏՅԱՆ ԳԱՐԵԳԻՆԻ,nace,J 63,state_register,unknown,,one_unknown,,false
+2522,,00806709,«ՍԱՐԻԲԵԿՅԱՆ ՄԻՋԱԶԳԱՅԻՆ ԲԺՇԿԱԿԱՆ ՀԱՄԱԼՍԱՐԱՆ»,name_en,SARIBEKYAN MIJAZGAYIN BZHSHKAKAN HAMALSARAN P/C,official,Saribekyan International Medical University,high,different,https://e-register.moj.am/en/companies/28473148,false
+2522,,00806709,«ՍԱՐԻԲԵԿՅԱՆ ՄԻՋԱԶԳԱՅԻՆ ԲԺՇԿԱԿԱՆ ՀԱՄԱԼՍԱՐԱՆ»,name_ru,САРИБЕКЙАН МИДЖАЗГАЙИН БЖШКАКАН ХАМАЛСАРАН П/К,official,Международный медицинский университет Сарибекяна,high,different,https://e-register.moj.am/en/companies/28473148,false
 2525,,02669702,«ՎԵԻՐ ՄԻՆԵՐԱԼԶ ԱՐՄԵՆԻԱ»,name_ru,Веир Минералз Армения ООО,known_brand,Вейр Минералс Армения,medium,spelling,,false
 2525,,02669702,«ՎԵԻՐ ՄԻՆԵՐԱԼԶ ԱՐՄԵՆԻԱ»,nace,B,state_register,unknown,,one_unknown,,false
 2526,,02605138,«ՍՕՍ ՍԻՍԹԵՄՍ»,nace,N,model_knowledge,unknown,,one_unknown,,false
 2527,,00073882,«ԻՏԱՐԿՈ ՔՈՆՍԹՐԱՔՇՆ»,name_en,Itarco Construction CJSC,known_brand,Itarko Construction,medium,spelling,,false
+2529,,02589128,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՏՈՒԿ ՔՆՆՉԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_en,STATE BODY,official,Special Investigation Service of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39277686,false
+2529,,02589128,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՏՈՒԿ ՔՆՆՉԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Специальная следственная служба Республики Армения,high,different,https://e-register.moj.am/en/companies/39277686,false
 2530,,01564591,«ԻՌ-ՎԻՆԳ»,name_en,Ir-Ving LLC,transliterated,IR-Wing,low,spelling,,false
 2532,,08404767,ՀՀ ԳԵՂԱՐՔՈՒՆԻՔԻ ՄԱՐԶՊԵՏԱՐ.ԱՇԽԱՏԱԿԱԶՄ,name_ru,Аппарат администрации Гегаркуникской области Республики Армения,translated,Аппарат областной администрации Гегаркуника Республики Армения,high,spelling,,false
 2533,,05507437,«ՀՀ ՇԻՐԱԿԻ ՄԱՐԶՊԵՏԱՐԱՆԻ ԱՇԽԱՏԱԿԱԶՄ» ՊԵՏԱԿԱՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ,name_en,Staff of the Shirak Regional Administration of the Republic of Armenia State Administrative Institution,translated,Staff of the Shirak Regional Administration of the Republic of Armenia,high,spelling,,false
@@ -1736,6 +1768,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2576,,02248584,«ԹԵՈՖԱՐՄԱ»,nace,G,model_knowledge,unknown,,one_unknown,,false
 2579,,03809635,«ՍԱՐԿՈՊ» ՀԱՅ-ՌՈՒՍԱԿԱՆ ՀԱՄԱՏԵՂ ՁԵՌՆԱՐԿՈՒԹՅՈՒՆ,name_ru,Армяно-российское совместное предприятие Саркоп ООО,transliterated,Саркоп Армяно-российское совместное предприятие,medium,spelling,,false
 2582,,02573694,«ՄՈՍԿՈՎՅԱՆ ԻՆՎԵՍՏԻՑԻՈՆ ՇԻՆԱՐԱՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅՈՒՆ-Ք.ԵՐԵՎԱՆ»,name_ru,Московская инвестиционно-строительная компания - г. Ереван ООО,translated,Московская инвестиционная строительная компания - г. Ереван,medium,spelling,,false
+2585,,02508235,«ՀԱՅԱՍՏԱՆԻ ՊԵՏԱԿԱՆ ԱԶԳԱՅԻՆ ԱԿԱԴԵՄԻԱԿԱՆ ԵՐԳՉԱԽՈՒՄԲ»,name_en,HOVH. CHEQIJYANI ANVAN HAYASTANI AZGAYIN AKADEMIAKAN ERGCHAKHUMB SNCO,official,State National Academic Choir of Armenia,medium,different,https://e-register.moj.am/en/companies/10008578,false
+2585,,02508235,«ՀԱՅԱՍՏԱՆԻ ՊԵՏԱԿԱՆ ԱԶԳԱՅԻՆ ԱԿԱԴԵՄԻԱԿԱՆ ԵՐԳՉԱԽՈՒՄԲ»,name_ru,ХОВХ. ЧЕКИДЖЙАНИ АНВАН ХАЙАСТАНИ АЗГАЙИН АКАДЕМИАКАН ЕРГЧАХУМБ ГНКО,official,Государственный национальный академический хор Армении,medium,different,https://e-register.moj.am/en/companies/10008578,false
 2586,,02510974,«Հ.ՊԱՐՈՆՅԱՆԻ ԱՆՎԱՆ ԵՐԱԺՇՏԱԿԱՆ ԿՈՄԵԴԻԱՅԻ ՊԵՏԱԿԱՆ ԹԱՏՐՈՆ»,name_en,H. Paronyan State Musical Comedy Theatre SNCO,translated,Hakob Paronyan State Musical Comedy Theatre,medium,spelling,,false
 2586,,02510974,«Հ.ՊԱՐՈՆՅԱՆԻ ԱՆՎԱՆ ԵՐԱԺՇՏԱԿԱՆ ԿՈՄԵԴԻԱՅԻ ՊԵՏԱԿԱՆ ԹԱՏՐՈՆ»,name_ru,Государственный театр музыкальной комедии имени А. Пароняна ГНКО,translated,Государственный театр музыкальной комедии имени Акопа Пароняна,medium,spelling,,false
 2587,,02613926,«ՀՍԿԻՉ-ԴՐԱՄԱՐԿՂԱՅԻՆ ՄԵՔԵՆԱՆԵՐԻ ՆԵՐԴՐՄԱՆ ԳՐԱՍԵՆՅԱԿ»,name_ru,Офис по внедрению контрольно-кассовых машин ГНКО,translated,Бюро по внедрению контрольно-кассовых машин,medium,spelling,,false
@@ -1784,8 +1818,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2661,,02679223,«ԷԼԵԿՏՐՈՍԵՎԿԱՎՄՈՆՏԱԺ» ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅԱՆ ԿՈՐՊՈՐԱՑԻԱ» ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_en,Armenian Branch of Corporation of Joint-Stock Company Elektrosevkavmontazh,known_brand,Armenian Branch of Electrosevkavmontazh Corporation,medium,different,,false
 2661,,02679223,«ԷԼԵԿՏՐՈՍԵՎԿԱՎՄՈՆՏԱԺ» ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅԱՆ ԿՈՐՊՈՐԱՑԻԱ» ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_ru,Армянский филиал Корпорации акционерной компании Электросевкавмонтаж,known_brand,Армянский филиал корпорации Электросевкавмонтаж,medium,spelling,,false
 2664,,02610686,«ԷՅ ՋԻ ԳՐՈՒՊ»,nace,F 41,state_register,unknown,,one_unknown,,false
-2666,,02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,name_en,BRANCH OF FICHTNER GMBH & CO.KG IN ARMENIA,known_brand,Armenian Branch of Fichtner GmbH & Co. KG,high,different,,false
-2666,,02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,name_ru,Филиал Фихтнер ГмбХ и Ко. КГ в Армении,known_brand,Армянский филиал Фихтнер ГмбХ энд Ко. КГ,high,different,,false
+2666,,02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,name_en,BRANCH OF FICHTNER GMBH & CO.KG IN ARMENIA FCBR,official,Armenian Branch of Fichtner GmbH & Co. KG,high,different,https://e-register.moj.am/en/companies/50569116,false
+2666,,02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,name_ru,ИKОТ,official,Армянский филиал Фихтнер ГмбХ энд Ко. КГ,high,different,https://e-register.moj.am/en/companies/50569116,false
 2668,,01544468,«ԼՈԿԱԼ ԴԻՎԵԼՈՓԸՐԶ»,name_ru,Локал Девелоперс ООО,transliterated,Локал Дивелоперз,medium,spelling,,false
 2668,,01544468,«ԼՈԿԱԼ ԴԻՎԵԼՈՓԸՐԶ»,nace,F,model_knowledge,unknown,,one_unknown,,false
 2669,,08612566,«ԱՄԱ ԿՈՄՊՐԵՍՈՐ» ՀԱՄԱՏԵՂ ՁԵՌՆԱՐԿՈՒԹՅՈՒՆ,name_ru,Совместное предприятие Ама Компрессор ООО,transliterated,Ама Компрессор Совместное предприятие,medium,different,,false
@@ -1829,7 +1863,9 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2723,,06600269,«ԹՈՒՄԱՆՅԱՆԻ ՃԱՆԱՊԱՐՀԱՇԻՆԱՐԱՐԱԿԱՆ ՇԱՀԱԳՈՐԾՄԱՆ ՁԵՌՆԱՐԿՈՒԹՅՈՒՆ»,name_ru,Туманянское дорожно-строительное эксплуатационное предприятие ОАО,translated,Туманянское дорожно-строительное и эксплуатационное предприятие,medium,spelling,,false
 2725,,00096345,«ՄԱԿԱԴԱՄԻԱՆ ԱՌ»,name_en,Macadamian AR CJSC,known_brand,Makadamian AR,low,spelling,,false
 2725,,00096345,«ՄԱԿԱԴԱՄԻԱՆ ԱՌ»,nace,J,model_knowledge,unknown,,one_unknown,,false
-2730,,00006788,«ՆԱՀԱՊԵՏՅԱՆ ԵՎ ԳՈՐԾԸՆԿԵՐՆԵՐ»,name_ru,Наапетян и партнёры ООО,transliterated,Нахапетян и партнёры,medium,spelling,,false
+2730,,00006788,«ՆԱՀԱՊԵՏՅԱՆ ԵՎ ԳՈՐԾԸՆԿԵՐՆԵՐ»,name_ru,НАГАПЕТЯН И ПАРТНЕРЫ ООО,official,Нахапетян и партнёры,medium,spelling,https://e-register.moj.am/en/companies/28516419,false
+2731,,02531594,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ ԿԱՐԳԱՎՈՐՈՂ ՀԱՆՁՆԱԺՈՂՈՎ»,name_en,STATE BODY,official,Public Services Regulatory Commission of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/10038587,false
+2731,,02531594,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ ԿԱՐԳԱՎՈՐՈՂ ՀԱՆՁՆԱԺՈՂՈՎ»,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Комиссия по регулированию общественных услуг Республики Армения,high,different,https://e-register.moj.am/en/companies/10038587,false
 2732,,02568463,«ՍՊԱՍԱՐԿՈՒՄ »,name_en,Servicing SNCO,translated,Service,low,different,,false
 2733,,03810263,«ԱԳԱԹԱՏ-ԳՈԼԴ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 2736,,01557322,«ԷԼ ԷՄ ՕԻԼ»,name_ru,Эл Эм Ойл ООО,transliterated,ЛМ Ойл,medium,spelling,,false
@@ -1892,8 +1928,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2840,,00054719,«ՇԻՐԱԿԻ ՏՈՒՆ»,name_en,House of Shirak LLC,translated,Shirak House,low,different,,false
 2842,,00874031,«ՄԵԳԱ-ՄԵԴ»,nace,C 32,state_register,unknown,,one_unknown,,false
 2845,,06953738,«ՎԱՆ ՇԻՆԱՆՅՈՒԹ»,nace,G 46,state_register,F 41,low,different,,false
-2849,,01008638,ՀՀ ԳԱԱ ՕՐԳԱՆԱԿԱՆ ԵՎ ԴԵՂԱԳՈՐԾԱԿԱՆ ՔԻՄԻԱՅԻ ԳԻՏԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿԵՆՏՐՈՆ,name_en,Scientific Technological Centre of Organic and Pharmaceutical Chemistry of the National Academy of Sciences of the Republic of Armenia SNCO,translated,Scientific and Technological Centre of Organic and Pharmaceutical Chemistry of the National Academy of Sciences of the Republic of Armenia,high,spelling,,false
-2849,,01008638,ՀՀ ԳԱԱ ՕՐԳԱՆԱԿԱՆ ԵՎ ԴԵՂԱԳՈՐԾԱԿԱՆ ՔԻՄԻԱՅԻ ԳԻՏԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿԵՆՏՐՈՆ,name_ru,Научно-технологический центр органической и фармацевтической химии Национальной академии наук Республики Армения ГНКО,translated,Научно-технологический центр органической и фармацевтической химии НАН Республики Армения,high,spelling,,false
+2849,,01008638,ՀՀ ԳԱԱ ՕՐԳԱՆԱԿԱՆ ԵՎ ԴԵՂԱԳՈՐԾԱԿԱՆ ՔԻՄԻԱՅԻ ԳԻՏԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿԵՆՏՐՈՆ,name_en,ORGANAKAN EV DEGHAGORTSAKAN QIMIAYI GITATEKHNOLOGIAKAN KENTRON SNCO,official,Scientific and Technological Centre of Organic and Pharmaceutical Chemistry of the National Academy of Sciences of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39254917,false
+2849,,01008638,ՀՀ ԳԱԱ ՕՐԳԱՆԱԿԱՆ ԵՎ ԴԵՂԱԳՈՐԾԱԿԱՆ ՔԻՄԻԱՅԻ ԳԻՏԱՏԵԽՆՈԼՈԳԻԱԿԱՆ ԿԵՆՏՐՈՆ,name_ru,ОРГАНАКАН ЕВ ДЕГХАГОРЦАКАН КИМИАЙИ ГИТАТЕХНОЛОГИАКАН КЕНТРОН ГНКО,official,Научно-технологический центр органической и фармацевтической химии НАН Республики Армения,high,different,https://e-register.moj.am/en/companies/39254917,false
 2851,,02201216,«ԵՐԵՎԱՆԻ ՄԻԿՐՈԱՎՏՈԲՈՒՍԱՅԻՆ ՈՒԱՏ»,name_en,Yerevan Minibus Passenger Motor Transport Enterprise CJSC,translated,Yerevan Minibus UAT,low,different,,false
 2851,,02201216,«ԵՐԵՎԱՆԻ ՄԻԿՐՈԱՎՏՈԲՈՒՍԱՅԻՆ ՈՒԱՏ»,name_ru,Ереванское микроавтобусное пассажирское автотранспортное предприятие ЗАО,translated,Ереванский микроавтобусный УАТ,low,different,,false
 2855,,00459513,«ՊԱՐՍ»,nace,F 43,state_register,unknown,,one_unknown,,false

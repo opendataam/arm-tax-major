@@ -67,10 +67,10 @@ English and Russian names and the industry are **generated reference data, not o
 
 | method | meaning | rows |
 |---|---|---:|
-| `official` | printed by the State Register of Legal Entities (207 read on its site, 1,438 taken from its snapshot of 22 November 2023) or by the Central Bank (16); `source_url` names the page | 1,661 |
-| `known_brand` | an established brand, written the way the company itself writes it | 329 |
-| `translated` | a descriptive name translated by meaning | 287 |
-| `transliterated` | a proper name transcribed from the Armenian spelling | 860 |
+| `official` | checked on the State Register site on 16 December 2026 (1,675), retained from its snapshot of 22 November 2023 (11) or printed by the Central Bank (16); `source_url` names the page | 1,702 |
+| `known_brand` | an established brand, written the way the company itself writes it | 324 |
+| `translated` | a descriptive name translated by meaning | 265 |
+| `transliterated` | a proper name transcribed from the Armenian spelling | 846 |
 
 A Russian name of a Latin brand follows one rule: the Russian name registered in the State Register; failing that, the form the company itself uses in Russian; failing that, a Cyrillic transcription of the Armenian spelling (`ԴԻՋԻԹԵՅՆ` → `Диджитейн`), except for spellings long established in Russian (`Филип Моррис`, `Тойота`). `official` rows keep the printed wording without quotation marks; the other rows put the abbreviated legal form after the name (`LLC`, `ООО`). A name taken from the snapshot gets its legal form from the register's own field unless the registered name states it already, and a drafted name beyond the pilot gets the form the register records (`SP`, `ИП` for a sole proprietor); where the form has no settled abbreviation or the register has no record, the name stands without a form.
 
@@ -86,7 +86,7 @@ A Russian name of a Latin brand follows one rule: the Russian name registered in
 | `model_knowledge` | general knowledge of the language model that drafted the row; no page was read | 629 |
 | `unknown` | examined and deliberately left without a label | 1,083 |
 
-An `unknown` is preferred to a guess. A conglomerate gets its main activity and a note. The tax mix is never the basis of a label: `v_sector_tax_mix_check` only lists labels that look odd against it. `second_pass.csv` is an independent second draft of the names and sectors, and `review_queue.csv` lists every disagreement between the two drafts (2,091 rows) for a person to settle. `review_sample.csv` (ranks 1–100 and a fixed random draw of 100 from the rest) and `uncertain_rows.csv` (1,663 rows that mark themselves as doubtful: `unknown` or `low` sectors, unconfirmed spellings) show where a hand check should start. None of these four files is loaded into the database.
+An `unknown` is preferred to a guess. A conglomerate gets its main activity and a note. The tax mix is never the basis of a label: `v_sector_tax_mix_check` only lists labels that look odd against it. `second_pass.csv` is an independent second draft of the names and sectors, and `review_queue.csv` lists every disagreement between the two drafts (2,127 rows) for a person to settle. `review_sample.csv` (ranks 1–100 and a fixed random draw of 100 from the rest) and `uncertain_rows.csv` (1,659 rows that mark themselves as doubtful: `unknown` or `low` sectors, unconfirmed spellings) show where a hand check should start. None of these four files is loaded into the database.
 
 `v_major_taxpayer` and `v_major_taxpayer_latest` keep their columns and add `taxpayer_name_en`, `taxpayer_name_ru`, `taxpayer_name_method`, `nace_section`, `nace_division`, `sector_hy/en/ru` and `sector_basis`; the name columns are filled for every taxpayer of the reference files, and `nace_section` is null where `sector_basis` is `unknown`. `v_taxpayer` joins `dim_taxpayer` with both reference tables.
 
