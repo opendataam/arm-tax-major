@@ -520,7 +520,7 @@ Persistent Armenian-English-Russian translation memory. A translation is not hum
 
 ## Data quality
 
-### `qc_summary` (table, 40 rows)
+### `qc_summary` (table, 43 rows)
 
 Data quality checks executed during every build.
 
