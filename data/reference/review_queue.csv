@@ -679,22 +679,30 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 850,438652.631,00442109,«ԳԵՊՈՏԱՆԻՔ»,nace,G 46,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/gepotaniq/7064,false
 851,437366.27599999995,00437976,«ՍՊԻՐԻՏ ՄԱՐԿԵՏ»,nace,G 47,web_source,unknown,,one_unknown,https://top10armenia.com/listing/spirit-market-%D5%BD%D5%BA%D5%AB%D6%80%D5%AB%D5%BF-%D5%B4%D5%A1%D6%80%D5%AF%D5%A5%D5%BF-%D5%A1%D5%AC%D5%AF%D5%B8%D5%B0%D5%B8%D5%AC/,false
 852,435865.93000000005,02854809,«ՇԱՐՄԱԽ»,nace,G 47,web_source,unknown,,one_unknown,https://www.sharmakh.com/,false
+853,435520.048,03523228,ԿՎԱԴՐԱՏ,nace,F 41,web_source,unknown,,one_unknown,https://arlis.am/hy/acts/98976/download/act,false
 856,434283.29699999996,00650292,«ԻՄՄՈՒՆՈՖԱՐՄ»,name_en,Immunofarm LLC,transliterated,Immunopharm,medium,spelling,,false
 856,434283.29699999996,00650292,«ԻՄՄՈՒՆՈՖԱՐՄ»,nace,G,model_knowledge,unknown,,one_unknown,,false
 857,433934.1979999999,00927374,ԲՈՒՏԵԽ,name_en,BOOTECH CJSC,transliterated,Butech,low,different,,false
 857,433934.1979999999,00927374,ԲՈՒՏԵԽ,nace,J 62,state_register,unknown,,one_unknown,,false
 858,433874.627,00456619,«ՊԵՆՈՏԵՔՍ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/penotex/36487,false
+860,432882.038,00027261,ՏԱՃԱՏ-62,nace,F 41,web_source,unknown,,one_unknown,https://idbank.am/documents/Constructors.pdf,false
+861,432553.026,00183916,ՍԱՐԿԻՍՍԻԱՆ,nace,C 32,web_source,unknown,,one_unknown,https://www.tendata.com/en/supplier/m-s-sarkissian-llc-ARMN109e8d18601467f2717827c9ad8fcc72.html,false
 862,432339.43299999996,02695279,«ԼԵՆԴՄԱՐԿ ԿԱՊԻՏԱԼ» ՓԲԸ,name_ru,Лендмарк Капитал,transliterated,Лэндмарк Кэпитал,medium,spelling,,false
 862,432339.43299999996,02695279,«ԼԵՆԴՄԱՐԿ ԿԱՊԻՏԱԼ» ՓԲԸ,nace,K 66,licence_register,unknown,,one_unknown,https://www.cba.am/en/licensed-investment-companies/,false
 863,432289.51399999997,02507472,ԼԵՌՆԱՄԵՏԱԼՈՒՐԳԻԱՅԻ ԻՆՍՏԻՏՈՒՏ,name_en,Institute of Mining and Metallurgy CJSC,translated,Institute of Mining Metallurgy,medium,spelling,,false
 863,432289.51399999997,02507472,ԼԵՌՆԱՄԵՏԱԼՈՒՐԳԻԱՅԻ ԻՆՍՏԻՏՈՒՏ,name_ru,Горно-металлургический институт ЗАО,translated,Институт горной металлургии,medium,different,,false
 864,431545.6933,00811543,ԵՐԵՎԱՆԻ «ՇԱՄՊԱՅՆ ԳԻՆԻՆԵՐԻ ԳՈՐԾԱՐԱՆ»,name_en,Yerevan Champagne Wines Factory OJSC,translated,Yerevan Champagne Wines Plant,high,spelling,,false
+865,429163.101,01285958,«ՄԱՅ ԿՈՖԵ»,nace,I 56,web_source,unknown,,one_unknown,https://2gis.am/en/yerevan/firm/70000001093356438,false
 866,428489.58650000003,00149155,ԹԱՅԳՐ ԳՐՈՒՊ,nace,N 81,state_register,unknown,,one_unknown,,false
+868,427665.811,02259925,«ՍՈՎԹ ՊԱՊԻՐՈՒՍ»,nace,C 17,web_source,unknown,,one_unknown,https://www.softpapyrus.am/,false
 869,426340.516,00152889,ԴԻ ՕՀՄ ԷՆԵՐՋԻ,nace,F,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/ohm-energy/42169,false
 870,426187.265,00449931,«ՄԻՍՏՐ Ա.Լ.»,name_en,Mistr A.L. LLC,transliterated,Mister A.L.,medium,spelling,,false
 870,426187.265,00449931,«ՄԻՍՏՐ Ա.Լ.»,name_ru,Мистр А.Л. ООО,transliterated,Мистер А.Л.,medium,spelling,,false
+871,424880.719,01513552,ՀՈՐԻԶՈՆ,nace,F 42,web_source,unknown,,one_unknown,https://www.construction.am/arm/companies/horizon-llc/,false
+872,423949.63600000006,02703257,«ԲԼՅՈՒՄԱՐՏ»,nace,G 46,web_source,unknown,,one_unknown,https://blumart.am/en/,false
 874,423163.734,00495495,ԱՐԱՐՏ ԻՄՊՈՐՏ,name_en,ARART IMPORT LLC,transliterated,Ararat Import,high,spelling,,false
 874,423163.734,00495495,ԱՐԱՐՏ ԻՄՊՈՐՏ,name_ru,Арарт Импорт ООО,transliterated,Арарат Импорт,high,spelling,,false
+874,423163.734,00495495,ԱՐԱՐՏ ԻՄՊՈՐՏ,nace,G 46,web_source,unknown,,one_unknown,https://www.tendata.com/en/buyer/%D5%A1%D6%80%D5%A1%D6%80%D5%BF-%D5%AB%D5%B4%D5%BA%D5%B8%D6%80%D5%BF-%D5%BD%D5%BA%D5%A8-ARMIc183964d5633208a7a12cae3cc9d56e0.html,false
 876,422262.85699999996,00459729,«ԻՆՏԵՐՖՈՒՌ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/interfur/59613,false
 877,421917.34300000005,02554555,«ԳՈԼԴԵՆ ՓԵԼԻՍ» ՀՅՈՒՐԱՆՈՑ»,name_en,Golden Palace Hotel LLC,known_brand,Golden Felis Hotel,medium,different,,false
 877,421917.34300000005,02554555,«ԳՈԼԴԵՆ ՓԵԼԻՍ» ՀՅՈՒՐԱՆՈՑ»,name_ru,Отель Голден Палас ООО,known_brand,Голден Фелис Отель,medium,different,,false
@@ -702,11 +710,13 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 880,420714.97199999995,00077257,«ԴՈՄ- ԴԵՆԻԵԼ»,name_ru,Дом-Дэниел ООО,transliterated,Дом-Даниэль,medium,different,,false
 880,420714.97199999995,00077257,«ԴՈՄ- ԴԵՆԻԵԼ»,nace,J 62,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/dom-daniel/5461,false
 881,420249.82899999997,09100676,«ՎԱՅՔԻ ՃԱՆԱՊԱՐՀՆԵՐԻ ՇԱՀԱԳՈՐԾՄԱՆ ԵՎ ՇԻՆԱՐԱՐԱԿԱՆ» ՓԲԸ,name_ru,Эксплуатация и строительство дорог Вайка ЗАО,translated,Вайкская дорожно-эксплуатационная и строительная компания,medium,different,,false
+883,420061.695,01562313,«ՏՈՉ-ՄԱՍՏԵՐ»,nace,C 33,web_source,unknown,,one_unknown,https://touchmaster.am/,false
 884,420040.93899999995,02862263,ՍԱՐԻԼԱՆՋ ԲՈՒԻԼԴԻՆԳ,nace,F 41,state_register,unknown,,one_unknown,,false
 886,419065.613,02861862,«ԷՔՍ ԹԻ ԷՔՍ ԹԵՔՆՈԼՈՋԻ ՍՈԼՅՈՒՇՆՍ»,name_ru,Экс-Ти-Экс Текнолоджи Солюшнс ООО,known_brand,ИксТиИкс Технолоджи Солюшнс,medium,spelling,,false
 886,419065.613,02861862,«ԷՔՍ ԹԻ ԷՔՍ ԹԵՔՆՈԼՈՋԻ ՍՈԼՅՈՒՇՆՍ»,nace,M,state_register,unknown,,one_unknown,,false
 887,418035.14600000007,02242529,«ՅՈՒՆԻՔԻՄ»,name_en,Unichem LLC,transliterated,Unikim,low,different,,false
 887,418035.14600000007,02242529,«ՅՈՒՆԻՔԻՄ»,name_ru,Юнихим ООО,transliterated,Юниким,low,spelling,,false
+887,418035.14600000007,02242529,«ՅՈՒՆԻՔԻՄ»,nace,G 46,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/unichem-industrial-chemicals-and-paints-importation-company/6085/,false
 888,417917.83,00400952,ՎԼԱԴ ՀԱԿՈԲՅԱՆԻ ԱՆՎԱՆ «ՀԱՄԱԿՑՎԱԾ ԿԵՐԵՐԻ ԳՈՐԾԱՐԱՆ»,name_en,Compound Feed Plant named after Vlad Hakobyan CJSC,translated,Combined Feed Factory named after Vlad Hakobyan,high,spelling,,false
 889,417235.557,02865056,«ՏՈՒԿԱՆԱ ՍՈԼՅՈՒՇՆՍ»,name_en,TUCANA SOLUTIONS LLC,transliterated,Tukana Solutions,medium,spelling,,false
 889,417235.557,02865056,«ՏՈՒԿԱՆԱ ՍՈԼՅՈՒՇՆՍ»,nace,M 71,state_register,unknown,,one_unknown,,false
@@ -715,30 +725,44 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 892,416355.758,02669617,«ՄՈՒԼՏԻ ՈՒԵԼՆԵՍ» ԿԵՆՏՐՈՆ,nace,R 93,state_register,S 96,low,different,,false
 893,415903.786,02630441,«ԲԻՎԱՔ ՀԱՅԱՍՏԱՆ»,name_en,BIVAC Armenia CJSC,known_brand,Bivak Armenia,medium,spelling,,false
 893,415903.786,02630441,«ԲԻՎԱՔ ՀԱՅԱՍՏԱՆ»,nace,M,model_knowledge,unknown,,one_unknown,,false
+894,415419.91099999996,02561171,ԱՄԻԴԱ,nace,Q 86,web_source,unknown,,one_unknown,https://www.yell.am/-AMIDA-LLC-AVANTA-MEDICAL-CENTER-2380,false
 896,415327.535,00470272,ԿԱՍԿԱԴ ԷՆԵՐԳՈ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ,name_en,Armenian Branch of Kaskad-Energo,known_brand,Cascade Energo Armenian Branch,medium,different,,false
 896,415327.535,00470272,ԿԱՍԿԱԴ ԷՆԵՐԳՈ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ,name_ru,Армянский филиал Каскад-Энерго,known_brand,Каскад Энерго армянский филиал,medium,different,,false
 896,415327.535,00470272,ԿԱՍԿԱԴ ԷՆԵՐԳՈ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ,nace,F 42,state_register,unknown,,one_unknown,,false
 897,415050.553,00100623,«ՆԻԿՕ ԻՆԹԵՐՆԵՅՇՆԼ»,name_ru,Нико Интернейшнл ООО,transliterated,Нико Интернешнл,medium,spelling,,false
+897,415050.553,00100623,«ՆԻԿՕ ԻՆԹԵՐՆԵՅՇՆԼ»,nace,G 47,web_source,unknown,,one_unknown,https://niko.am/,false
 899,414997.105,05018568,ԳԱՎԱ,nace,G 47,state_register,unknown,,one_unknown,,false
+901,414406.414,00486633,«ԱՅՍ ՖԻՇ»,nace,G 47,web_source,unknown,,one_unknown,https://icefish.am/,false
+902,413952.58999999997,00882425,ԱՄԵՐԻՔԱՆ ԳԼՈԲԱԼ ԳՐՈՒՓ,nace,H 52,web_source,unknown,,one_unknown,https://americanglobalgroup.com/,false
 903,413574.25,00216102,«ՓՌԱՅՄ ՄՈԹՈՐՍ»,nace,G 45,name_keyword,unknown,,one_unknown,,false
 904,413446.947,02612321,«ԶԵՆՆԻ»,nace,C 15,state_register,unknown,,one_unknown,,false
 905,413061.713,06956254,ԳՅՈՒԼԲԵՆԿՅԱՆ 30,nace,I 55,state_register,unknown,,one_unknown,,false
+909,411050.162,05016168,«ԿԱՏՐԱՆ»,nace,G 46,web_source,unknown,,one_unknown,https://armseafood.am/index(eng).html,false
 910,409032.316,03552319,ԴԻ ՓԻ ԷՄ,nace,M 74,state_register,unknown,,one_unknown,,false
 912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_en,SERVICE FOR THE MANAGEMENT OF MONUMENTS AND ARCHAEOLOGICAL SITE MUSEUMS SNCO,official,Service for the Protection of Historical and Cultural Reserves-Museums and Historical Environment,medium,different,https://e-register.moj.am/en/companies/10021262,false
 912,407455.051,02511401,ՊԱՏՄԱՄՇԱԿՈՒԹԱՅԻՆ ԱՐԳԵԼՈՑ-ԹԱՆԳԱՐԱՆՆԵՐԻ ԵՎ ՊԱՏՄԱԿԱՆ ՄԻՋԱՎԱՅՐԻ ՊԱՀՊԱՆՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ,name_ru,СЛУЖБА УПРАВЛЕНИЯ ПАМЯТНИКАМИ И АРХЕОЛОГИЧЕСКИМИ МУЗЕЯМИ ГНКО,official,Служба охраны историко-культурных заповедников-музеев и исторической среды,medium,different,https://e-register.moj.am/en/companies/10021262,false
 913,407437.272,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,name_en,Farm Nairi LLC,transliterated,Pharm Nairi,medium,spelling,,false
+913,407437.272,00105694,«ՖԱՐՄ ՆԱԻՐԻ»,nace,G 46,web_source,unknown,,one_unknown,https://www.spyur.am/am/companies/pharm-nairi/55062/,false
 914,406848.155,00868357,ԷՖ ՆԵԹ,nace,J,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/f-net-telecom/28367,false
 916,404606.131,01000327,ՏԵՔՍՈՒՈՐԼԴ,name_ru,Тексуорлд ООО,transliterated,Тексворлд,low,spelling,,false
+916,404606.131,01000327,ՏԵՔՍՈՒՈՐԼԴ,nace,C 14,web_source,unknown,,one_unknown,https://uniform.am/ru/home/,false
 917,404585.569,01328645,«ՄՈՒԼՏԻԱԳՐՈ»,nace,G,state_register,unknown,,one_unknown,,false
+918,404226.131,02643141,ԹՐԵՅԴ ԷՔՍՊՈՐՏ,nace,G 46,web_source,unknown,,one_unknown,https://www.dnb.com/business-directory/company-information.professional_and_commercial_equipment_and_supplies_merchant_wholesalers.am,false
 919,404219.748,01567874,ՀԱՅԱՍՏԱՆԻ ԶԱՐԳԱՑՄԱՆ ԵՎ ՆԵՐԴՐՈՒՄՆԵՐԻ ԿՈՐՊՈՐԱՑԻԱ ՈՒՆԻՎԵՐՍԱԼ ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆ,name_en,Development and Investments Corporation of Armenia Universal Credit Organization CJSC,translated,Armenia Development and Investments Corporation Universal Credit Organization,medium,spelling,,false
 919,404219.748,01567874,ՀԱՅԱՍՏԱՆԻ ԶԱՐԳԱՑՄԱՆ ԵՎ ՆԵՐԴՐՈՒՄՆԵՐԻ ԿՈՐՊՈՐԱՑԻԱ ՈՒՆԻՎԵՐՍԱԼ ՎԱՐԿԱՅԻՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅՈՒՆ,name_ru,"Корпорация развития и инвестиций Армении, универсальная кредитная организация ЗАО",translated,Универсальная кредитная организация Корпорация развития и инвестиций Армении,medium,different,,false
 920,404055.9,01235765,«ՈՍԿԵ ԳԱԳԱԹ»,name_en,Voske Gagat LLC,transliterated,Golden Peak,low,different,,false
 920,404055.9,01235765,«ՈՍԿԵ ԳԱԳԱԹ»,name_ru,Воске Гагат ООО,transliterated,Золотая вершина,low,different,,false
+920,404055.9,01235765,«ՈՍԿԵ ԳԱԳԱԹ»,nace,G 47,web_source,unknown,,one_unknown,https://www.yell.am/-%D5%88%D5%8D%D4%BF%D4%B5-%D4%B3%D4%B1%D4%B3%D4%B1%D4%B9-%D5%8D%D5%8A%D4%B8-%D5%86%D4%B1%D4%BB%D5%90%D4%BB-%D4%BD%D5%A1%D5%B6%D5%B8%D5%92%D5%B9%D5%86%D5%A5%D5%90%D4%BB-%D5%91%D5%A1%D5%86%D5%91-13377,false
 921,403922.04,00536083,«ԷՖ ԹԻ ԼԻՄԻԹԻԴ»,name_ru,ЭФ ТИ ЛИМИТИД ООО,official,Эф Ти Лимитед,medium,spelling,https://e-register.moj.am/en/companies/55398690,false
+921,403922.04,00536083,«ԷՖ ԹԻ ԼԻՄԻԹԻԴ»,nace,G 46,web_source,unknown,,one_unknown,https://staff.am/company/ef-ti-limitid-spe,false
 922,403748.908,00870494,«ԲԱԿՏԵԿ ԷԿՈ»,nace,B 07,mining_register,unknown,,one_unknown,,false
+924,403329.41000000003,02231273,«ԲՐԵՆԴԼԻԴԵՐ» Հ/Ձ,nace,G 46,web_source,unknown,,one_unknown,https://www.bossgoo.com/global-companies/company-1313037.html,false
 927,401176.524,01202897,ԴԱՆ-ԴԵՍԵՐՏ,name_en,Dan Dessert LLC,known_brand,Dan-Desert,medium,spelling,,false
+928,401083.64800000004,00927555,«ԳԼՈԲԱԼ ԻՆՎԵՍԹ»,nace,G 46,web_source,unknown,,one_unknown,https://globalinvest.am/,false
 929,400824.227,01833791,«Վ-ՍԱՆԿ»,nace,G 47,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/done/24676,false
+930,400369.211,04427471,«ՄԱՐԿՈ»,nace,G 47,web_source,unknown,,one_unknown,https://www.marco.am/,false
 931,399688.17600000004,04431238,«ԱՄԲԱՐ»,nace,C 10,state_register,unknown,,one_unknown,,false
+933,399117.0040000001,02912557,«ՕՋԱԽ ԱԳՐՈ»,nace,G 46,web_source,unknown,,one_unknown,https://www.spyur.am/am/companies/ojax-agro-company-trading-in-concentrated-feed-for-livestock-and-poultry-farming/38061/,false
 934,398978.939,03807664,ԱՍՍԱԹ,nace,B 07,mining_register,unknown,,one_unknown,,false
 938,397253.663,00470754,«ՄԵԾ ՏՈՆԱՎԱՃԱՌ»,nace,unknown,unknown,G 47,low,one_unknown,,false
 941,395966.929,03516447,«ՄՈՒԼՏԻ ԳՐՈՒՊ» ԿՈՆՑԵՌՆ,name_ru,Концерн Мульти Груп ООО,known_brand,Мульти Груп Концерн,medium,different,,false
