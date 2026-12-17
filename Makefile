@@ -1,9 +1,10 @@
 VENV ?= .venv
-PY ?= $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python3)
+VENV_PY = $(VENV)/$(if $(filter Windows_NT,$(OS)),Scripts/python.exe,bin/python)
+PY ?= $(if $(wildcard $(VENV_PY)),$(VENV_PY),python3)
 UV := $(shell command -v uv 2>/dev/null)
 RUN = PYTHONPATH=src $(PY) -m arm_tax_major
 
-.PHONY: help install notebooks all catalog fetch build final-build translate translate-local register snapshot reference docs qc lint test release-pack clean
+.PHONY: help install notebooks all catalog fetch build final-build translate translate-local register register-live snapshot reference docs qc lint test release-pack clean
 
 help:
 	@echo "make install   create $(VENV) and install the package with notebook dependencies"
@@ -15,6 +16,7 @@ help:
 	@echo "make translate update the persistent hy/en/ru translation memory"
 	@echo "make translate-local refresh rule-based translations; the optional local NLLB model fills the rest"
 	@echo "make register  read official names and licence lists for the largest taxpayers (State Register, Central Bank)"
+	@echo "make register-live refresh every selected taxpayer online, ignoring cache and snapshot answers"
 	@echo "make snapshot  copy the records of those taxpayers from a register snapshot: make snapshot SNAPSHOT=path/to/eregister.parquet"
 	@echo "make reference refresh the generated names and sectors in data/reference from those registers"
 	@echo "make docs      generate inventories and the data dictionary"
@@ -26,10 +28,10 @@ help:
 install:
 ifdef UV
 	$(UV) venv --allow-existing --python 3.12 $(VENV)
-	$(UV) pip install --python $(VENV)/bin/python -e '.[dev,notebooks]'
+	$(UV) pip install --python $(VENV_PY) -e '.[dev,notebooks]'
 else
 	python3 -m venv $(VENV)
-	$(VENV)/bin/python -m pip install -e '.[dev,notebooks]'
+	$(VENV_PY) -m pip install -e '.[dev,notebooks]'
 endif
 
 notebooks:
@@ -57,6 +59,9 @@ translate-local:
 
 register:
 	$(RUN) register
+
+register-live:
+	$(RUN) register --live-all
 
 snapshot:
 	$(RUN) snapshot --path "$(SNAPSHOT)"

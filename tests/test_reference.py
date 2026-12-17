@@ -125,6 +125,15 @@ class RegisterTest(unittest.TestCase):
         # 00000002 leads the selection; 00000003 is held under a name SRC never published; 00000004 is not in the snapshot.
         self.assertEqual(sorted(written.call_args.args[0]), ["00000002", "00000003", "00000004"])
 
+    def test_live_all_refreshes_cached_and_snapshot_answers(self):
+        with mock.patch.object(register.duckdb, "connect", return_value=self.ranking()), \
+                mock.patch.object(register, "read_cache", return_value={"00000001": {"tin": "00000001"}}), \
+                mock.patch.object(register, "read_snapshot", return_value={"00000001": {"name_hy": "«ՄԵԿ»"}}), \
+                mock.patch.object(register, "lookup", side_effect=lambda client, tin: {"tin": tin, "status": "not_found"}) as lookup, \
+                mock.patch.object(register, "write_cache"):
+            register.fetch_names(2025, client=FakeRegister({}, {}), live_all=True)
+        self.assertEqual(lookup.call_count, 5)
+
     def test_lookup_skips_branches_and_institutions_of_the_company(self):
         unavailable = " (The company name is not available in the current language.)"
         client = FakeRegister(
@@ -228,11 +237,13 @@ class NameTest(unittest.TestCase):
 
     def test_official_row_needs_both_languages(self):
         taxpayer = {"tin": "02216066", "name_hy": "«ԳՐԱՆԴ ՏՈԲԱԿՈ»", "mining": False}
-        record = {"status": "found", "register_id": "37340274", "listed_en": '"GRAND TOBACCO" LLC', "listed_ru": '"ГРАНД ТОБАКО" ООО'}
+        record = {"status": "found", "register_id": "37340274", "listed_en": '"GRAND TOBACCO" LLC', "listed_ru": '"ГРАНД ТОБАКО" ООО',
+                  "fetched_on": "2026-12-16"}
         row = reference.official_row(taxpayer, record)
         self.assertEqual((row["name_en"], row["name_ru"], row["method"], row["reviewed"]),
                          ("GRAND TOBACCO LLC", "ГРАНД ТОБАКО ООО", "official", "false"))
         self.assertEqual(row["source_url"], "https://e-register.moj.am/en/companies/37340274")
+        self.assertIn("2026-12-16", row["note"])
         self.assertIsNone(reference.official_row(taxpayer, {**record, "listed_ru": "«ԳՐԱՆԴ ՏՈԲԱԿՈ» ООО"}))
         self.assertIsNone(reference.official_row(taxpayer, {**record, "status": "ambiguous"}))
         self.assertIsNone(reference.official_row(taxpayer, None))
@@ -427,6 +438,12 @@ class FileTest(unittest.TestCase):
         self.assertIs(reference.keep(brand, generated, ("method", reference.NAME_METHODS[1:])), generated)
         self.assertIs(reference.keep(brand, None, ("method", reference.NAME_METHODS[1:])), brand)
         self.assertIs(reference.keep(None, generated, ("method", reference.NAME_METHODS[1:])), generated)
+        snapshot = self.name_row(note="name and legal form as registered on 2023-11-22 (register snapshot)")
+        live = self.name_row(name_en="Grand Tobacco Current", note="name as printed by the register site on 2026-12-16")
+        self.assertIs(reference.keep(snapshot, live, ("method", reference.NAME_METHODS[1:])), live)
+        self.assertIs(reference.keep(live, snapshot, ("method", reference.NAME_METHODS[1:])), live)
+        older_live = self.name_row(note="name as printed by the register site on 2026-12-01")
+        self.assertIs(reference.keep(live, older_live, ("method", reference.NAME_METHODS[1:])), live)
         known = self.sector_row()
         licence = self.sector_row(basis="licence_register", source_url="https://www.cba.am/en/licensed-banks/")
         self.assertIs(reference.keep(known, licence, ("basis", ("unknown",))), known)
@@ -473,13 +490,19 @@ class FileTest(unittest.TestCase):
         ]
         rows = reference.review_rows(names, sectors, second)
         self.assertEqual([(row["tin"], row["field"], row["kind"]) for row in rows], [
-            ("01850138", "name_en", "spelling"), ("01850138", "name_ru", "spelling"),
-            ("01850138", "nace", "division"), ("01282006", "nace", "one_unknown"),
+            ("01282006", "nace", "one_unknown"), ("01850138", "name_en", "spelling"),
+            ("01850138", "name_ru", "spelling"), ("01850138", "nace", "division"),
         ])
-        self.assertEqual(rows[0]["second_pass"], "Mobile Center Art")
+        name_en = next(row for row in rows if row["tin"] == "01850138" and row["field"] == "name_en")
+        self.assertEqual(name_en["second_pass"], "Mobile Center Art")
         # The second pass is not asked for a name the register prints: an empty name is no disagreement.
         silent = [{**second[1], "name_en": "", "name_ru": ""}]
         self.assertEqual([row["field"] for row in reference.review_rows(names, sectors, silent)], ["nace"])
+        taxpayers = [{"tin": "01282006", "total_1000_amd": 50}, {"tin": "01850138", "total_1000_amd": 100}]
+        prioritized = reference.review_rows(names, sectors, second, taxpayers)
+        self.assertEqual(prioritized[0]["tin"], "01282006")
+        self.assertEqual((prioritized[0]["rank"], prioritized[0]["total_1000_amd"]), (1, 50))
+        self.assertTrue(all("source_url" in row and "reviewed" in row for row in prioritized))
 
     def test_sample_is_the_top_and_a_fixed_random_draw(self):
         taxpayers = [{"tin": f"{index:08d}", "name_hy": f"Ա{index}"} for index in range(1, 301)]

@@ -26,7 +26,8 @@ UNCERTAIN_PATH = config.REFERENCE_DIR / "uncertain_rows.csv"
 
 NAME_FIELDS = ("tin", "name_hy", "name_en", "name_ru", "method", "source_url", "reviewed", "note")
 SECTOR_FIELDS = ("tin", "nace_section", "nace_division", "basis", "source_url", "confidence", "reviewed", "note")
-REVIEW_FIELDS = ("tin", "name_hy", "field", "value", "origin", "second_pass", "second_pass_confidence", "kind")
+REVIEW_FIELDS = ("rank", "total_1000_amd", "tin", "name_hy", "field", "value", "origin", "second_pass",
+                 "second_pass_confidence", "kind", "source_url", "reviewed")
 NAME_METHODS = ("official", "known_brand", "translated", "transliterated")
 SECTOR_BASES = ("mining_register", "licence_register", "state_register", "name_keyword", "web_source", "model_knowledge", "unknown")
 # A basis that claims a document must name it.
@@ -35,7 +36,7 @@ CONFIDENCE = ("high", "medium", "low")
 TRUE = ("1", "true", "yes")
 SAMPLE_FIELDS = ("sample", "rank", "tin", "name_hy", "name_en", "name_ru", "method", "name_source_url", "name_note",
                  "nace_section", "nace_division", "basis", "confidence", "sector_source_url", "sector_note")
-UNCERTAIN_FIELDS = ("rank", "tin", "name_hy", "field", "value", "reason")
+UNCERTAIN_FIELDS = ("rank", "total_1000_amd", "tin", "name_hy", "field", "value", "reason", "source_url", "reviewed")
 # The hand check starts with the top of the selection and a fixed random draw from the rest of it.
 SAMPLE_TOP = 100
 SAMPLE_RANDOM = 100
@@ -316,7 +317,11 @@ def selected_taxpayers(connection, year: int, size: int) -> list[dict]:
     names = dict(connection.execute("SELECT taxpayer_tin, name_hy FROM dim_taxpayer").fetchall())
     mining = {tin for (tin,) in connection.execute("SELECT DISTINCT taxpayer_tin FROM mining_report").fetchall()}
     spellings = register.published_spellings(connection)
-    return [{"tin": tin, "name_hy": names[tin], "mining": tin in mining, "spellings": spellings.get(tin, [names[tin]])} for tin in tins]
+    amounts = dict(connection.execute("""
+        SELECT taxpayer_tin, total_1000_amd FROM v_major_taxpayer_latest WHERE reference_year = ? AND reference_month = 12
+    """, [year]).fetchall())
+    return [{"tin": tin, "name_hy": names[tin], "mining": tin in mining, "spellings": spellings.get(tin, [names[tin]]),
+             "total_1000_amd": amounts.get(tin)} for tin in tins]
 
 
 def official_row(taxpayer: dict, record: dict | None, archived: dict | None = None) -> dict | None:
@@ -333,6 +338,8 @@ def official_row(taxpayer: dict, record: dict | None, archived: dict | None = No
         name_en, name_ru = official_name(record.get("listed_en")), official_name(record.get("listed_ru"))
         if record.get("status") != "found" or not name_en or not name_ru:
             return None
+        if record.get("fetched_on"):
+            row["note"] = f"name as printed by the register site on {record['fetched_on']}"
     elif archived and archived.get("register_id"):
         name_en, name_ru = official_name(archived.get("name_en")), official_name(archived.get("name_ru"))
         published = taxpayer.get("spellings") or [taxpayer["name_hy"]]
@@ -388,11 +395,22 @@ def keep(existing: dict | None, generated: dict | None, weak: tuple) -> dict | N
 
     A reviewed row is never replaced. A hand-written row gives way only to stronger evidence: every
     generated names row is official, and a register-based sector replaces nothing but an ``unknown``.
+    Live register evidence replaces a snapshot and the newer live check wins; a snapshot never replaces a live name.
     An activity word in the name fills a gap and never overrides a row somebody wrote, an ``unknown`` included.
     """
     if existing and generated and generated.get("basis") == "name_keyword":
         return existing
     if existing and (boolean(existing["reviewed"]) or not generated):
+        return existing
+    if existing and generated and existing.get("method") == generated.get("method") == "official":
+        old_note, new_note = existing.get("note") or "", generated.get("note") or ""
+        old_live, new_live = "register site on" in old_note, "register site on" in new_note
+        if old_live != new_live:
+            return generated if new_live else existing
+        old_date = re.search(r"\d{4}-\d{2}-\d{2}", old_note)
+        new_date = re.search(r"\d{4}-\d{2}-\d{2}", new_note)
+        if new_date and (not old_date or new_date.group() >= old_date.group()):
+            return generated
         return existing
     if existing and existing.get(weak[0]) not in weak[1]:
         return existing
@@ -423,7 +441,7 @@ def update(year: int = register.RANKING_YEAR, size: int = register.ALL_RANKED) -
     unlabelled = [taxpayer["tin"] for taxpayer in taxpayers if taxpayer["tin"] not in sectors]
     log.info("Reference files: %d names (%d selected taxpayers without one), %d sectors (%d without one)",
              len(names), len(missing), len(sectors), len(unlabelled))
-    write_review()
+    write_review(taxpayers)
     write_rows(SAMPLE_PATH, SAMPLE_FIELDS, sample_rows(taxpayers, names, sectors))
     uncertain = uncertain_rows(taxpayers, names, sectors)
     write_rows(UNCERTAIN_PATH, UNCERTAIN_FIELDS, uncertain)
@@ -453,22 +471,33 @@ def uncertain_rows(taxpayers: list[dict], names: dict, sectors: dict) -> list[di
     """Names and sectors that their own row marks as doubtful, in the order of the ranking."""
     rows = []
     for rank, taxpayer in enumerate(taxpayers, 1):
-        row = {"rank": rank, "tin": taxpayer["tin"], "name_hy": taxpayer["name_hy"]}
+        row = {"rank": rank, "total_1000_amd": taxpayer.get("total_1000_amd") or "", "tin": taxpayer["tin"],
+               "name_hy": taxpayer["name_hy"]}
         name, sector = names.get(taxpayer["tin"]), sectors.get(taxpayer["tin"])
         if name and UNCONFIRMED in (name.get("note") or ""):
-            rows.append({**row, "field": "name", "value": f"{name['name_en']} | {name['name_ru']}", "reason": name["note"]})
+            rows.append({**row, "field": "name", "value": f"{name['name_en']} | {name['name_ru']}", "reason": name["note"],
+                         "source_url": name.get("source_url", ""), "reviewed": name.get("reviewed", "false")})
         if sector and sector["basis"] == "unknown":
-            rows.append({**row, "field": "sector", "value": "unknown", "reason": sector.get("note") or ""})
+            rows.append({**row, "field": "sector", "value": "unknown", "reason": sector.get("note") or "",
+                         "source_url": sector.get("source_url", ""), "reviewed": sector.get("reviewed", "false")})
         elif sector and sector["confidence"] == "low":
             rows.append({**row, "field": "sector", "value": (sector["nace_section"] + " " + sector["nace_division"]).strip(),
-                         "reason": f"low confidence ({sector['basis']}): {sector.get('note') or ''}".rstrip(": ")})
+                         "reason": f"low confidence ({sector['basis']}): {sector.get('note') or ''}".rstrip(": "),
+                         "source_url": sector.get("source_url", ""), "reviewed": sector.get("reviewed", "false")})
     return rows
 
 
-def review_rows(names: list[dict], sectors: list[dict], second_pass: list[dict]) -> list[dict]:
-    """Every point where the independent second pass disagrees with the reference files."""
+def review_rows(names: list[dict], sectors: list[dict], second_pass: list[dict], taxpayers: list[dict] | None = None) -> list[dict]:
+    """Every disagreement, ordered by the selected taxpayers' payment priority."""
     second = {row["tin"]: row for row in second_pass}
     hy = {row["tin"]: row["name_hy"] for row in names}
+    priorities = {row["tin"]: (index, row.get("total_1000_amd") or "") for index, row in enumerate(taxpayers or [], 1)}
+
+    def details(row):
+        rank, amount = priorities.get(row["tin"], (0, None))
+        return {"rank": rank, "total_1000_amd": amount, "source_url": row.get("source_url", ""),
+                "reviewed": row.get("reviewed", "false")}
+
     rows = []
     for row in names:
         other = second.get(row["tin"])
@@ -479,7 +508,7 @@ def review_rows(names: list[dict], sectors: list[dict], second_pass: list[dict])
             if kind:
                 rows.append({"tin": row["tin"], "name_hy": row["name_hy"], "field": field, "value": row[field],
                              "origin": row["method"], "second_pass": other[field],
-                             "second_pass_confidence": other.get("name_confidence", ""), "kind": kind})
+                             "second_pass_confidence": other.get("name_confidence", ""), "kind": kind, **details(row)})
     for row in sectors:
         other = second.get(row["tin"])
         if not other:
@@ -491,15 +520,17 @@ def review_rows(names: list[dict], sectors: list[dict], second_pass: list[dict])
         rows.append({"tin": row["tin"], "name_hy": hy.get(row["tin"], ""), "field": "nace",
                      "value": (mine + " " + row["nace_division"]).strip(), "origin": row["basis"],
                      "second_pass": (theirs + " " + other["nace_division"]).strip(),
-                     "second_pass_confidence": other.get("sector_confidence", ""), "kind": kind})
+                     "second_pass_confidence": other.get("sector_confidence", ""), "kind": kind, **details(row)})
+    field_order = {"name_en": 0, "name_ru": 1, "nace": 2}
+    rows.sort(key=lambda row: (row["rank"] or len(priorities) + 1, row["tin"], field_order[row["field"]]))
     return rows
 
 
-def write_review() -> None:
+def write_review(taxpayers: list[dict]) -> None:
     if not SECOND_PASS_PATH.exists():
         return
     with SECOND_PASS_PATH.open(encoding="utf-8", newline="") as stream:
         second_pass = list(csv.DictReader(stream))
-    rows = review_rows(read_names(), read_sectors(), second_pass)
+    rows = review_rows(read_names(), read_sectors(), second_pass, taxpayers)
     write_rows(REVIEW_PATH, REVIEW_FIELDS, rows)
     log.info("Review queue: %d disagreements between the reference files and the second pass", len(rows))

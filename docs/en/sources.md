@@ -73,10 +73,10 @@ These sources are not SRC publications. They back the generated reference data i
 
 | source | read | gives | result |
 |---|---|---|---|
-| State Register of Legal Entities, <https://e-register.moj.am> | 6–7 December 2026, search by TIN | registered English and Russian names | asked for 486 TINs — the 300 of the pilot and 186 that the snapshot could not answer: 430 found, 41 not found, 15 shared by several legal entities; 207 `official` names |
-| Snapshot of the same register from the `arm-eregister` project | records as of 22 November 2023 | names, legal form and the declared activity code | 2,978 of 3,137 present; 1,805 with a name in both languages, 1,168 with a specific activity code, 1,810 with a placeholder; 1,438 `official` names |
-| Central Bank of Armenia, lists of licensed organisations, <https://www.cba.am/en> | 6–7 December 2026 | licence type and English name by TIN | 47 ranked taxpayers; names of 16 banks, the Russian ones from the archived list at `old.cba.am` |
+| State Register of Legal Entities, <https://e-register.moj.am> | 16 December 2026, search by TIN | registered English and Russian names | all 3,137 checked online: 3,034 found, 41 not found, 62 shared by several legal entities; 1,675 `official` names carry this check date |
+| Snapshot of the same register from the `arm-eregister` project | records as of 22 November 2023 | names, legal form and the declared activity code | 2,978 of 3,137 present; 1,805 with a name in both languages, 1,168 with a specific activity code, 1,810 with a placeholder; 11 retained `official` names |
+| Central Bank of Armenia, lists of licensed organisations, <https://www.cba.am/en> | 16 December 2026 | licence type and English name by TIN | 47 ranked taxpayers; names of 16 banks, the Russian ones from the archived list at `old.cba.am` |
 
-The State Register allows every path in `robots.txt` and shows no CAPTCHA; its entries are public and each `official` name carries the address of its page in `source_url`. The snapshot is three years older than the site: a name from it is used only when the snapshot's Armenian name is a spelling SRC published for that TIN, and English names typed in Cyrillic are left out. Of the 3,137 ranked TINs 159 are not in the snapshot; the site was asked for them.
+The State Register allows every path in `robots.txt` and shows no CAPTCHA; its entries are public and each `official` name carries the address of its page in `source_url`. The snapshot is three years older than the site: a name from it is used only when the snapshot's Armenian name is a spelling SRC published for that TIN, and English names typed in Cyrillic are left out. All 3,137 ranked TINs were checked online on 16 December 2026. The live common-information page supplies names but no current industry code.
 
 See the generated [complete source inventory](inventory.md) for every URL, title, period, edition, sheet count and cell count.

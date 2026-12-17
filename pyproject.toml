@@ -1,8 +1,10 @@
 [project]
 name = "arm-tax-major"
-version = "0.1.0"
+version = "0.2.0"
 description = "Collector and trilingual DuckDB database of Armenia's major taxpayer publications"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "duckdb>=1.1",
@@ -20,7 +22,7 @@ local = ["ctranslate2>=4.0", "sentencepiece>=0.2"]
 arm-tax-major = "arm_tax_major.cli:main"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

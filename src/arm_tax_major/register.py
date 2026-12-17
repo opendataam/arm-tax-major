@@ -200,8 +200,8 @@ def extract_snapshot(source, year: int = RANKING_YEAR, size: int = ALL_RANKED) -
              len(records), len(tins), sum(1 for record in records if record["industry_code"]))
 
 
-def fetch_names(year: int = RANKING_YEAR, size: int = ALL_RANKED, client=None) -> None:
-    """Ask the register site for the top of the selection and for every taxpayer the snapshot extract cannot answer.
+def fetch_names(year: int = RANKING_YEAR, size: int = ALL_RANKED, client=None, live_all: bool = False) -> None:
+    """Ask the register site for names, optionally refreshing every selected TIN instead of using cached evidence.
 
     The snapshot cannot answer for a TIN it lacks and for a TIN it holds under an Armenian name that SRC never
     published, which points to a rename or to another entity of the same TIN.
@@ -219,9 +219,11 @@ def fetch_names(year: int = RANKING_YEAR, size: int = ALL_RANKED, client=None) -
             return False
         return not archived["name_hy"] or any(same_armenian_name(archived["name_hy"], name) for name in spellings.get(tin, []))
 
-    pending = [tin for index, tin in enumerate(tins) if tin not in records and (index < LIVE_TOP or not answered(tin))]
-    log.info("State register: %d taxpayers selected, %d answered by the cache or the snapshot, %d to request",
-             len(tins), len(tins) - len(pending), len(pending))
+    pending = list(tins) if live_all else [
+        tin for index, tin in enumerate(tins) if tin not in records and (index < LIVE_TOP or not answered(tin))
+    ]
+    log.info("State register: %d taxpayers selected, %d answered by the cache or the snapshot, %d to request%s",
+             len(tins), 0 if live_all else len(tins) - len(pending), len(pending), " (live-all refresh)" if live_all else "")
     client = client or Client(delay=DELAY, user_agent=config.NEUTRAL_USER_AGENT)
     try:
         for index, tin in enumerate(pending, 1):

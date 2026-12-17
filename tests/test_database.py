@@ -261,6 +261,9 @@ class DatabaseTest(unittest.TestCase):
                     continue
                 taxpayer = {"tin": row["tin"], "name_hy": row["name_hy"], "spellings": spellings[row["tin"]]}
                 printed = reference.official_row(taxpayer, cache.get(row["tin"]), snapshot.get(row["tin"]))
+                if printed is None and "register snapshot" in (row["note"] or ""):
+                    # A dated snapshot remains evidence when the live page is ambiguous or lacks a translation.
+                    printed = reference.official_row(taxpayer, None, snapshot.get(row["tin"]))
                 self.assertIsNotNone(printed, "no register record prints this name in both languages")
                 self.assertEqual((row["name_en"], row["name_ru"], row["source_url"]),
                                  (printed["name_en"], printed["name_ru"], printed["source_url"]))
