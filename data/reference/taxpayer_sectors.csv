@@ -32,7 +32,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00014348,F,,name_keyword,,medium,false,construction company
 00014742,G,45,web_source,https://yandex.com/maps/org/13408481523/,medium,false,Yandex lists Gazavik as car service and auto repair in Yerevan; checked online 2026-12-16
 00015729,F,,model_knowledge,,medium,false,name: power network construction; the second draft agrees
-00017037,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00017037,C,22,web_source,https://www.yell.am/%D5%B5%D5%B8%D6%82-%D5%A5%D5%BE-%D5%A7%D5%B4-%D5%BA%D5%AC%D5%A1%D5%BD%D5%BF%D5%B4%D5%A1%D5%BD%D5%A5-%D5%AB%D6%80%D5%A5%D6%80%D5%AB-%D5%A1%D6%80%D5%BF%D5%A1%D5%A4%D6%80%D5%B8%D6%82%D5%A9%D5%B5%D5%B8%D6%82%D5%B6-10973,high,false,Company profile identifies Yu and M as a plastic-products manufacturer; checked online 2026-12-17
 00018357,O,84,state_register,,high,false,activity code 84.23.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: constitutional court)
 00018682,F,42,web_source,https://www.spyur.am/am/companies/khachhar-road-construction-company/3188/,high,false,Company profile identifies Khachhar as a road-construction company; checked online 2026-12-17
 00019333,G,,model_knowledge,,low,false,known: IT equipment distributor and integrator
@@ -107,7 +107,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00076315,G,45,name_keyword,,high,false,Mercedes-Benz dealer
 00076358,G,,model_knowledge,,high,false,known: Oriflame cosmetics direct sales; the second draft agrees
 00076917,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-00076992,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00076992,G,47,web_source,https://2gis.am/en/yerevan/firm/70000001114878402,high,false,2GIS identifies RO Impex LLC as a household-goods store; checked online 2026-12-17
 00077257,J,62,web_source,https://www.spyur.am/en/companies/dom-daniel/5461,medium,false,"Spyur: DOM-DANIEL LLC Yerevan, systems integrator and software/office automation reseller, Armenian name matches; read via search-index extract."
 00077507,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00077928,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -127,7 +127,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00084227,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00084235,G,45,web_source,https://www.spyur.am/en/companies/muran/4816,medium,false,"Spyur: MURAN LLC Yerevan; car showroom Komitasi Ave, Nissan service centre, Geely and Zeekr service; DevelopmentAid confirms Nissan dealer. read via search-index extract"
 00086928,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-00087473,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00087473,G,47,web_source,https://areg.am/en/yeger,high,false,Company profile identifies Yeger as a hunting goods and arms salon-store; checked online 2026-12-17
 00087603,M,,model_knowledge,,medium,false,name: consulting centre; the second draft agrees
 00087774,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00087963,N,80,model_knowledge,,high,false,known: security systems and guarding company; the second draft agrees
@@ -453,7 +453,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00437976,G,47,web_source,https://top10armenia.com/listing/spirit-market-%D5%BD%D5%BA%D5%AB%D6%80%D5%AB%D5%BF-%D5%B4%D5%A1%D6%80%D5%AF%D5%A5%D5%BF-%D5%A1%D5%AC%D5%AF%D5%B8%D5%B0%D5%B8%D5%AC/,medium,false,The Spirit Market listing identifies an alcoholic-beverage shop; the division reflects retail trade; checked online 2026-12-17
 00437984,S,96,state_register,,medium,false,activity code 96.01.0 declared in the State Register (snapshot of 2023-11-22)
 00439284,C,,model_knowledge,,low,false,known: former Armenian Molybdenum Production; molybdenum processing
-00439843,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00439843,G,46,web_source,https://www.spyur.am/am/companies/laportiva-group-dinner-sets-importation-company/87917/,high,false,Company profile identifies Laportiva Group as a dinnerware importer and official representative of international brands; checked online 2026-12-17
 00440378,,,unknown,,,false,"the State Register carries only a placeholder activity code; a page that may describe this taxpayer points to section F, but the match is not firm: https://www.spyur.am/am/yellow_pages/yp/alpha/478/"
 00440583,G,46,web_source,https://www.spyur.am/en/companies/6742,medium,false,"importer of coffee and chocolate products; LLC, Yerevan, Shengavit, est. 2003; listing URL taken from the result list of the extract, not confirmed by direct fetch; read via search-index extract (site refuses direct fetch)"
 00440652,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -936,8 +936,8 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01238092,H,52,model_knowledge,,high,false,ground handling at Zvartnots airport
 01238206,G,46,model_knowledge,,high,false,known: Epiroc mining equipment sales and service; the second draft agrees
 01238704,H,51,model_knowledge,,high,false,known: airline; the second draft agrees
-01239465,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-01239878,,,unknown,,,false,a weak hint of section C (name: metal products) that the second draft does not confirm; not checked on the web
+01239465,G,47,web_source,https://www.yell.am/-ART-ANITA-LLC-VIOLET-STORE-7454,high,false,Company profile identifies Art-Anita LLC as the operator of the Violet store; checked online 2026-12-17
+01239878,C,25,web_source,https://metal-design.am/,high,false,Official site and company profiles describe Metal Design LLC's production of metal structures; checked online 2026-12-17
 01240274,C,10,web_source,https://www.spyur.am/en/companies/martin-star/7297,medium,false,"Production of chips, sunflower seeds and canned goods; spyur.am listing matched by distinctive name and Yerevan; read via search-index extract"
 01240282,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01240937,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -1171,7 +1171,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01522459,D,35,name_keyword,,high,false,electricity transmission
 01523512,G,,web_source,https://www.spyur.am/en/companies/eriak/4917,medium,false,"Distribution of lubricants and filters, plus car service stations in Yerevan; spyur.am listing matched by name and Yerevan; division 45 or 46 not settled; read via search-index extract"
 01523821,F,,name_keyword,,medium,false,construction company
-01525774,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01525774,C,31,web_source,https://www.yell.am/veks-llc-production-of-furniture-and-stone-products-15673,high,false,Company profiles identify VEKS LLC as a furniture and stone-products manufacturer; checked online 2026-12-17
 01526201,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01526854,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01527436,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -1211,7 +1211,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01545058,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01545212,F,41,web_source,https://redgroup.am/partners,high,false,Red Group lists Advanced Development LLC among property developers; checked online 2026-12-17
 01546223,G,,model_knowledge,,low,false,name: tyre trade and fitting
-01546258,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01546258,G,46,web_source,https://www.spyur.am/en/companies/sar-ji/5690/,high,false,"Company profile identifies Sar-Ji LLC as an importer and seller of cosmetics, accessories and household chemicals; checked online 2026-12-17"
 01546961,I,56,model_knowledge,,high,false,known: cafe chain; the second draft agrees
 01547458,S,94,state_register,,high,false,activity code 94.99.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: alumni association)
 01547716,F,,model_knowledge,,medium,false,name: design and construction; the second draft agrees
@@ -1281,7 +1281,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01574543,J,62,state_register,,high,false,activity code 62.02.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: TeamViewer development office (formerly Monitis))
 01574905,D,,state_register,,low,false,activity code 35.11.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (known: solar power systems supplier and installer (Shtigen))
 01801041,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-01801249,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01801249,C,26,web_source,https://www.yell.am/rao-mars-cjsc-rao-mars-electronics-and-robotics-factory-12380,high,false,Company profiles identify RAO Mars CJSC as an electronics and robotics factory and its official site confirms the legal entity and TIN; checked online 2026-12-17
 01801627,C,27,web_source,https://www.spyur.am/en/companies/electron-yerevan-plant/920/,high,false,Company profile identifies Electron Yerevan Plant OJSC as an electrical-engineering manufacturer; checked online 2026-12-17
 01801901,H,52,model_knowledge,,medium,false,freight forwarder and customs broker
 01802172,C,11,name_keyword,,high,false,brewery
@@ -1378,7 +1378,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02224606,G,47,model_knowledge,,low,false,name: octane (probably motor fuel retail); the second draft agrees
 02224769,F,,model_knowledge,,medium,false,road construction company
 02224862,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-02225359,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02225359,G,46,web_source,http://shavgroup.com/,high,false,Official site states that SHAV LLC imports and sells refrigeration equipment and installs refrigerating cabins; checked online 2026-12-17
 02226764,C,10,model_knowledge,,high,false,confectionery manufacturer
 02228322,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02228743,C,20,model_knowledge,,high,false,known: chloroprene rubber chemical plant; the second draft agrees
@@ -1403,7 +1403,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02236362,J,62,model_knowledge,,high,false,electronic design automation software
 02236801,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02236956,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-02237021,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02237021,G,46,web_source,https://2gis.am/yerevan/firm/70000001087747058,high,false,2GIS identifies Baby-Sim LLC as a baby-food importer and its official social profile describes it as a food wholesaler; checked online 2026-12-17
 02237048,G,,web_source,https://spyur.am/am/companies/48151,medium,false,Lamito furniture-accessories shops with several showrooms in Yerevan; spyur.am listing names this LLC as the legal entity; read via search-index extract
 02237839,G,,web_source,https://www.spyur.am/en/companies/anush-lini/22660,low,false,"Spyur lists ANUSH LINI Yerevan (Shengavit) food company: chickpeas, lentil, buckwheat production/trade/import; matched by name and city only, section debatable between trade and food processing; read via search-index extract"
 02237916,G,,web_source,https://www.spyur.am/en/companies/5022,medium,false,Spyur: NAKOIL lubricants trading enterprise LLC Yerevan; imports and sells motor oils and batteries via own stores and lube stations; read via search-index extract.
@@ -1586,7 +1586,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02505322,J,58,web_source,https://www.spyur.am/en/company_free_message/2278/2278000006/,medium,false,Spyur lists 'TIGRAN METS' Publishing House CJSC in publishing category; matched by name and legal form (CJSC); read via search-index extract
 02505511,O,84,state_register,,high,false,activity code 84.11.1 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: unified social service (state social security))
 02505554,O,84,model_knowledge,,medium,false,name: Prime Minister's Office; the second draft agrees
-02505735,,,unknown,,,false,a weak hint of section C (known: pharmaceutical manufacturer and distributor) that the second draft does not confirm; not checked on the web
+02505735,G,47,web_source,https://2gis.am/en/yerevan/firm/70000001083963699,high,false,2GIS identifies Arpharmacia as a pharmacy chain with six branches and company profiles confirm the legal entity; checked online 2026-12-17
 02506264,O,84,model_knowledge,,medium,false,name: ministry; the second draft agrees
 02506317,R,91,model_knowledge,,medium,false,name: national art gallery; the second draft agrees
 02506634,O,84,state_register,,high,false,activity code 84.11.1 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: prosecutor's office)
@@ -1652,7 +1652,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02537694,G,46,state_register,,medium,false,activity code 46.73.9 declared in the State Register (snapshot of 2023-11-22)
 02538542,G,,state_register,,high,false,"activity code 46.17.0 declared in the State Register (snapshot of 2023-11-22); known as: supermarket chain, which points to division 47"
 02538904,M,,model_knowledge,,low,false,known: law firm
-02540852,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02540852,C,32,web_source,https://www.eu4business-ebrdcreditline.am/mankan-llc-childrens-toys-production-inecobank/,high,false,EBRD credit-line profile describes Mankan LLC's children's toy production and growth from a sewing workshop; checked online 2026-12-17
 02541434,C,,model_knowledge,,medium,false,known: Noyan juices and canned food producer
 02542882,S,,state_register,,low,false,activity code 95.11.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section G (known: pharmaceutical wholesaler and pharmacy chain (Gedeon Richter joint venture))
 02542951,L,,model_knowledge,,low,false,known: Petak trade centre; market operator
@@ -1725,7 +1725,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02570645,G,46,web_source,https://www.allmatic.de/worldwide/?lang=en,high,false,ALLMATIC lists TEO LLC as its Armenia partner; SPYUR identifies metalworking tools and supplies; checked online 2026-12-17
 02571227,G,,web_source,https://www.spyur.am/en/companies/mtd/4844/,medium,false,Spyur: MTD LLC Yerevan (Fuchiki St; mtd.am; founded 2004); POS terminal trade and import plus repair and servicing of bank equipment; read via search-index extract.
 02572315,C,22,web_source,https://www.spyur.am/en/companies/arm-plast/5456,medium,false,"Spyur: Arm Plast CJSC makes PVC and PE pipes, Parakar village, Armavir Marz; matches name, CJSC and Armavir. read via search-index extract"
-02572435,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02572435,G,45,web_source,https://www.spyur.am/am/companies/vitesse/4629/,high,false,"Company profile identifies Vites as a motorcycle importer and seller, supporting motorcycle trade; checked online 2026-12-17"
 02572744,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02573033,G,46,web_source,https://www.spyur.am/am/companies/87422,medium,false,Spyur lists POLITAN LLC (Armenian name ՊՈԼԻՏԱՆ) Yerevan as confectionery import company; read via search-index extract
 02573342,C,11,name_keyword,,high,false,name: brandy factory
@@ -1744,7 +1744,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02579538,G,46,web_source,https://www.spyur.am/am/companies/khamm-group-alcoholic-beverages-import-and-trading-company/82017/,high,false,SPYUR identifies Khamm Group as an importer and trader of alcoholic beverages; checked online 2026-12-17
 02579983,C,10,model_knowledge,,medium,false,name: chocolate factory; the second draft agrees
 02580003,,,unknown,,,false,a weak hint of section L (known: business centre (office rental)) that the second draft does not confirm; not checked on the web
-02580062,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02580062,F,41,web_source,https://ergir.me/eng/index.html,high,false,Project site identifies Lerents LLC as a developer of the Ergir residential community; checked online 2026-12-17
 02580339,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02580906,,,unknown,,,false,a weak hint of section M (known: representative office of a French pharmaceutical company (promotion)) that the second draft does not confirm; not checked on the web
 02581899,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""AREGAK"" Universal credit organization CJSC"
@@ -2306,7 +2306,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02942933,J,,model_knowledge,,high,false,known: AI developer (Claude); the second draft agrees
 03008868,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 03011286,I,55,web_source,https://hetq.am/en/article/92073,high,false,"Hetq reports that Gandzaghbyur LLC operates a health resort and spa in Arzakan, supporting accommodation services; checked online 2026-12-17"
-03012667,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+03012667,G,46,web_source,https://www.yell.am/zhak-ev-gor-llc-zhak-ev-gor-27104,medium,false,"Company directory identifies Zhak and Gor LLC with oils and antifreeze products, supporting wholesale distribution; checked online 2026-12-17"
 03015742,D,35,model_knowledge,,high,false,known: Hrazdan thermal power plant; the second draft agrees
 03015803,D,,model_knowledge,,low,false,name: hydro (hydropower generation)
 03017026,G,47,web_source,https://src.am/storage/File_Link_Uploade/%D5%80%D4%B4%D5%84%20%D6%81%D5%A1%D5%B6%D5%AF_65a8bf66ac173.xlsx,high,false,"The SRC cash-register list describes trade in clothing, footwear and textiles by TIN 03017026; checked online 2026-12-17"
@@ -2368,7 +2368,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 03521196,H,49,web_source,https://niash.am/,high,false,Official site identifies NIASH LLC as a transporting company providing domestic freight and related logistics services; checked online 2026-12-17
 03521265,F,,model_knowledge,,low,false,name: energashin (power construction); the second draft agrees
 03521619,G,,model_knowledge,,low,false,known: former Multi-Leon gas filling stations
-03522052,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+03522052,F,41,web_source,https://www.construction.am/arm/companies/nairii-berriutyun-construction-company/,high,false,"Construction-industry profile identifies Nairii Berriutyun as a builder of high-rise, residential and commercial buildings; checked online 2026-12-17"
 03522199,Q,86,name_keyword,,high,false,name: medical centre
 03523012,G,,model_knowledge,,low,false,known: Multi Group gas filling stations
 03523228,F,41,web_source,https://arlis.am/hy/acts/98976/download/act,medium,false,Construction licence supports building construction; checked online 2026-12-17
@@ -2476,7 +2476,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 04102505,F,42,model_knowledge,,medium,false,name: road construction (chanshin); the second draft agrees
 04102857,C,11,name_keyword,,high,false,name: winery
 04102865,C,10,model_knowledge,,medium,false,flour mill
-04105176,,,unknown,,,false,not in the State Register snapshot; no other evidence found; not checked on the web
+04105176,C,20,web_source,https://www.unido.org/app/circular-economy-tools/en/cases/galik-llc/,high,false,UNIDO identifies Galik LLC as a lime producer supplying Armenia's metallurgy sector; checked online 2026-12-17
 04105991,C,11,name_keyword,,high,false,name: brandy factory
 04106152,C,11,name_keyword,,high,false,name: winery
 04106807,C,11,name_keyword,,high,false,name: wine factory
@@ -2647,7 +2647,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 05030657,C,23,name_keyword,,medium,false,name: cement
 05030958,G,45,state_register,,high,false,activity code 45.11.2 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: truck parts)
 05203536,C,,model_knowledge,,low,false,known: Gntunik bakery and food complex in Aparan
-05304472,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+05304472,C,23,web_source,https://www.construction.am/arm/companies/levadan/,high,false,Construction-industry and business-directory profiles identify Levadan LLC as a perlite and construction-materials producer; checked online 2026-12-17
 05304525,G,46,web_source,https://www.marnik.am/en,medium,false,The official Marnik history identifies it as the Valio representative and successor to Punj; dairy distribution is the primary evidenced activity; checked online 2026-12-17
 05305089,C,10,state_register,,high,false,activity code 10.51.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: dairy producer)
 05500411,Q,86,model_knowledge,,medium,false,name: emergency medical service; the second draft agrees
@@ -3060,7 +3060,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 09704751,G,,web_source,https://spyur.am/en/companies/lia-k-group/4712,medium,false,"food distributor (oils, rice, instant noodles) that also runs the LIA Ceramics shops, per spyur.am; read via search-index extract"
 09704778,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 09704975,G,47,web_source,https://www.spyur.am/am/companies/villa-gas-gas-station/32381/,high,false,Company profile identifies Villa Gas as a fuel filling station in Agarak; checked online 2026-12-17
-09800635,,,unknown,,,false,a weak hint of section I (known: owner of Golden Palace hotels) that the second draft does not confirm; not checked on the web
+09800635,N,79,web_source,https://khalidiah.ae/en,high,false,Official site identifies Al Khalidiah Tourism as a tour operator and Armenian directories confirm the local company; checked online 2026-12-17
 09802793,,,unknown,,,false,a weak hint of section F (known: Sisiani BUAT road construction contractor despite the transport name) that the second draft does not confirm; not checked on the web
 09809097,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 09811321,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
