@@ -330,6 +330,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 453,776508.4979999999,02845628,«ԷՅ ԷՍ ԲԻ ՍԻ»,nace,G 47,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/ispace-shop/49518,false
 454,774451.3250000001,01824466,«ԷՍԹԻՆԳ»,nace,G 46,web_source,unknown,,one_unknown,https://spyur.am/esting,false
 455,774194.0680000001,01203375,«ԱՐՄԵՆԻԱ» ՀԱՆՐԱՊԵՏԱԿԱՆ ԲԺՇԿԱԿԱՆ ԿԵՆՏՐՈՆ,name_en,Armenia Republican Medical Centre CJSC,translated,Armenia Republican Medical Center,high,spelling,,false
+456,769660.2010000001,00089806,«ԼԻԱ-ԿԱՖ»,nace,G 46,web_source,unknown,,one_unknown,http://www.kerama-marazzi.am/Home/About,false
 458,769128.5490000001,00890774,«ՎԻՆՈ ՎԻՆՈ» ՍՊԸ,nace,G 46,web_source,unknown,,one_unknown,https://job.am/company/vinovino-llc-34578,false
 460,765383.988,01043214,ՏԵՍԱԼՈՒՍԱՆԿԱՐԱՀԱՆՈՂ ԷԼԵԿՏՐՈՆԱՅԻՆ ՀԱՄԱԿԱՐԳԵՐԻ ԿԱՌԱՎԱՐՄԱՆ ԿԵՆՏՐՈՆ,name_en,Centre for Management of Electronic Video and Photo Recording Systems SNCO,translated,Center for Management of Video and Photo Recording Electronic Systems,medium,spelling,,false
 460,765383.988,01043214,ՏԵՍԱԼՈՒՍԱՆԿԱՐԱՀԱՆՈՂ ԷԼԵԿՏՐՈՆԱՅԻՆ ՀԱՄԱԿԱՐԳԵՐԻ ԿԱՌԱՎԱՐՄԱՆ ԿԵՆՏՐՈՆ,nace,O 84,state_register,unknown,,one_unknown,,false
@@ -362,6 +363,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 488,739010.014,00215691,«ԻՎԻ ՄՈԹՈՐՍ ԳՐՈՒՊ»,nace,G 45,state_register,unknown,,one_unknown,,false
 489,738559.113,02658292,«ԱՄ ԹՐԵՅԴԻՆԳ»,nace,G 46,state_register,unknown,,one_unknown,,false
 493,733384.961,02903618,«ՔԱՐԱՎԱՆ-11»,name_en,CARAVAN-11 LLC,official,Karavan-11,medium,spelling,https://e-register.moj.am/en/companies/82008729,false
+493,733384.961,02903618,«ՔԱՐԱՎԱՆ-11»,nace,F 41,web_source,unknown,,one_unknown,https://www.construction.am/arm/companies/caravan-11-construction-company/,false
 494,732835.419,08914368,«ԷԿՈ ԲԻԼԴԻՆԳ»,nace,F 41,state_register,unknown,,one_unknown,,false
 495,732744.2660000001,04230596,«ԲԻԶՆԵՍ ՓԱՐԹՆԸՐ»,nace,G 46,state_register,unknown,,one_unknown,,false
 496,731651.985,01574905,«ՇՏԻԳԵՆ»,nace,D,state_register,unknown,,one_unknown,,false
@@ -369,7 +371,13 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 498,729868.196,00203152,ԱԼԻԱՆՍ 64,nace,N 81,state_register,unknown,,one_unknown,,false
 500,725011.103,02647211,ՏԵՖՖԻ,nace,C 31,state_register,unknown,,one_unknown,,false
 502,722054.9000000001,01028401,«ՎԱՐԱՐ»,nace,C 26,state_register,unknown,,one_unknown,,false
+503,721520.5020000001,00905202,«ԼԻԴ ՄԵՉ»,nace,F 43,web_source,unknown,,one_unknown,https://www.construction.am/companies/hatuk-santekhmontazh-cjsc-sanhit-specialized-shop/,false
+505,716770.852,01534225,«ԷՆԵՐԳԱՉԱՓ»,nace,C 33,web_source,unknown,,one_unknown,https://2gis.am/yerevan/firm/70000001089491858/tab/info,false
+506,716358.1270000001,08280098,«ՕՌԱՆԺ ՕԻԼ»,nace,G 47,web_source,unknown,,one_unknown,https://www.yell.am/-ORANGE-OIL-LLC-ORANGE-OIL-CHAIN-OF-GAS-STATIONS-85130,false
 507,714641.848,01300131,ՖՐՈԶԵՆ ՄԻԹ,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/ru/companies/frozen-meat/55090/,false
+508,713862.831,02243788,«ԱՐՍՍՈՒՍ ԳՐՈՒՊ»,nace,G 46,web_source,unknown,,one_unknown,https://job.am/hy/company/arssus-grup-spe-8109,false
+509,708550.1789999999,08414357,ԲԵՍԹ ԳՐՈՒՊ,nace,G 46,web_source,unknown,,one_unknown,https://rocketreach.co/best-group-llc-profile_b70ee353c4ea0ba5,false
+510,708523.403,00900611,«ՆՈՐԹ ԻՆՎԵՍՏ»,nace,C 23,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/north-invest/56539/,false
 511,707060.865,02282719,«ԷՄ ԷՍ ԳՐՈՒՊ»,nace,F 41,state_register,unknown,,one_unknown,,false
 513,704471.014,01510493,«ՍԻԴՈՆ ԹՐԵՎԸԼ ԸՆԴ ՏՈՒՐԻԶՄ»,name_ru,Сидон Тревел энд Туризм ООО,known_brand,Сидон Трэвел энд Туризм,medium,spelling,,false
 514,704450.066,02517552,«Վ.Ա.Ս. ԳՐՈՒՊ»,nace,G 46,web_source,unknown,,one_unknown,https://bestfoodimporters.com/company/vas-group-llc/,false
@@ -386,9 +394,11 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 528,687734.1849999999,00907592,ԲԵՍԹ ԲԱՅ ԱՐՄ,nace,unknown,unknown,G 47,low,one_unknown,,false
 529,685722.421,00801721,«ՀՈՐԻԶՈՆ-95»,nace,F,model_knowledge,unknown,,one_unknown,,false
 530,683352.158,01836962,«ՎԱՆԴ-ՍԱ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/vand-sa/5677,false
+531,683064.5090000001,01566434,«ՅՈՒՆԻՓԵՔ»,nace,C 22,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/unipack-group-polyethylene-bag-manufacturing-enterprise/5331/,false
 533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_en,DZILLI GROUP LLC,official,Zilli Group,low,spelling,https://e-register.moj.am/en/companies/39267363,false
 533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,name_ru,ДЗИЛЛИ ГРУП ООО,official,Зилли Груп,low,spelling,https://e-register.moj.am/en/companies/39267363,false
 533,679057.176,00254734,«ՁԻԼԼԻ ԳՐՈՒՊ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/dzilli-group/25282,false
+534,678789.358,04248523,«ՊՐՈՄԱՍ»,nace,N 81,web_source,unknown,,one_unknown,https://proms.am/,false
 535,675627.6460000001,01363797,«ԲԵՍՏ ՖՐՈՒԻԹՍ ԿՈՄՊԱՆԻ»,name_ru,БЕСТ ФРУИТС КОМПАНИ ООО,official,Бест Фрутс Компани,medium,spelling,https://e-register.moj.am/en/companies/55483452,false
 538,673937.1029999999,01034025,«ՔՈԳՆԱՅԶ ԷՆՋԻՆԻՐԻՆԳ»,name_en,COGNAIZE ENGINEERING LLC,known_brand,Cognise Engineering,low,spelling,,false
 538,673937.1029999999,01034025,«ՔՈԳՆԱՅԶ ԷՆՋԻՆԻՐԻՆԳ»,name_ru,Когнайз Энджиниринг ООО,known_brand,Когнайз Инжиниринг,low,spelling,,false
@@ -398,9 +408,11 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 540,672311.411,05801184,ՀԱՅԱՍՏԱՆԻ ՍՊԱՌՈՂԱԿԱՆ ԿՈՈՊԵՐԱՏԻՎՆԵՐԻ ՄԻՈՒԹՅԱՆ «ԱԽՈՒՐՅԱՆԻ ԿՈՈՊՇԻՆ»,name_en,Akhuryan Koopshin of the Union of Consumer Cooperatives of Armenia LLC,translated,Akhuryan Coopshin Union of Consumer Cooperatives of Armenia,low,spelling,,false
 540,672311.411,05801184,ՀԱՅԱՍՏԱՆԻ ՍՊԱՌՈՂԱԿԱՆ ԿՈՈՊԵՐԱՏԻՎՆԵՐԻ ՄԻՈՒԹՅԱՆ «ԱԽՈՒՐՅԱՆԻ ԿՈՈՊՇԻՆ»,name_ru,Ахурянский Коопшин Союза потребительских кооперативов Армении ООО,translated,Ахурянский Кооп-шин Союз потребительских кооперативов Армении,low,spelling,,false
 540,672311.411,05801184,ՀԱՅԱՍՏԱՆԻ ՍՊԱՌՈՂԱԿԱՆ ԿՈՈՊԵՐԱՏԻՎՆԵՐԻ ՄԻՈՒԹՅԱՆ «ԱԽՈՒՐՅԱՆԻ ԿՈՈՊՇԻՆ»,nace,F,model_knowledge,unknown,,one_unknown,,false
+542,672102.6739999999,01268178,«ԳՈՌ-83»,nace,G 46,web_source,unknown,,one_unknown,https://iravunk.com/sim/?p=103449&l=am,false
 543,669229.615,02896752,«ԴԻՋԻԹԱԼ ԼԱՅՆ»,nace,J 62,state_register,unknown,,one_unknown,,false
 544,668000.802,01529671,«ԱՐ-ՄՈԲԻԼ»,nace,C 11,state_register,unknown,,one_unknown,,false
 545,667867.142,01203444,«Ս.Վ.ՄԱԼԱՅԱՆԻ ԱՆՎԱՆ ԱԿՆԱԲՈՒԺԱԿԱՆ ԿԵՆՏՐՈՆ»,name_en,S.V. Malayan Ophthalmological Centre CJSC,translated,S.V. Malayan Ophthalmological Center,high,spelling,,false
+546,665852.5619999999,02570645,ՏԵՈ,nace,G 46,web_source,unknown,,one_unknown,https://www.allmatic.de/worldwide/?lang=en,false
 547,664724.429,02285123,ԵՎՐՈԱՍՖԱԼՏ,nace,F 42,state_register,unknown,,one_unknown,,false
 548,664522.0149999999,00529166,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ՓՈՐՁԱՔՐԵԱԳԻՏԱԿԱՆ ԿԵՆՏՐՈՆ,name_en,Forensic Centre of the Investigative Committee of the Republic of Armenia SNCO,translated,Forensic Science Center of the Investigative Committee of the Republic of Armenia,medium,spelling,,false
 548,664522.0149999999,00529166,ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ՓՈՐՁԱՔՐԵԱԳԻՏԱԿԱՆ ԿԵՆՏՐՈՆ,name_ru,Экспертно-криминалистический центр Следственного комитета Республики Армения ГНКО,translated,Научно-экспертный центр Следственного комитета Республики Армения,medium,spelling,,false
@@ -410,11 +422,15 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 554,657229.607,00466963,«ԳՐԻՆ ՕՊՇՈՆ»,nace,C 27,state_register,unknown,,one_unknown,,false
 555,654718.88,00891295,«ԲԱՋՈ-17»,nace,L 68,state_register,unknown,,one_unknown,,false
 556,654128.106,01227398,«ՆԱՐԻՄ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/narim/5857,false
+557,653901.5000000001,00152854,«ՆԱԻՐԻ-ԱԼԱՆԻԿԱ»,nace,G 45,web_source,unknown,,one_unknown,https://2gis.am/yerevan/firm/70000001086777048/tab/reviews,false
+558,653009.175,02579538,ԽԱՄՄ ԳՐՈՒՊ,nace,G 46,web_source,unknown,,one_unknown,https://www.spyur.am/am/companies/khamm-group-alcoholic-beverages-import-and-trading-company/82017/,false
+559,652900.141,02315342,«ԳՐԱՆԴ ԱԼՅԱՆՍ»,nace,F 41,web_source,unknown,,one_unknown,https://www.construction.am/companies/grand-alliance-construction-company/,false
 560,652281.9170000001,02818559,ԱՎԱՆ ՊՐՈՋԵՔԹ,nace,F 41,state_register,unknown,,one_unknown,,false
 561,652170.012,02825793,«ՀԻԴՐՈՕԴԵՐԵՎՈՒԹԱԲԱՆՈՒԹՅԱՆ ԵՎ ՄՈՆԻԹՈՐԻՆԳԻ ԿԵՆՏՐՈՆ»,nace,M 74,state_register,unknown,,one_unknown,,false
 562,652076.473,00105987,«ԶԵՅԹՈՒՆ ՍՎԻԹ»,nace,C 10,state_register,unknown,,one_unknown,,false
 564,649387.601,00096113,«ԿՆԱՈՒՖ ԱՐՄԵՆԻԱ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 566,646953.6789999999,00172679,«ԻՆԹԵԼԻՋԵՆԹ ԴԻՋԻԹԼ ԹԵՔՆՈԼՈՋԻՍ»,nace,J 62,state_register,unknown,,one_unknown,,false
+567,642898.637,01281922,«ՊԱՐ-ԱՐՏ»,nace,K 64,web_source,unknown,,one_unknown,https://www.cba.am/hy/Publications/2275/,false
 568,641800.102,02872197,«ԻՏ ԴԵՎԵԼՈՓՄԵՆԹ ԵՎ ՄԱՐԿԵԹԻՆԳ»,nace,J 62,state_register,unknown,,one_unknown,,false
 569,638744.035,01539021,«ԿՈՆՍԷԼ»,name_en,Konsel LLC,transliterated,Consel,low,spelling,,false
 569,638744.035,01539021,«ԿՈՆՍԷԼ»,nace,G,web_source,unknown,,one_unknown,https://spyur.am/consel,false
@@ -426,6 +442,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 573,634291.2789999999,05542133,«ԳԻԳԱ ՖԱՐՄ»,nace,C 21,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/giga-farm/47319,false
 574,632296.6420000001,00494425,«ՖԱՍԹ ՄԵԴԻԱ»,nace,J,model_knowledge,unknown,,one_unknown,,false
 575,631207.6089999999,03027122,«Տ-ՄԵՏԱԼ»,nace,C 24,state_register,unknown,,one_unknown,,false
+577,629843.743,08620193,«ԴԵՄԻ ՖԱՐՄ»,nace,C 21,web_source,unknown,,one_unknown,https://demipharm.am/,false
+578,629432.754,00460099,«ԱԷՍ ԹՐԵՅԴ»,nace,C 22,web_source,unknown,,one_unknown,https://www.pvcprofiles.am/en/blog/view/600/,false
 580,628933.192,00106955,ՖԱՆՏՈՄ ԳՐՈՒՊ,name_en,FANTOM GROUP LLC,official,Phantom Group,medium,spelling,https://e-register.moj.am/en/companies/41093564,false
 581,627174.524,04245842,«ՄԻԼ ԱՎՏՈ»,nace,G 45,state_register,unknown,,one_unknown,,false
 582,626297.0879999999,02300242,«ՌԵԶՈՆ»,nace,G 47,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/rezon/51652,false
@@ -434,6 +452,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 586,624440.449,05549167,«ՇԻՐԱԿ ԱՎԻԱ»,nace,H 51,state_register,unknown,,one_unknown,,false
 587,623529.987,02307611,«ՆԵՖՏՈԳԱԶ»,nace,G 46,state_register,unknown,,one_unknown,,false
 589,623100.813,00093475,«ՎՕԼՕ»,nace,J,model_knowledge,unknown,,one_unknown,,false
+590,623043.6980000001,05014961,«ԵՎՐՈՊՐՈԴՈՒԿՏ»,nace,G 46,web_source,unknown,,one_unknown,https://job.am/en/company/europroduct-llc-7179,false
 593,616587.6209999999,02643751,«ԴԸ ՀՈՌԵԿԱ»,nace,G,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/the-horeca/36014,false
 595,613957.763,02853969,«ՄԻՐՈ ԱՐՄԵՆԻԱ»,nace,J 62,state_register,unknown,,one_unknown,,false
 597,612131.839,02273381,«ՄԱՔՈՒՐ ՏՈՒՆ»,nace,G 47,web_source,unknown,,one_unknown,https://www.spyur.am/en/companies/maqur-tun/43308,false
