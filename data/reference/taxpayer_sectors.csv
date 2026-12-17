@@ -27,7 +27,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00009381,H,49,model_knowledge,,high,false,known: Yerevan municipal passenger transport company; the second draft agrees
 00009615,Q,86,model_knowledge,,high,false,known: children's hospital; the second draft agrees
 00010235,Q,86,name_keyword,,high,false,name: hematology and oncology centre
-00010717,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00010717,G,46,web_source,https://www.yell.am/-TOPAZ-95-LLC-TOPAZ-COMMUNICATIONS-EQUIPMENT-18770,high,false,Company profile identifies Topaz-95 LLC as a telecommunications-equipment importer and official representative of international brands; checked online 2026-12-17
 00011624,P,85,web_source,https://awr.am/en/nih.am,medium,false,"Institute profile describes professional medical education, public health and research, supporting higher and continuing education; checked online 2026-12-17"
 00014348,F,,name_keyword,,medium,false,construction company
 00014742,G,45,web_source,https://yandex.com/maps/org/13408481523/,medium,false,Yandex lists Gazavik as car service and auto repair in Yerevan; checked online 2026-12-16
@@ -54,7 +54,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00040715,I,56,web_source,https://arka.am/en/news/business/over_1_million_and_two_pistols_found_in_yans_restaurant_/,high,false,ARKA identifies Selena LLC as the owner of Yans restaurant; checked online 2026-12-17
 00041742,G,46,web_source,https://job.am/hy/company/arbren-spe-36017,high,false,"The company profile describes imports, wholesale and retail distribution of alcoholic beverages; the primary division is wholesale; checked online 2026-12-17"
 00043772,G,,model_knowledge,,low,false,name: pharm (probably pharmaceutical wholesale); the second draft agrees
-00044655,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00044655,C,10,web_source,https://www.prod-expo.ru/en/ci/ms/20021/,high,false,Producer catalogue identifies Aveliats LLC as a producer of canned fruit and vegetables under the NAYIRI FOOD brand; checked online 2026-12-17
 00045898,G,,model_knowledge,,medium,false,known: Wurth wholesale of fasteners and tools
 00045967,,,unknown,,,false,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur lists ROMA LLC Yerevan founded 1997: import and sale of blood-test reagents; matched on name legal form and place but name is common; read via search-index extract; page https://www.spyur.am/en/companies/roma/2279; the match is not firm, so the page is not used"
 00046152,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""EXPRESS CREDIT"" Universal credit organization CJSC"
@@ -62,7 +62,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00047696,N,80,model_knowledge,,medium,false,known: cash-in-transit service; the second draft agrees
 00048089,,,unknown,,,false,"the State Register carries only a placeholder activity code; no other evidence found; web search: Spyur ARNIKA founded 1998 with pharmacy keywords; Armavir and LLC not confirmed so match rests on name; read via search-index extract; page https://spyur.am/arnica; the match is not firm, so the page is not used"
 00048123,G,46,web_source,https://www.spyur.am/en/companies/avers/83906,medium,false,"import of tobacco products per the spyur.am listing of AVERS CJSC, Yerevan; read via search-index extract"
-00048483,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00048483,G,47,web_source,https://comfort-rv.am/en/news/rv-comfort-r-ev-n-kvomfvort,high,false,Official company profile describes R&V Comfort's construction-materials import and sales business; directories identify its hardware stores; checked online 2026-12-17
 00048579,M,,model_knowledge,,medium,false,known: Ameria Group advisory company; the second draft agrees
 00050561,F,41,web_source,https://www.evoca.am/hy/construction-companies,medium,false,Evocabank lists SV and GA among construction companies and links its development project; checked online 2026-12-17
 00050649,M,,state_register,,medium,false,activity code 74.90.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: industrial testing)
@@ -92,7 +92,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00067899,C,22,model_knowledge,,medium,false,known: plastic products manufacturer; the second draft agrees
 00067992,J,60,state_register,,high,false,activity code 60.20.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: PanArmenian Media Group television and media holding)
 00069052,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-00069233,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00069233,G,46,web_source,https://areg.biz/firms/?id=11262&lng=en,high,false,"Company profile identifies Galoper as an importer, seller and service provider for road-building and agricultural machinery; checked online 2026-12-17"
 00070111,G,47,state_register,,medium,false,activity code 47.11.0 declared in the State Register (snapshot of 2023-11-22)
 00070231,,,unknown,,,false,not in the State Register snapshot; no other evidence found; not checked on the web
 00071519,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -162,7 +162,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00098505,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00099652,L,68,model_knowledge,,medium,false,name: realty; the second draft agrees
 00099721,G,46,web_source,https://www.spyur.am/en/companies/metatech/6882,medium,false,Spyur 'METATECH' LLC (Armenian name ՄԵՏԱՏԵԿ) Yerevan Nor Nork: import and service of warehouse equipment (forklifts); read via search-index extract
-00099892,,,unknown,,,false,a weak hint of section M (known: state centre for innovation support and scientific-technical information) that the second draft does not confirm; not checked on the web
+00099892,O,84,web_source,https://ncie.am/en/reimbursement/,medium,false,Official site identifies the National Center for Innovation and Entrepreneurship as a Ministry of Economy body implementing state business-support programmes; checked online 2026-12-17
 00099937,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00100064,M,73,model_knowledge,,high,false,known: advertising agency of the Publicis network; the second draft agrees
 00100623,G,47,web_source,https://niko.am/,high,false,Official store sells furniture and household goods; checked online 2026-12-17
@@ -685,7 +685,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00862214,G,,web_source,https://spyur.am/autofan,medium,false,"import and sale of motor oils, lubricants, filters and car spare parts, with own shop; Yerevan; division 45 vs 46 not settled; read via search-index extract (site refuses direct fetch)"
 00862273,,,unknown,,,false,a weak hint of section F (name: shin (construction)) that the second draft does not confirm; not checked on the web
 00862832,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-00863481,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00863481,G,46,web_source,https://areg.biz/firms/?lng=en&ID=14794,high,false,Company profile identifies SERELT as a medical-equipment supplier and maintenance provider; World Bank procurement records corroborate oxygen-station supply; checked online 2026-12-17
 00867122,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00868357,J,,web_source,https://www.spyur.am/en/companies/f-net-telecom/28367,low,false,Spyur lists F NET TELECOM (Fnet Telecom) Yerevan: internet TV and video surveillance provider; RIPE lists Fnet LLC at the same address Zavaryan 57/4; match rests on name and place; read via search-index extract.
 00868477,G,46,web_source,https://bamelex.am/,medium,false,Official site presents welding products and company profiles describe imports and sale of construction and household goods; checked online 2026-12-17
@@ -810,11 +810,11 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01003256,G,46,web_source,https://www.spyur.am/en/companies/adamium/80801/,medium,false,"import and wholesale/retail of alcoholic drinks, beverages, confectionery; official brand representative; also own shops; Yerevan; read via search-index extract (site refuses direct fetch)"
 01003642,C,11,name_keyword,,high,false,mineral water bottler
 01005475,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-01007438,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01007438,G,46,web_source,https://www.volza.com/p/food-pvc/buyers/buyers-in-armenia/,medium,false,"Import records identify HK Paper LLC as an importer of PVC sheets and other paper and packaging materials, supporting wholesale trade; checked online 2026-12-17"
 01008638,M,72,model_knowledge,,medium,false,name: research centre; the second draft agrees
 01009742,F,,model_knowledge,,low,false,name: former Joint Constructions; residential development
 01011967,C,11,model_knowledge,,medium,false,name: wine and brandy house; the second draft agrees
-01012522,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01012522,G,46,web_source,https://samsungmedison.am/samsung-hs50,high,false,Samsung Medison's Armenian site presents medical-imaging equipment and procurement records identify Medison Able LLC as the supplier; checked online 2026-12-17
 01013688,Q,86,name_keyword,,high,false,name: medical centre
 01013781,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""GLOBAL CREDIT Universal credit organization"" CJSC"
 01014432,M,71,state_register,,medium,false,activity code 71.12.3 declared in the State Register (snapshot of 2023-11-22)
@@ -1243,7 +1243,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01557778,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01558429,P,85,model_knowledge,,high,false,known: runs Ayb School; the second draft agrees
 01559224,G,47,web_source,https://www.tendata.com/en/buyer/%D5%A5%D5%BE%D5%A1%D5%B6%D5%BF-%D5%A3%D6%80%D5%B8%D6%82%D5%BA-%D5%BD%D5%BA%D5%A8-ARMI73ee3a2374b71268301c0b0abd36bcc6.html,medium,false,Tendata identifies clothing imports including knitted pullovers; the company profile links Evant to fashion retail; checked online 2026-12-17
-01560403,,,unknown,,,false,a weak hint of section M (name: accounting) that the second draft does not confirm; not checked on the web
+01560403,M,69,web_source,https://www.taccount.am/,high,false,Official site and company profiles identify T-Account LLC as an accounting services company; checked online 2026-12-17
 01561233,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01561611,F,41,web_source,https://awr.am/en/bellisllc.am,high,false,Company profile describes construction of monolithic reinforced concrete buildings; its Kochar Street address matches the procurement registry record for this TIN; checked online 2026-12-17
 01561662,G,46,web_source,https://www.spyur.am/en/companies/arndane/29526,medium,false,"import and sale of veterinary medicines and feed additives with a wholesale depot and shops, per spyur.am; read via search-index extract"
@@ -1277,7 +1277,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01572151,J,,model_knowledge,,low,false,known: Canadian online broker; Armenian branch is a technology and support centre
 01573197,R,90,model_knowledge,,medium,false,name: chamber music centre (performing arts); the second draft agrees
 01573524,O,,model_knowledge,,medium,false,known: state unit implementing environmental programmes
-01573652,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01573652,C,23,web_source,https://awr.am/en/page-34,high,false,Company profile identifies Balex as a concrete producer that also builds residential buildings; checked online 2026-12-17
 01574543,J,62,state_register,,high,false,activity code 62.02.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: TeamViewer development office (formerly Monitis))
 01574905,D,,state_register,,low,false,activity code 35.11.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (known: solar power systems supplier and installer (Shtigen))
 01801041,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -1323,7 +1323,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01834562,,,unknown,,,false,a weak hint of section G (name: kraski (paints; probably paint trade)) that the second draft does not confirm; not checked on the web
 01834916,G,47,web_source,https://www.arstilbeko.am/en/about-us/,high,false,Official site states that ArstilBeko furniture showrooms belong to ED-SPO LLC; Beko store profiles corroborate retail trade; checked online 2026-12-17
 01834924,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-01834959,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01834959,G,45,web_source,https://armeps.am/ppcm/public/contracts/download-attachment?id=376d60dc-eb05-4f0a-aa6c-a5a3f30c7c97,high,false,Procurement document certifies Magas Invest CJSC as Hyundai Motor Company's official Armenian distributor authorized to sell cars; checked online 2026-12-17
 01835256,G,45,name_keyword,,medium,false,name: motors (car trade)
 01835789,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01836104,,,unknown,,,false,a weak hint of section F (name: build (construction)) that the second draft does not confirm; not checked on the web
@@ -1690,7 +1690,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02559077,K,64,licence_register,https://www.cba.am/en/licensed-banks/,high,false,"Central Bank list: bank ""UniBank"" OJSC"
 02560091,L,68,model_knowledge,,low,false,real estate arm of the Renco group
 02560333,C,11,web_source,https://www.spyur.am/am/companies/samkon-brandy-factory/4645/,high,false,Company profile identifies Samkon LLC as a brandy factory; checked online 2026-12-17
-02560488,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02560488,O,84,web_source,https://gnumner.minfin.am/website/images/original/dizvareliq.doc,high,false,Government procurement documents identify Pahust SNCO as part of the State Reserve Agency of the Ministry of Emergency Situations; checked online 2026-12-17
 02560685,C,25,web_source,http://semur.am/,high,false,"Official factory site and construction-industry profile describe production of metal roofing, profiles and other construction materials; checked online 2026-12-17"
 02560874,J,62,model_knowledge,,high,false,known: electronic design automation software development (former Mentor Graphics); the second draft agrees
 02561171,Q,86,web_source,https://www.yell.am/-AMIDA-LLC-AVANTA-MEDICAL-CENTER-2380,high,false,Avanta Medical Center listing identifies human health services; checked online 2026-12-17
@@ -1779,7 +1779,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02589581,K,65,licence_register,https://www.cba.am/en/licensed-insurance-companies/,high,false,"Central Bank list: insurance_company ""Liga Insurance"" CJSC"
 02589994,J,62,model_knowledge,,high,false,software developer
 02590728,R,92,model_knowledge,,high,false,known: bookmaker; the second draft agrees
-02591196,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02591196,H,49,web_source,https://arka.am/en/search/?tags=Artur+Aleksanyan%2COlympic,high,false,"ARKA identifies Lernatur LLC as owner of the Tsaghkadzor ropeway stations, supporting cableway passenger transport; checked online 2026-12-17"
 02591377,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02593108,O,84,model_knowledge,,medium,false,name: municipality; the second draft agrees
 02593236,G,,model_knowledge,,medium,false,name: wine commerce (wine trade); the second draft agrees
@@ -1892,7 +1892,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02635549,M,,model_knowledge,,low,false,name: engineering; the second draft agrees
 02635581,C,11,name_keyword,,high,false,known: brandy producer
 02635711,G,46,state_register,,medium,false,activity code 46.46.1 declared in the State Register (snapshot of 2023-11-22)
-02635978,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02635978,G,47,web_source,https://gnumner.minfin.am/website/images/original/1cfbfb7e.pdf,high,false,Public procurement documents identify Sport Life LLC as a supplier of table-tennis and other sporting goods; checked online 2026-12-17
 02636112,C,,web_source,https://gpadvisory.am/wp-content/uploads/2026/04/List-of-clients-2025.pdf,low,false,GP Advisory 2025 audit client list names «ԲԱԳՐԱՏ ԳՐՈՒՊ» ՍՊԸ as brandy/cognac producer; exact Armenian name match but no place or TIN; read via search-index extract
 02636336,F,,state_register,,low,false,activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section M (known: Italian engineering consultancy; construction supervision)
 02636456,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -2108,7 +2108,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02707093,J,61,state_register,,high,false,activity code 61.20.9 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: EKENG state e-government infrastructure operator)
 02707189,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""NATIONAL MORTGAGE COMPANY"" Refinancing credit organization CJSC"
 02708149,Q,86,model_knowledge,,medium,false,name: fertility clinic; the second draft agrees
-02708242,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02708242,G,46,web_source,https://top10armenia.com/listing/%D5%BF%D5%BD%D5%BF-%D5%A9%D5%AB-%D5%A7%D5%BD-%D5%A9%D5%AB-%D5%BD%D5%BA%D5%A8-tst-llc-horeca-%D5%BD%D5%A1%D6%80%D6%84%D5%A5%D6%80/,high,false,Company profile identifies TST LLC as a HoReCa equipment supplier and its vacancies describe warehouse and sales operations; checked online 2026-12-17
 02708397,K,64,licence_register,https://www.cba.am/en/licensed-credit-organizations/,high,false,"Central Bank list: credit_organization ""Home for youth"" Refinancing credit organization CJSC"
 02708956,R,93,state_register,,medium,false,activity code 93.21.0 declared in the State Register (snapshot of 2023-11-22)
 02709666,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
@@ -2337,7 +2337,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 03313458,C,10,web_source,https://sunfood.am/,high,false,"The official site describes production of oils, fats, mayonnaise, ketchup and condensed milk; checked online 2026-12-16"
 03313519,F,,model_knowledge,,medium,false,name: shinarar = builder; the second draft agrees
 03313759,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-03313791,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+03313791,N,82,web_source,https://areg.am/en/plenium-llc,high,false,Company profile identifies Plenium LLC as a cereals-packaging business; checked online 2026-12-17
 03314847,A,01,state_register,,medium,false,activity code 01.47.0 declared in the State Register (snapshot of 2023-11-22)
 03314967,A,03,state_register,,medium,false,activity code 03.21.0 declared in the State Register (snapshot of 2023-11-22)
 03315685,C,23,state_register,,medium,false,activity code 23.61.2 declared in the State Register (snapshot of 2023-11-22)
@@ -2480,7 +2480,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 04105991,C,11,name_keyword,,high,false,name: brandy factory
 04106152,C,11,name_keyword,,high,false,name: winery
 04106807,C,11,name_keyword,,high,false,name: wine factory
-04110854,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+04110854,C,11,web_source,https://aec.am/en/exporter/4204/,high,false,"Armenia Export Catalog identifies Ararat Group LLC as a producer of mineral, spring and soft drinks under several brands; checked online 2026-12-17"
 04110915,,,unknown,,,false,"the State Register carries only a placeholder activity code; no other evidence found; web search: Searched Armenian+Latin name; only TOP-TEX LLC (floor coverings) found, different name, not evidence."
 04110958,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 04112138,Q,86,name_keyword,,high,false,name: medical centre
@@ -2660,7 +2660,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 05507136,G,47,model_knowledge,,high,false,pharmacy chain
 05507437,O,84,model_knowledge,,medium,false,name: regional administration; the second draft agrees
 05514397,S,,state_register,,low,false,activity code 94.99.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section Q (known: charity providing social services)
-05522764,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+05522764,M,71,web_source,https://abajyan.am/?l=en-US,high,false,Official site identifies P. Abajyan LLC as a construction-materials testing laboratory and certification body; checked online 2026-12-17
 05523234,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 05523921,C,10,model_knowledge,,medium,false,name: food factory; the second draft agrees
 05524005,C,,model_knowledge,,medium,false,known: hosiery manufacturer in Gyumri
@@ -2726,7 +2726,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 05565326,G,45,name_keyword,,medium,false,name: motors (car dealer)
 05800698,F,42,web_source,https://www.construction.am/arm/companies/undermoscow-construction-company/,high,false,Construction.am identifies TIN 05800698 and describes Merdzmoskovyan as a road-construction company; checked online 2026-12-17
 05801184,F,,model_knowledge,,low,false,name: cooperative construction enterprise (koopshin)
-05801607,,,unknown,,,false,a weak hint of section C (known: possibly dairy and cheese producer in Shirak; not confirmed) that the second draft does not confirm; not checked on the web
+05801607,C,10,web_source,https://infoport.am/am/news/economy/stugumneri-ardyunqum-aghiqayin-cupik-e-haytnabervel-eremyan-igit-ev-arzni-kat-apranqanishneri-artadranqum,high,false,Food-safety report identifies Igit as a producer of Chechil cheese; checked online 2026-12-17
 06000013,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 06104997,F,,web_source,https://www.spyur.am/en/companies/30781,low,false,Spyur entry GOHARIK construction organization Co.Ltd in Getap village; Shirak; building and construction work; URL taken from search result and not opened so match rests on name and region; read via search-index extract.
 06107438,F,41,web_source,https://www.construction.am/arm/companies/d-and-h-group/,high,false,Construction-industry profile identifies D and Age Group as a real-estate developer and construction company; checked online 2026-12-17
@@ -3013,7 +3013,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 09404465,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 09410845,E,,model_knowledge,,low,false,name: municipal communal services
 09412188,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
-09412454,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+09412454,C,25,web_source,https://en.wikipedia.org/wiki/Syunik_Province,high,false,Regional industry profile identifies Danesia as a Kajaran roofing-sheet manufacturer founded in 2000; checked online 2026-12-17
 09412694,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 09413172,G,47,web_source,https://www.construction.am/companies/modern-shop-reginox-llc/,high,false,Construction-industry profile and the official Modern store identify Reginox LLC as a kitchen-sink and fittings retailer; checked online 2026-12-17
 09413268,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
