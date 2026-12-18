@@ -364,7 +364,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1235,,02908843,Nest Exchange Limited,sector,K,low confidence (model_knowledge): known: Binance group entity (crypto exchange services),,false
 1236,,00240954,ՎԵՄ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1237,,01276124,ԲԵՆԹԼԻ ԵՐԵՎԱՆ,sector,G,low confidence (model_knowledge): name: Bentley car dealership,,false
-1246,,02918116,ԿՐԵԱՏԻՎ ՎԵՅՎ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
 1247,,02709967,ՀՈՒԱՎԵՅ ՏԵՔՆՈԼՈՋԻՍ ԱՐՄԵՆԻԱ,sector,G,low confidence (model_knowledge): known: Huawei subsidiary supplying telecom equipment and services,,false
 1248,,02322166,ՄՈՏՈՒՍ ՓՐՈԴԱՔՇՆ ԷՆԴ ԹՐԵՅԴ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
 1255,,09410845,ՔԱՋԱՐԱՆԻ ՀԱՄԱՅՆՔԻ ԿՈՄՈՒՆԱԼ ՏՆՏԵՍՈՒԹՅՈՒՆ,sector,E,low confidence (model_knowledge): name: municipal communal services,,false
@@ -375,7 +374,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1268,,02864096,ՄԱՅԿԱՐԳՈ,sector,G,low confidence (state_register): activity code 45.11.1 declared in the State Register (snapshot of 2023-11-22); the model draft points to section H (name: cargo delivery),,false
 1269,,00481709,ՎԻԿՏՈՐՅԱ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1270,,02328583,ԱՐՄԼՈԳ,sector,unknown,a weak hint of section H (name: log (logistics)) that the second draft does not confirm; not checked on the web,,false
-1274,,00906091,ԿԱՄ ԴԵՎԵԼՈՓՄԵՆԹՍ,sector,unknown,a weak hint of section F (name: developments (property development)) that the second draft does not confirm; not checked on the web,,false
 1275,,00911548,ՎԱՆ ԹԱՅՄ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1276,,03547267,ԱՄՏՋ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1277,,04430312,ՆԱՏԱԼԻ ԱԳՐՈ,sector,A,low confidence (model_knowledge): name: agro,,false
@@ -385,7 +383,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1284,,08270172,ԲԱՅՄԻ ԷՅ ԷՄ ԱՆՍԱՀՄԱՆԱՓԱԿ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
 1290,,03008868,ՍՎԵՏԱ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1294,,08245074,ԷՅ ԸՆԴ ՋԻ ՓԱՐԹՆԵՐՍ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-1296,,02824473,ՀԱԼԱԼ ՖՈՒԴ 2020,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1299,,00867122,ԳԻՌՈՍ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1301,,01344562,ՍՎԻՖԹ ԹՐԵՅԴ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
 1304,,02926723,ԲԱՌ ԲԱՐԵԼ,sector,unknown,a weak hint of section I (name: bar) that the second draft does not confirm; not checked on the web,,false
@@ -425,7 +422,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1397,,08233651,«ՄԱԿԳԼԱՍ ԹՐԵՅԴԻՆԳ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 1403,,00191389,«ԿՈՄԵՐՍԱՆՏ 1»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1404,,00484095,ԷԼԷՅ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-1405,,00886615,«ՍՈԼԻԴ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1407,,04726637,«Տ.Ա.Մ.-ԳՐԵՅՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1408,,00261566,ԼԵՎ ԸՆԴ ԴԱՎ ԳՐՈՒՊ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1409,,00933831,ՀԱՇ ՀԱՇ ԳԱԶ,sector,unknown,a weak hint of section G (name: gas (fuel retail)) that the second draft does not confirm; not checked on the web,,false
@@ -433,10 +429,8 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1412,,09802793,«ՍԻՍԻԱՆԻ ԲԵՌՆԱՈՒՂԵՎՈՐԱՏԱՐ ԱՎՏՈՏՐԱՆՍՊՈՐՏԱՅԻՆ»,sector,unknown,a weak hint of section F (known: Sisiani BUAT road construction contractor despite the transport name) that the second draft does not confirm; not checked on the web,,false
 1413,,00401878,ԱՐՄԵՆՄՈՏՈՐ,sector,C,low confidence (model_knowledge): known: electric motor plant in Yerevan,,false
 1414,,00862832,ՍԱՄՏԵՔՍ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-1415,,01247017,«ԴԱՎՄԱՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1420,,02903927,«ԱՓԹՐԵՅԴ»,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
 1421,,00928161,«ՍԵՂԱՆԻ ԹԵՆԻՍԻ ԱԶԳԱՅԻՆ ՊՐՈՖԵՍԻՈՆԱԼ ՍՊՈՐՏԱՅԻՆ ԼԻԳԱ»,sector,N,low confidence (state_register): activity code 81.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section R (name: table tennis sports league),,false
-1422,,00190705,«ՄՈՍԿՎԱ ՍԻԹԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1423,,01047197,«ԷՄ-ՋԻ-ԷՅ ԴԵՎԵԼՈՓՄԵՆԹ»,sector,J,low confidence (state_register): activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (name: development (property development)),,false
 1432,,09419341,«ԳԵՎ-ՌԱԶ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1434,,01825631,«ԱՐՓԻՍՈԼԱՐ»,sector,M,low confidence (state_register): activity code 69.20.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (known: ArpiSolar solar plant installer),,false
@@ -658,7 +652,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1935,,02635506,«ԷՆԵՐԳՈՍՏՐՈՅ»,sector,F,low confidence (model_knowledge): name: energy construction (stroy),,false
 1936,,01834924,«ԳԵՎ-ՍԱՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1937,,06965683,«ԱՌՍՈՖ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
-1947,,01307458,«ԻԳԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1948,,00486702,«ԱՐՏ-ՖՐՈՒԻՏՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1953,,00233616,«ԼԱՅԹ Ա Ա Գ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1955,,02296129,«ՔԱՐՖՈՐՅՈՒ»,sector,G,"low confidence (model_knowledge): name: car, likely car trade; the second draft agrees",,false
@@ -669,9 +662,7 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 1968,,88622315,ԱՐԹՈՒՐ ՂԱՐԻԲՅԱՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1970,,02660887,ԱԻԳ,name,AIG | АИГ,spelling not confirmed: abbreviation; Latin form assumed,,false
 1970,,02660887,ԱԻԳ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
-1971,,06108603,«ԼՈՄԱ ՍԻՍՏԵՄՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1973,,02874511,«ՄԱՐԿԵՏ ՊԼՅՈՒՍ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
-1975,,00200085,«ԳԵՄՈՊՈԼԻՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1976,,08219274,«ԱԴԻՍ ԳՐՈՒՊ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 1980,,27992995,ՆՈՐԱՅՐ ԱՂԱԲԵԿՅԱՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 1981,,08216904,«ԷԼԵԿՏՐԱԿԱՆ ՄԵՔԵՆԱՆԵՐԻ ԷՎՈԼՈՒՑԻՈՆ ԸՆԿԵՐՈՒԹՅՈՒՆ»,sector,unknown,"a weak hint of section G (name: electric cars, likely car trade) that the second draft does not confirm; not checked on the web",,false
@@ -780,7 +771,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2221,,00184762,«ԱՐԱՄԻՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2226,,02515951,«ՀԱՅԱՍՏԱՆԻ ԱԶԳԱՅԻՆ ՕԼԻՄՊԻԱԿԱՆ ԿՈՄԻՏԵ»,sector,S,low confidence (state_register): activity code 94.99.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section R (name: national Olympic committee),,false
 2227,,02294251,«ՎԳ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2229,,07616781,«Ս.Ա.Վ. ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2230,,02599576,«ԻՆԿՐԻՊՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2231,,01306266,«ՍԻԱՄ»,sector,G 46,low confidence (state_register): activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22),,false
 2233,,06939507,«ՈՓՅԱՆ ԵՂԲԱՅՐՆԵՐ»,name,Vopyan Brothers LLC | Братья Вопян ООО,spelling not confirmed: surname may be Vopyan or Opyan,,false
@@ -899,15 +889,11 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2447,,00479828,«ԳԱՍԷ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2451,,00492369,«ԳՈԼԴԵՆ ԹՐԵՅԴ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2452,,00471757,«ԱՄՕՍ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2454,,02647014,«ՍԳ ԻՄՊՈՐՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2457,,01007438,«Հ Կ ՓԵՅՓՐ»,name,H K Paper LLC | Х К Пейпер ООО,spelling not confirmed: initials restored from the Armenian letters,,false
 2459,,02587226,«ԴԱԿՌՈՒՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2460,,03501304,ԱՐՏԵՄԻԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2463,,00912266,«ԲԻՊԼԱՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2466,,00848189,«ԴԱՎԱՐՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2473,,02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,sector,M,low confidence (state_register): activity code 69.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section O (name: investigative committee),,false
 2485,,02629081,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՖԻՆԱՆՍՆԵՐԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,sector,M,low confidence (state_register): activity code 70.22.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section O (name: ministry),,false
-2497,,00444834,«ՎԻ ԷՅ ՎԻ ՕԻԼ»,sector,unknown,a weak hint of section G (name: oil (fuel trade likely)) that the second draft does not confirm; not checked on the web,,false
 2501,,03534841,«ՍԱՀԼԵՎՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2502,,01552302,«ԷՍ-ՍԻ-ԴԻ-ԷՄ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2507,,02639318,«ԱԿՎԻԼՈՆ ԹՐԵՅԴ»,name,Akvilon Trade CJSC | Аквилон Трейд ЗАО,spelling not confirmed: first word may be Akvilon or Aquilon,,false
@@ -991,7 +977,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2672,,02270444,«ՆԱՐԵ-ԱՆԻ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2673,,08621558,«ՊՌՈԴՈՒՍ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2674,,01264504,«ԱՍՏՂ ԶԵՅԹՈՒՆ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2675,,01295857,«ՄԱԱԹ ԸՆԴ ՔՈ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2677,,00065903,«ՄԵՐԻԷԼ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2683,,02595628,«ՓԱՐԻԶՅԱՆ ՍՈՒՐՃ ՖԱԿՏՈՐԻ»,sector,G,low confidence (state_register): activity code 47.29.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section C (known: Parisian Coffee roasting and packing brand),,false
 2685,,00141643,«ԱՄՔՈՐ ՀԱՅԱՍՏԱՆ» ԲԱՐԵԳՈՐԾԱԿԱՆ,sector,P,low confidence (state_register): activity code 85.59.5 declared in the State Register (snapshot of 2023-11-22); the model draft points to section Q (known: humanitarian relief charity (United Methodist Committee on Relief)),,false
@@ -1004,7 +989,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2699,,02603907,«ՍԱՆԴՈԶ Դ.Դ. ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՆԵՐԿԱՅԱՑՈՒՑՉՈՒԹՅՈՒՆ»,sector,M,low confidence (state_register): activity code 70.22.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section G (known: representative office of the Sandoz pharmaceutical company),,false
 2700,,00198276,«ԱՐԹԵՆՈՒՍ ՓԱՈՒՐ»,sector,unknown,a weak hint of section D (name: power (probably electricity generation)) that the second draft does not confirm; not checked on the web,,false
 2701,,02584484,ՖՐԵԶԵՆ,name,Frezen LLC | Фрезен ООО,spelling not confirmed: may be Fresen or Frezen,,false
-2701,,02584484,ՖՐԵԶԵՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2702,,02250095,«ԱԼՅԱՆՍ-ՏԵՐՄԻՆԱԼ»,sector,unknown,a weak hint of section H (name: terminal (probably customs terminal and warehousing)) that the second draft does not confirm; not checked on the web,,false
 2703,,00465326,«ՌՈՅԱԼ ԹԱՈՒԵՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2704,,01571417,ԱՐ-ՊԵ,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
@@ -1088,14 +1072,11 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 2844,,00468023,«ԱԳԱԶՈՍ ՍԱՀՄԱՆԱՓԱԿ ՊԱՏԱՍԽԱՆԱՏՎՈՒԹՅԱՄԲ ԸՆԿԵՐՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2847,,00157919,«ԵՐԿՈՒՆԵՏ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2850,,00063357,ՍԱԴԻՐԱՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2852,,01236123,«ԳԱԼԻՌՈՒ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2854,,04112189,«ԱՐՍՈՒԳՐԻԳ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2857,,07619808,«ՄԻՄԱՆԻԿ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2859,,03536485,ՀԱՆԱ-ՏՐԱՆՍ,sector,G,low confidence (state_register): activity code 46.38.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section H (name: Trans hints at transport),,false
-2861,,03547584,ՀԵՆԱՐ ՖՈՒԴ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2863,,00257096,«ՊՐՈՖՔՈՆՍԱԼԹ»,sector,M,low confidence (model_knowledge): name: consult hints at consulting; the second draft agrees,,false
 2864,,06805511,«ԷՅՋ ՓԻ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
-2865,,00480818,«ԷԴՈՌԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2871,,02201962,«ՊԱՏ ԳՐՈՒՊ»,name,Pat Group LLC | Пат Групп ООО,spelling not confirmed: first word may be Pat or PAT (abbreviation),,false
 2871,,02201962,«ՊԱՏ ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 2872,,02800109,«ԿԱՅԾ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
@@ -1208,7 +1189,6 @@ rank,total_1000_amd,tin,name_hy,field,value,reason,source_url,reviewed
 3018,,00473307,«ՖԵՆԻԿՍ-ԳՐՈՒՊ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 3020,,08906893,«ԹՈՒՐԻՍ»,name,Turis LLC | Турис ООО,spelling not confirmed: may be Turis or Touris,,false
 3020,,08906893,«ԹՈՒՐԻՍ»,sector,unknown,not in the State Register snapshot; no other evidence found; not checked on the web,,false
-3022,,02228751,«ՆԱԻՐԻՏ-2»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 3023,,01259633,ԼԻՄՈՆ,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 3024,,02247581,«ՆԱԴԱՐ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
 3025,,00150273,«ԶԵՏՏԱ»,sector,unknown,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web,,false
