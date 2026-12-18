@@ -436,7 +436,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00416445,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00420529,C,11,model_knowledge,,high,false,known: brewery; the second draft agrees
 00422412,M,71,state_register,,high,false,activity code 71.20.5 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: veterinary and phytosanitary services)
-00423218,C,24,web_source,https://www.armeniandiaspora.com/forum/2007/october-2007/109546-armenian-titanium-production-company-completed-construction-of-new-w?p=109546,high,false,"ArmInfo reports Armenian Titanium Production manufacturing aluminum powder and ferroalloys; customs data ties that former ranked spelling to TIN 00423218, now Wellar Group; checked online 2026-12-18"
+00423218,C,10,web_source,https://wellargroup.com/en,high,false,The official Wellar Group site describes its chocolate factory and production of chocolate candies and protein bars; current food-manufacturing evidence supersedes the historical metal-production activity; checked online 2026-12-18
 00429214,P,85,model_knowledge,,medium,false,name: national institute of education; the second draft agrees
 00429627,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00430814,G,45,model_knowledge,,medium,false,car dealer

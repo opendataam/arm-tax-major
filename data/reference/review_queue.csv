@@ -1402,7 +1402,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1727,,01833311,«ԼՈՒՍ ԱՍՏՂ»,name_en,Lus Astgh LLC,transliterated,Light Star,medium,different,,false
 1727,,01833311,«ԼՈՒՍ ԱՍՏՂ»,name_ru,Лус Астх ООО,transliterated,Звезда света,medium,different,,false
 1729,,00494769,«ԱՎՏՈ ՀԱՅԿ»,nace,M,state_register,G,low,different,,false
-1730,,00423218,«ՎԵԼԼԱՐ ԳՐՈՒՊ»,nace,C 24,web_source,unknown,,one_unknown,https://www.armeniandiaspora.com/forum/2007/october-2007/109546-armenian-titanium-production-company-completed-construction-of-new-w?p=109546,false
+1730,,00423218,«ՎԵԼԼԱՐ ԳՐՈՒՊ»,nace,C 10,web_source,unknown,,one_unknown,https://wellargroup.com/en,false
 1735,,05555856,«ՔՈՒԼ ԿԱՐԳՈ»,nace,G,state_register,unknown,,one_unknown,,false
 1736,,00508192,«ՎԵԳԱՍ ԷՔՍՊՈՐՏ»,nace,G 45,state_register,unknown,,one_unknown,,false
 1737,,02294595,«ՍՅՈՒՆ ԳՐՈՒՊ»,nace,G 45,state_register,unknown,,one_unknown,,false
