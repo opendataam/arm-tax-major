@@ -1353,6 +1353,8 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 1651,,04447538,ԱԳՐՈ ՇԻՆ,nace,G,state_register,unknown,,one_unknown,,false
 1652,,02301365,ՄԱՅՆԵՔՍ,nace,G 46,state_register,unknown,,one_unknown,,false
 1654,,01564498,ՄԵՐԻԱՆ ԳՐՈՒՊ,name_ru,Мериан Групп ООО,transliterated,Мериан Груп,medium,spelling,,false
+1654,,01564498,ՄԵՐԻԱՆ ԳՐՈՒՊ,nace,G 46,web_source,unknown,,one_unknown,https://armenia.mom-gmr.org/en/owners/individual-owners/owner/aram-mnatsakanyan-114943/,false
+1655,,02564574,«ՀԷՄ»,nace,F 43,web_source,unknown,,one_unknown,https://hemon.am/en_us/services/lighting-%26-intelligent-lighting-systems,false
 1657,,02825063,«ՀԵՏԱՔՐՔԻՐ ԱՌԱՋԱՐԿ»,name_en,HETAQRQIR ARAJARK LLC,translated,Interesting Offer,medium,different,,false
 1658,,06926461,ՀԱՅԱՍՏԱՆԻ ՍԱՄԲՈՅԻ ՖԵԴԵՐԱՑԻԱ,name_en,Sambo Federation of Armenia,translated,Armenian Sambo Federation,high,different,,false
 1658,,06926461,ՀԱՅԱՍՏԱՆԻ ՍԱՄԲՈՅԻ ՖԵԴԵՐԱՑԻԱ,nace,S,state_register,R 93,medium,different,,false
@@ -1609,6 +1611,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2008,,00173999,«ԳԵՈԿՈՍՄՈՍ»,nace,M 71,state_register,unknown,,one_unknown,,false
 2009,,01208043,«ԵՎՐՈՊԱ»,name_en,Europe LLC,translated,Europa,high,spelling,,false
 2009,,01208043,«ԵՎՐՈՊԱ»,nace,C 25,web_source,unknown,,one_unknown,https://top10armenia.com/listing-tag/%D5%A5%D5%BE%D6%80%D5%B8%D5%BA%D5%A1-europe/,false
+2010,,01268119,«ԿԱՍԱԴԵԼ ՍԹՈՐ»,nace,G 47,web_source,unknown,,one_unknown,https://www.yell.am/-KASADEL-STORE-LLC-CASADEL-SUPERMARKET-CHAIN-25445,false
 2011,,04441824,«ԳԼՈԲԱԼ ՍԹՈՆ»,nace,G 46,state_register,unknown,,one_unknown,,false
 2014,,01561611,«ԲԵԼԼԻՍ»,nace,F 41,web_source,unknown,,one_unknown,https://awr.am/en/bellisllc.am,false
 2015,,02610952,«ՍԱԼՍԱ ԴԻՎԵԼՈՓՄԵՆԹ»,nace,F,state_register,unknown,,one_unknown,,false
@@ -1822,6 +1825,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2263,,01537756,«ԵՎՐՈՍՏԱՆ-ՈՒՅՈՒՏ»,nace,C 16,state_register,unknown,,one_unknown,,false
 2264,,02528755,«ՎՈՐԼԴ ՎԻԺՆ ԻՆԹԵՐՆԵՅՇՆԼ» ՄԻՋԱԶԳԱՅԻՆ ԲԱՐԵԳՈՐԾԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_en,Armenian Branch of the International Charitable Organization World Vision International,known_brand,World Vision International Armenian Branch,high,different,,false
 2264,,02528755,«ՎՈՐԼԴ ՎԻԺՆ ԻՆԹԵՐՆԵՅՇՆԼ» ՄԻՋԱԶԳԱՅԻՆ ԲԱՐԵԳՈՐԾԱԿԱՆ ԿԱԶՄԱԿԵՐՊՈՒԹՅԱՆ ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_ru,Армянский филиал международной благотворительной организации Ворлд Вижн Интернешнл,known_brand,"Уорлд Вижн Интернэшнл, филиал в Армении",high,different,,false
+2265,,06950508,«ԱՐՏ ԳԼՈԲԱԼ»,nace,C 17,web_source,unknown,,one_unknown,https://arka.am/en/news/business/art_global_to_invest_amd_206_6_million_in_cardboard_production_in_armenia/,false
 2266,,03502736,«ԲԱԼԱՀՈՎԻՏ-1»,name_ru,Балаовит-1 ООО,transliterated,Балаховит-1,medium,spelling,,false
 2268,,09424007,«ՆԱՄԵ»,nace,G 46,state_register,unknown,,one_unknown,,false
 2269,,02264125,«ԷՖԹԻՋԻ ՔՈՆՍԱԼԹՆԹՍ»,nace,M 74,state_register,M 70,medium,division,,false
@@ -1831,6 +1835,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2273,,06947366,«ԲԵՍԱՌԱՍ»,nace,G 47,state_register,unknown,,one_unknown,,false
 2276,,07623658,«ԱԳՏ»,nace,G 46,state_register,unknown,,one_unknown,,false
 2278,,01544417,«ԱՍԿԱԼ ՈՒԱՅԹ»,nace,G 46,web_source,unknown,,one_unknown,http://www.aseliq.am/single/686,false
+2280,,02621803,«ԻՆՏԵՐՄԵԴ ԳՐՈՒՊ»,nace,G 46,web_source,unknown,,one_unknown,https://www.volza.com/p/hsn-code-3006/buyers/buyers-in-armenia/,false
 2283,,00257466,«ՀԱՆՐԱՅԻՆ ԿԱՊԵՐԻ ԵՎ ՏԵՂԵԿԱՏՎՈՒԹՅԱՆ ԿԵՆՏՐՈՆ»,name_en,Public Relations and Information Center SNCO,translated,Public Relations and Information Centre,medium,spelling,,false
 2283,,00257466,«ՀԱՆՐԱՅԻՆ ԿԱՊԵՐԻ ԵՎ ՏԵՂԵԿԱՏՎՈՒԹՅԱՆ ԿԵՆՏՐՈՆ»,name_ru,Центр общественных связей и информации ГНКО,translated,Центр по связям с общественностью и информации,medium,different,,false
 2283,,00257466,«ՀԱՆՐԱՅԻՆ ԿԱՊԵՐԻ ԵՎ ՏԵՂԵԿԱՏՎՈՒԹՅԱՆ ԿԵՆՏՐՈՆ»,nace,O,model_knowledge,unknown,,one_unknown,,false
@@ -2050,7 +2055,9 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2533,,05507437,«ՀՀ ՇԻՐԱԿԻ ՄԱՐԶՊԵՏԱՐԱՆԻ ԱՇԽԱՏԱԿԱԶՄ» ՊԵՏԱԿԱՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ,name_en,Staff of the Shirak Regional Administration of the Republic of Armenia State Administrative Institution,translated,Staff of the Shirak Regional Administration of the Republic of Armenia,high,spelling,,false
 2533,,05507437,«ՀՀ ՇԻՐԱԿԻ ՄԱՐԶՊԵՏԱՐԱՆԻ ԱՇԽԱՏԱԿԱԶՄ» ՊԵՏԱԿԱՆ ԿԱՌԱՎԱՐՉԱԿԱՆ ՀԻՄՆԱՐԿ,name_ru,Государственное управленческое учреждение Аппарат администрации Ширакской области Республики Армения,translated,Аппарат областной администрации Ширака Республики Армения,high,different,,false
 2535,,00105995,«ԼԱՅՖ -ՍՈՆԳ»,nace,G 47,state_register,unknown,,one_unknown,,false
+2536,,00181093,«ԲԱԼԿԱՆԻՄՊԵՔՍ»,nace,G 46,web_source,unknown,,one_unknown,https://www.exportgenius.in/armenia-importers-of-hair-color,false
 2537,,02501649,«ԵՐԵՎԱՆԻ ԹԻՎ 1 ՇՈՒԿԱ»,nace,unknown,unknown,G,low,one_unknown,,false
+2540,,01259066,«ՎԵՌԴԵ»,nace,N 81,web_source,unknown,,one_unknown,https://www.yell.am/-VERDE-LLC-VERDE-CLEANING-SERVICES-18967,false
 2542,,06948686,«ՓԱՅԼՔ»,nace,N 81,state_register,unknown,,one_unknown,,false
 2543,,02565827,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿԱՌԱՎԱՐՈՒԹՅԱՆՆ ԱՌԸՆԹԵՐ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՊԵՏԱԿԱՆ ԿՈՄԻՏԵԻ ԱՇԽԱՏԱԿԱԶՄ»,name_en,URBAN DEVELOPMENT COMMITTEE OF THE REPUBLIC OF ARMENIA STATE BODY,official,Staff of the Urban Development Committee of the Government of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/39056169,false
 2543,,02565827,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿԱՌԱՎԱՐՈՒԹՅԱՆՆ ԱՌԸՆԹԵՐ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՊԵՏԱԿԱՆ ԿՈՄԻՏԵԻ ԱՇԽԱՏԱԿԱԶՄ»,name_ru,КОМИТЕТ ПО ГРАДОСТРОИТЕЛЬСТВУ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,Аппарат Комитета по градостроительству при правительстве Республики Армения,high,different,https://e-register.moj.am/en/companies/39056169,false
@@ -2199,6 +2206,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2732,,02568463,«ՍՊԱՍԱՐԿՈՒՄ »,name_en,Servicing SNCO,translated,Service,low,different,,false
 2733,,03810263,«ԱԳԱԹԱՏ-ԳՈԼԴ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 2736,,01557322,«ԷԼ ԷՄ ՕԻԼ»,name_ru,Эл Эм Ойл ООО,transliterated,ЛМ Ойл,medium,spelling,,false
+2736,,01557322,«ԷԼ ԷՄ ՕԻԼ»,nace,G 46,web_source,unknown,,one_unknown,https://www.armeniayp.com/company/5543/LM_Oil_llc,false
 2737,,00467596,«ՍԱՍՍՏԵՔՍ»,nace,C,model_knowledge,unknown,,one_unknown,,false
 2739,,00018357,ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆ,name_en,STATE BODY,official,Constitutional Court of the Republic of Armenia,high,different,https://e-register.moj.am/en/companies/52152800,false
 2739,,00018357,ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆ,name_ru,ГОСУДАРСТВЕННЫЙ ОРГАН,official,Конституционный суд Республики Армения,high,different,https://e-register.moj.am/en/companies/52152800,false
@@ -2296,10 +2304,14 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2868,,00129719,«ԲՐԵՆԴ ԳՐՈՒՊ»,nace,M 74,state_register,unknown,,one_unknown,,false
 2869,,01282419,«ԳԱԳ ՏՐԱՆՍ»,nace,H 49,state_register,unknown,,one_unknown,,false
 2871,,02201962,«ՊԱՏ ԳՐՈՒՊ»,name_ru,Пат Групп ООО,transliterated,ПАТ Груп,medium,spelling,,false
+2872,,02800109,«ԿԱՅԾ»,nace,G 47,web_source,unknown,,one_unknown,https://www.autocard.am/en/stations/cng,false
+2876,,01541006,«ՄԵԳԻԷԼ»,nace,G 46,web_source,unknown,,one_unknown,https://www.volza.com/p/hsn-code-9021/buyers/buyers-in-armenia/,false
 2877,,02570592,«ԳՐԻԱՐ»,nace,F,model_knowledge,unknown,,one_unknown,,false
 2878,,03808571,«ՄԵԴԻԿԱԼ ՀՈՐԻԶՈՆ»,name_ru,Медикал Хоризон ООО,known_brand,Медикал Хорайзон,medium,spelling,,false
 2878,,03808571,«ՄԵԴԻԿԱԼ ՀՈՐԻԶՈՆ»,nace,C,model_knowledge,unknown,,one_unknown,,false
+2879,,01259308,«ԱՐՄՕՅԼ»,nace,C 19,web_source,unknown,,one_unknown,https://hetq.am/en/article/171089,false
 2880,,02659417,ԳՅՈՒՂԱՏՆՏԵՍՈՒԹՅԱՆ ԶԱՐԳԱՑՄԱՆ ՀԻՄՆԱԴՐԱՄ,nace,Q,state_register,unknown,,one_unknown,,false
+2881,,01258071,ՊՐՈՖՎԵՆՏ,nace,G 46,web_source,unknown,,one_unknown,https://www.yell.am/-PROFVENT-LLC-PROFVENT-VENTILATION-and-HEATING-SYSTEMS-45338,false
 2882,,02604263,«ԸԴՎԱՆՍԴ ԳԼՈԲԱԼ ԱՍԵԹՍ»,name_ru,Эдвансд Глобал Ассетс ЗАО,transliterated,Эдвансд Глобал Эссетс,medium,spelling,,false
 2883,,02272612,«ՊԼԱՏԻՆՈՒՄ ՕՅԼ»,nace,G 46,state_register,unknown,,one_unknown,,false
 2884,,00160662,ՕՐԻԳԻՆԱԼ ՎԵՆԴԻՆԳ,nace,G,model_knowledge,unknown,,one_unknown,,false
@@ -2318,12 +2330,17 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 2904,,02252007,«ԼԵՀԱԿԱՆ ԱՐԺԵԹՂԹԵՐԻ ԱՐՏԱԴՐԱՄԱՍ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅԱՆ» ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,name_ru,Армянский филиал Польской фабрики ценных бумаг,translated,Армянский филиал Польской типографии ценных бумаг,medium,spelling,,false
 2904,,02252007,«ԼԵՀԱԿԱՆ ԱՐԺԵԹՂԹԵՐԻ ԱՐՏԱԴՐԱՄԱՍ ԲԱԺՆԵՏԻՐԱԿԱՆ ԸՆԿԵՐՈՒԹՅԱՆ» ՀԱՅԱՍՏԱՆՅԱՆ ՄԱՍՆԱՃՅՈՒՂ,nace,M,state_register,C 18,medium,different,,false
 2906,,00071519,«ՏԵՐՄՈ-ԿԱՊՍ»,name_en,Termo-Kaps LLC,transliterated,Thermo-Caps,medium,spelling,,false
+2906,,00071519,«ՏԵՐՄՈ-ԿԱՊՍ»,nace,G 46,web_source,unknown,,one_unknown,https://am.all.biz/en/caps-are-thermoshrinkable-g581,false
 2908,,52173516,ԿԱՐԻՆԵ ՔՈՉԱՐՅԱՆ ԼԵՎՈՆԻ,name_ru,Карине Кочарян Левони ИП,transliterated,Карине Кочарян Левонович,high,spelling,,false
 2908,,52173516,ԿԱՐԻՆԵ ՔՈՉԱՐՅԱՆ ԼԵՎՈՆԻ,nace,G 47,state_register,unknown,,one_unknown,,false
 2909,,00467777,ԱԼԲՐԻԿ ՇԻՆ,nace,F 41,state_register,unknown,,one_unknown,,false
 2910,,02633612,«ՍԵՆՏԵՐՐԱ ՄԱՅՆԻՆԳ»,name_en,CENTERRA MINING CJSC,transliterated,Senterra Mining,medium,spelling,,false
+2912,,02706814,«ԼՅՈՒՄԻԵՐ ՕՊՏԻԿՍ»,nace,G 47,web_source,unknown,,one_unknown,https://www.lumiere.am/en,false
+2913,,00074818,«ԵՎՐՈՓՐՈՖԱՅԼ»,nace,C 25,web_source,unknown,,one_unknown,https://www.europrofile.am/en/about-us/,false
 2914,,01565114,«ՄԵԳԱՍՊՈՐՏ»,nace,G,model_knowledge,unknown,,one_unknown,,false
+2915,,01287809,«ԱՐՄԱԳՐՈ ԹՐԵՅԴ»,nace,G 46,web_source,unknown,,one_unknown,https://www.exportgenius.in/armenia-exporters-of-onions,false
 2916,,00005399,«ԴԱՅԱՆ»,nace,G 46,web_source,unknown,,one_unknown,https://orionmarkets.io/az/company-foreign/?id=4959,false
+2917,,00105084,«ՄԱՆԵ ՎՈՒԴ»,nace,C 31,web_source,unknown,,one_unknown,https://manewood.com/about-us-2/?lang=en,false
 2918,,04425606,«ԷՋ ԳԱԶ»,nace,G 47,state_register,unknown,,one_unknown,,false
 2922,,02509193,ԵՐԵՎԱՆԻ ԹԱՏՐՈՆԻ ԵՎ ԿԻՆՈՅԻ ՊԵՏԱԿԱՆ ԻՆՍՏԻՏՈՒՏ,name_en,Yerevan State Institute of Theatre and Cinematography SNCO,translated,Yerevan State Institute of Theatre and Cinema,high,spelling,,false
 2924,,02634631,ԲԻԶՆԵՍ ԱՐՄԵՆԻԱ ՀԻՄՆԱԴՐԱՄ,nace,L,state_register,unknown,,one_unknown,,false
@@ -2433,6 +2450,7 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 3051,,01500346,ԳԼԱՁՈՐ ՈՒՎԿ,name_en,Gladzor Universal Credit Organization,translated,Gladzor UVK,low,different,,false
 3051,,01500346,ԳԼԱՁՈՐ ՈՒՎԿ,name_ru,Универсальная кредитная организация Гладзор,translated,Гладзор УВК,low,different,,false
 3051,,01500346,ԳԼԱՁՈՐ ՈՒՎԿ,nace,K 64,licence_register,unknown,,one_unknown,https://www.cba.am/en/licensed-credit-organizations/,false
+3052,,03017455,«ԵՎՐՈՔԱՓ»,nace,G 46,web_source,unknown,,one_unknown,https://www.exportgenius.in/armenia-importers-of-alloy-coated-steel,false
 3053,,02648558,«ԴԵՎԵԼԱՆԴՈՈ»,nace,J 62,state_register,unknown,,one_unknown,,false
 3057,,02701906,«ՆԱՏՖՈՒԴ»,nace,G,model_knowledge,unknown,,one_unknown,,false
 3059,,01535966,«ՅՈՒՆԻՏՐԱՆՍ»,nace,H 52,web_source,unknown,,one_unknown,https://unitrans.am/en/,false
@@ -2453,9 +2471,11 @@ rank,total_1000_amd,tin,name_hy,field,value,origin,second_pass,second_pass_confi
 3070,,49602783,ԳՈՀԱՐ ԲԱԴԱԼՅԱՆ ՎԱՀՐԱՄԻ,nace,G 45,state_register,unknown,,one_unknown,,false
 3073,,02658542,«ԷՋԵՆՍԻ1»,nace,M 73,state_register,unknown,,one_unknown,,false
 3074,,00475121,«ԱՎՏՈՆԵՐԿՐՈՂ-5»,nace,G 45,state_register,unknown,,one_unknown,,false
+3075,,01273864,«ԱՐՄԱՐ ԹՐԵՅԴԻՆԳ»,nace,G 46,web_source,unknown,,one_unknown,https://www.yell.am/armar-trading-llc-europlast-construction-materials-import-and-sale-company-33350,false
 3076,,01241801,«ԷԼԻՏ ՇԱՆԹ»,name_en,Elite Shant LLC,transliterated,Elit Shant,medium,spelling,,false
 3078,,00472089,«ՍԼՈԹԵՐՀԱՈՒԶ»,nace,unknown,unknown,R 92,low,one_unknown,,false
 3079,,03315685,«ՄԱՆ ՀՈԼԴԻՆԳ»,nace,C 23,state_register,unknown,,one_unknown,,false
+3080,,00429627,ԼԱՎԵԼԻՆԱ,nace,G 46,web_source,unknown,,one_unknown,https://www.importgenius.com/importers/lavelina-llc,false
 3083,,01228598,«ԵՐԵՎԱՆԻ ՏՆԱՇԻՆԱԿԱՆ ԿՈՄԲԻՆԱՏ»,name_en,Yerevan House-Building Plant CJSC,translated,Yerevan Housing Construction Combine,high,different,,false
 3084,,00407506,«ԴԱՎԻԹ ԵՎ ԷԼԻՆԱ»,name_en,Davit and Elina LLC,transliterated,David and Elina,high,spelling,,false
 3085,,00079433,«ԹԱԹՍԹՈՈՒՆ»,name_en,Tatstone LLC,transliterated,Tatstun,low,spelling,,false
