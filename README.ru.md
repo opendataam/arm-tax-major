@@ -21,7 +21,7 @@
 
 Собранные исходные документы и база DuckDB версионируются вместе с репозиторием; `*.duckdb` использует Git LFS. После клонирования с установленным Git LFS при необходимости выполните `git lfs pull`.
 
-В [релизе v0.1.0](https://github.com/opendataam/arm-tax-major/releases/tag/v0.1.0) также доступны `arm_tax_major.duckdb.zst` (полная база, сжатая ZStandard), `arm-tax-major-raw.zip` (все страницы и книги источников) и `SHA256SUMS`. Релиз собран до сбора вложений страницы и содержит первые 101 книгу. Восстановление скачанной базы:
+В [релизе v0.2.0](https://github.com/opendataam/arm-tax-major/releases/tag/v0.2.0) также доступны `arm_tax_major.duckdb.zst` (полная база, сжатая ZStandard), `arm-tax-major-raw.zip` (все страницы и книги источников) и `SHA256SUMS`. Восстановление скачанной базы:
 
 ```bash
 zstd -d arm_tax_major.duckdb.zst -o arm_tax_major.duckdb

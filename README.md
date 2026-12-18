@@ -21,7 +21,7 @@ The database contains **151,931 taxpayer list rows**, including **43,000 major-t
 
 The collected raw documents and DuckDB database are versioned with the repository; `*.duckdb` uses Git LFS. After cloning with Git LFS installed, run `git lfs pull` if the database was not retrieved automatically.
 
-The [v0.1.0 release](https://github.com/opendataam/arm-tax-major/releases/tag/v0.1.0) also provides `arm_tax_major.duckdb.zst` (the full ZStandard-compressed database), `arm-tax-major-raw.zip` (all source pages and workbooks) and `SHA256SUMS`. The release was packaged before the page attachments were collected and holds the first 101 workbooks. Restore the downloaded database with:
+The [v0.2.0 release](https://github.com/opendataam/arm-tax-major/releases/tag/v0.2.0) also provides `arm_tax_major.duckdb.zst` (the full ZStandard-compressed database), `arm-tax-major-raw.zip` (all source pages and workbooks) and `SHA256SUMS`. Restore the downloaded database with:
 
 ```bash
 zstd -d arm_tax_major.duckdb.zst -o arm_tax_major.duckdb

@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-18
+
 ### Added
 
 - Collection of the structured `files[]` attachment blocks of the SRC page: 59 more files (8 XLSX workbooks and 51 PDF documents) in five new families — `microenterprise`, `deregistration`, `cash_register_deregistration`, `liquidated_taxpayers` and `diplomatic_missions`. The snapshot now holds 160 files, 266 worksheets and 2,210,694 source cells.

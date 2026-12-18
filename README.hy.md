@@ -21,7 +21,7 @@
 
 Հավաքված աղբյուրային փաստաթղթերն ու DuckDB բազան տարբերակվում են պահոցի հետ, իսկ `*.duckdb`-ը օգտագործում է Git LFS։ Git LFS-ով կլոնավորելուց հետո անհրաժեշտության դեպքում գործարկեք `git lfs pull`։
 
-[v0.1.0 թողարկում](https://github.com/opendataam/arm-tax-major/releases/tag/v0.1.0) լրացուցիչ տրամադրում է `arm_tax_major.duckdb.zst` (ամբողջական ZStandard սեղմված բազա), `arm-tax-major-raw.zip` (բոլոր աղբյուրային էջերն ու գրքերը) և `SHA256SUMS`։ Թողարկումը պատրաստվել է մինչև էջի կցորդների հավաքումը և ներառում է առաջին 101 գիրքը։ Ներբեռնված բազան վերականգնելու համար.
+[v0.2.0 թողարկում](https://github.com/opendataam/arm-tax-major/releases/tag/v0.2.0) լրացուցիչ տրամադրում է `arm_tax_major.duckdb.zst` (ամբողջական ZStandard սեղմված բազա), `arm-tax-major-raw.zip` (բոլոր աղբյուրային էջերն ու գրքերը) և `SHA256SUMS`։ Ներբեռնված բազան վերականգնելու համար.
 
 ```bash
 zstd -d arm_tax_major.duckdb.zst -o arm_tax_major.duckdb
