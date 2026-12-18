@@ -2737,7 +2737,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 06602309,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
 06605968,C,,model_knowledge,,low,false,known: Armenian Copper Programme copper smelter in Alaverdi
 06609263,N,80,web_source,https://www.spyur.am/am/companies/pahuni/36102/,high,false,Company profiles identify Pahuni LLC as a security and guard services company; checked online 2026-12-17
-06800361,F,41,web_source,https://www.construction.am/companies/spitak-1/,high,false,"Spitak-1 is identified as a construction organization and general contractor performing residential, commercial and specialized construction work; checked online 2026-12-18"
+06800361,F,43,web_source,https://www.construction.am/companies/spitak-1/,high,false,"Construction Portal Armenia identifies Spitak-1 as a general contractor performing earthworks, drilling, waterproofing, insulation and renovation work, which are specialized construction activities; checked online 2026-12-18"
 06805072,F,,model_knowledge,,medium,false,construction company
 06805261,Q,86,name_keyword,,high,false,name: medical centre
 06805511,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
