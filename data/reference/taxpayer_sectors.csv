@@ -195,7 +195,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00113795,C,10,state_register,,high,false,activity code 10.13.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: meat processing plant)
 00113821,A,,web_source,https://www.spyur.am/en/companies/39123,low,false,Spyur lists MAX FISH Co.Ltd as fish breeding/fish farm; activity address in Ararat Marz (Sayat-Nova) not Yerevan so place match is weak; read via search-index extract
 00115603,G,47,name_keyword,,medium,false,name: retail group
-00116004,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00116004,G,47,web_source,https://www.yell.am/%D0%97%D0%90%D0%9E-%D0%93%D0%9B%D0%9E%D0%91%D0%90%D0%9B%D0%90%D0%9F%D0%90%D0%A0%D0%90%D0%9B-%D0%9C%D0%90%D0%93%D0%90%D0%97%D0%98%D0%9D-%D0%9E%D0%94%D0%95%D0%96%D0%94%D0%AB-%D0%93%D0%90%D0%9F--23747,high,false,"Yell identifies GLOBALAPPARAL CJSC as the operator of the GAP clothing store, supporting retail sale of clothing; checked online 2026-12-18"
 00117212,F,41,web_source,https://www.artco.am/?app=AppHome&lang=en,high,false,"Artcompany describes its property development and urban development activities, and the Armenian developers association reports its residential construction projects; checked online 2026-12-18"
 00118583,L,68,state_register,,medium,false,activity code 68.20.1 declared in the State Register (snapshot of 2023-11-22)
 00118721,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
@@ -348,7 +348,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00215691,G,45,state_register,,medium,false,activity code 45.19.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: EV motors - vehicle trade presumed)
 00216102,G,45,name_keyword,,medium,false,name: motors (car dealer)
 00216507,G,45,model_knowledge,,medium,false,name: auto; Armtek auto parts distributor; the second draft agrees
-00218811,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00218811,G,46,web_source,https://fiscal.am/reference/company/qterminal,high,false,Fiscal.am ties Q Terminal LLC to TIN 00218811 and documents its dealership of Newland POS terminals; Softline describes Q-Terminal as a payment-terminal market supplier; checked online 2026-12-18
 00218923,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00219271,Q,,model_knowledge,,low,false,known: Wigmore clinic operator
 00219564,J,62,state_register,,medium,false,activity code 62.09.0 declared in the State Register (snapshot of 2023-11-22)
@@ -693,7 +693,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00870486,F,41,web_source,https://adatech.am/,high,false,The official ADATECH site describes capital construction and installation work and residential building projects; checked online 2026-12-16
 00870494,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
 00870667,R,93,model_knowledge,,high,false,known: football academy and training centre of the Football Federation of Armenia; the second draft agrees
-00870691,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00870691,F,43,web_source,https://www.dnb.com/business-directory/company-information.building_equipment_contractors.am,medium,false,"D&B classifies Intech Electric among building equipment contractors and Construction Portal lists it as an electrical and lighting supplier, supporting electrical installation; checked online 2026-12-18"
 00871619,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00871635,D,35,model_knowledge,,high,false,known: Dzoraget hydropower plant; the second draft agrees
 00873228,G,45,name_keyword,,medium,false,name: motors (car dealer likely)
@@ -754,7 +754,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 00907592,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched BEST BUY ARM CJSC Armenia; no page for this name found
 00907629,N,79,state_register,,medium,false,activity code 79.11.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: formerly Mouzenidis Travel tour operator; since renamed)
 00907877,F,41,state_register,,medium,false,activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22)
-00909297,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+00909297,G,46,web_source,https://www.exportgenius.in/armenia-importers-of-gem,medium,false,"Export Genius and Volza trade records identify Geo In Art LLC as an importer of garnet, amethyst, opal and other precious or semi-precious stones, supporting wholesale trade; checked online 2026-12-18"
 00909659,G,46,web_source,https://isolutions.am/distribution/,high,false,Official site identifies iSolutions as an authorized distributor of international technology brands; checked online 2026-12-17
 00909864,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 00910348,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -998,7 +998,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01269162,H,51,state_register,,high,false,activity code 51.10.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: airline Air Dilijans (formerly Aircompany Armenia))
 01269524,L,68,model_knowledge,,low,false,name: estate (real estate); the second draft agrees
 01269583,H,49,state_register,,medium,false,activity code 49.42.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: trans (transport))
-01270445,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01270445,H,52,web_source,https://spinnaker.am/,high,false,"The official Spinnaker Group site, Freightnet and Spyur describe international freight transport, logistics and freight forwarding services; checked online 2026-12-18"
 01270693,C,10,web_source,https://hetq.am/en/article/182326,high,false,Hetq identifies MF Export as one of two Armenian fish-processing plants whose fishery products were exported to Russia; checked online 2026-12-18
 01271051,C,10,state_register,,medium,false,activity code 10.39.0 declared in the State Register (snapshot of 2023-11-22)
 01271163,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
@@ -1103,7 +1103,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01326176,G,46,state_register,,low,false,activity code 46.90.0 declared in the State Register (snapshot of 2023-11-22)
 01326349,F,41,state_register,,high,false,activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: construction)
 01326666,G,45,state_register,,medium,false,activity code 45.11.2 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: cars)
-01326855,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01326855,G,46,web_source,https://nordmed.am/brand,high,false,"The official Nord Medical site states that it represents international pharmaceutical brands in Armenia and Spyur links the company to this site, supporting wholesale of pharmaceutical and medical goods; checked online 2026-12-18"
 01328198,J,62,state_register,,medium,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22)
 01328259,F,41,state_register,,high,false,activity code 41.20.1 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: housing construction investment)
 01328379,G,45,state_register,,medium,false,activity code 45.11.1 declared in the State Register (snapshot of 2023-11-22)
@@ -1236,7 +1236,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01555961,G,,model_knowledge,,low,false,known: former CARD AgroService supplying agricultural inputs and machinery
 01556303,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 01556354,M,,model_knowledge,,medium,false,name: state technical safety expertise; the second draft agrees
-01557245,,,unknown,,,false,a weak hint of section G (name: zoo (pet goods retail likely)) that the second draft does not confirm; not checked on the web
+01557245,G,46,web_source,https://www.exportgenius.in/armenia-importers-of-dog-food,medium,false,"Export Genius identifies Domzoo LLC as an importer of dog and cat food and TradeImex records Royal Canin shipments to Domzoo, supporting wholesale of pet food; checked online 2026-12-18"
 01557322,,,unknown,,,false,a weak hint of section G (name: oil (probably fuel trade)) that the second draft does not confirm; not checked on the web
 01557589,G,45,model_knowledge,,high,false,Toyota dealer
 01557735,I,56,model_knowledge,,medium,false,restaurant group with its own farm
@@ -1249,7 +1249,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01561662,G,46,web_source,https://www.spyur.am/en/companies/arndane/29526,medium,false,"import and sale of veterinary medicines and feed additives with a wholesale depot and shops, per spyur.am; read via search-index extract"
 01561878,F,,model_knowledge,,medium,false,name: -shin (construction); the second draft agrees
 01562313,C,33,web_source,https://touchmaster.am/,high,false,Official site describes servicing and repair of fiscal terminals and cash registers; checked online 2026-12-17
-01562348,,,unknown,,,false,a weak hint of section G (name: Moda hints at clothing retail) that the second draft does not confirm; not checked on the web
+01562348,G,47,web_source,https://www.yell.am/modamax-llc-marina-rinaldi-clothing-store-16238,high,false,"Yell identifies ModaMax LLC as the operator of the Marina Rinaldi clothing store, supporting retail sale of clothing; checked online 2026-12-18"
 01563401,G,,model_knowledge,,low,false,name: import (probably wholesale); the second draft agrees
 01563873,,,unknown,,,false,a weak hint of section F (name: residences (residential real estate development)) that the second draft does not confirm; not checked on the web
 01564042,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; web search: Searched HIY LLC with Armenia and spyur; only similarly named firms (Hey Armenia tour; Hyur Service) found; not evidence.
@@ -1299,7 +1299,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 01809336,I,,model_knowledge,,low,false,known: restaurant complex in Yerevan
 01815543,C,10,model_knowledge,,high,false,dairy producer
 01815551,G,,model_knowledge,,low,false,known: computer equipment supplier and system integrator
-01816562,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+01816562,G,46,web_source,https://patver.armsoft.am/Search/Product/100062?context=ByActor,medium,false,"The Patver catalogue ties Pharm-Service to TIN 01816562 while Jur and 2GIS describe its supplies and sales of household goods, supporting wholesale trade; checked online 2026-12-18"
 01817333,G,47,web_source,https://www.spyur.am/am/companies/ruben-building-materials-shop/85708,medium,false,"""Ruben"" building materials shop and warehouse run by this LLC; Yerevan, Sebastia 37/6 and Sherami 100; may also sell wholesale; read via search-index extract (site refuses direct fetch)"
 01818051,C,,model_knowledge,,medium,false,known: pharmaceutical manufacturer (infusion solutions)
 01821313,F,43,web_source,https://www.verif.com/en/company/Energonoroggarant-CJSC-68d9cd26129923033877b8a0/,medium,false,Energonoroggarant CJSC is listed in industrial machinery and equipment installation and among building equipment contractors; checked online 2026-12-18
@@ -1401,7 +1401,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02235463,G,47,model_knowledge,,high,false,electronics retail chain
 02235575,C,21,model_knowledge,,medium,false,known: pharmaceutical ingredients manufacturer; the second draft agrees
 02236362,J,62,model_knowledge,,high,false,electronic design automation software
-02236801,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02236801,G,47,web_source,https://www.exportgenius.in/armenia-importers-of-wigs,medium,false,"Export Genius records Trio Project importing wigs, hairpieces and eyelashes and Yell lists the Trio Project shop, supporting specialised retail trade; checked online 2026-12-18"
 02236956,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02237021,G,46,web_source,https://2gis.am/yerevan/firm/70000001087747058,high,false,2GIS identifies Baby-Sim LLC as a baby-food importer and its official social profile describes it as a food wholesaler; checked online 2026-12-17
 02237048,G,,web_source,https://spyur.am/am/companies/48151,medium,false,Lamito furniture-accessories shops with several showrooms in Yerevan; spyur.am listing names this LLC as the legal entity; read via search-index extract
@@ -1726,7 +1726,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02571227,G,,web_source,https://www.spyur.am/en/companies/mtd/4844/,medium,false,Spyur: MTD LLC Yerevan (Fuchiki St; mtd.am; founded 2004); POS terminal trade and import plus repair and servicing of bank equipment; read via search-index extract.
 02572315,C,22,web_source,https://www.spyur.am/en/companies/arm-plast/5456,medium,false,"Spyur: Arm Plast CJSC makes PVC and PE pipes, Parakar village, Armavir Marz; matches name, CJSC and Armavir. read via search-index extract"
 02572435,G,45,web_source,https://www.spyur.am/am/companies/vitesse/4629/,high,false,"Company profile identifies Vites as a motorcycle importer and seller, supporting motorcycle trade; checked online 2026-12-17"
-02572744,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02572744,J,62,web_source,https://www.f6s.com/companies/artificial-intelligence/armenia/co,medium,false,"F6S lists Libretto as an Armenian mobile application for musicians available on iOS and Android; exact-name match without a TIN, supporting software publishing and development; checked online 2026-12-18"
 02573033,G,46,web_source,https://www.spyur.am/am/companies/87422,medium,false,Spyur lists POLITAN LLC (Armenian name ՊՈԼԻՏԱՆ) Yerevan as confectionery import company; read via search-index extract
 02573342,C,11,name_keyword,,high,false,name: brandy factory
 02573582,R,,model_knowledge,,medium,false,known: fitness clubs (former Gold's Gym AR)
@@ -1822,7 +1822,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02609576,K,66,state_register,,medium,false,activity code 66.12.1 declared in the State Register (snapshot of 2023-11-22)
 02609826,G,,state_register,,high,false,activity code 46.51.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: iStore Apple reseller)
 02609893,,,unknown,,,false,a weak hint of section R (known: operator of an online betting site (not certain)) that the second draft does not confirm; not checked on the web
-02610438,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02610438,G,46,web_source,https://www.exportgenius.in/armenia-importers-of-macaroni,medium,false,"Export Genius customs records identify Armmet LLC as an importer of packaged macaroni and pasta products, supporting wholesale of food products; checked online 2026-12-18"
 02610686,F,41,state_register,,medium,false,activity code 41.10.0 declared in the State Register (snapshot of 2023-11-22)
 02610952,F,,state_register,,low,false,activity code 43.99.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section L (known: believed to be the owner of a shopping mall in Yerevan; not confirmed)
 02611611,J,,model_knowledge,,low,false,known: former Cinema Star cinema operator
@@ -1858,7 +1858,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02625503,Q,86,state_register,,high,false,activity code 86.90.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: national public health agency (disease control))
 02625855,C,33,web_source,https://verelq.am/ru/armenia/show/83690,high,false,"News report identifies Aquila Technics LLC as an aircraft maintenance company, supporting repair of transport equipment; checked online 2026-12-17"
 02625871,G,46,state_register,,high,false,activity code 46.71.2 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: petrol market (fuel trade))
-02626144,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02626144,G,46,web_source,https://www.medpro.am/Home/About,high,false,The official MEDPRO site describes supplies of medical and laboratory products and Spyur identifies the company as an importer of medical and laboratory equipment; checked online 2026-12-18
 02626384,C,18,state_register,,medium,false,activity code 18.13.0 declared in the State Register (snapshot of 2023-11-22)
 02626874,N,79,state_register,,medium,false,activity code 79.11.0 declared in the State Register (snapshot of 2023-11-22)
 02626882,A,03,state_register,,high,false,activity code 03.11.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: Sevan trout fish breeding company)
@@ -1914,7 +1914,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02639566,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02639574,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02640135,J,,state_register,,low,false,activity code 61.90.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section H (known: parcel delivery from foreign online shops (Onex))
-02640676,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02640676,G,46,web_source,https://www.exportgenius.in/company/firm-agrokompleks-named-after-n-i-tkachev-jsc/72546f7d3adcb9d5d2f9c9e52e4f93f1,medium,false,"Export Genius lists Mik Mar Armenian Branch as a buyer of agricultural poultry products and Seair ties Mik-Mar LLC to VAT 02640676, supporting wholesale of agricultural and food products; checked online 2026-12-18"
 02640918,K,64,name_keyword,,high,false,name: credit organisation
 02641447,C,,state_register,,low,false,activity code 10.89.9 declared in the State Register (snapshot of 2023-11-22); the model draft points to section F (known: construction company from Artsakh (not certain))
 02641591,J,62,state_register,,high,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (known: Cisco development office)
@@ -1948,7 +1948,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02648755,M,74,state_register,,medium,false,activity code 74.90.0 declared in the State Register (snapshot of 2023-11-22)
 02648824,J,62,state_register,,medium,false,activity code 62.01.0 declared in the State Register (snapshot of 2023-11-22)
 02648995,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
-02649715,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02649715,J,61,web_source,https://apps.db.ripe.net/db-web-ui/lookup?source=ripe&key=ORG-SL626-RIPE&type=organisation,high,false,The RIPE registry identifies Supercom LLC in Armenia as a Local Internet Registry and public AS records document its telecommunications network operations; checked online 2026-12-18
 02650327,N,79,state_register,,high,false,activity code 79.11.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: travel agency)
 02650335,G,47,state_register,,medium,false,activity code 47.30.1 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: oil (fuel trade likely))
 02651181,M,71,state_register,,medium,false,activity code 71.12.9 declared in the State Register (snapshot of 2023-11-22)
@@ -1981,7 +1981,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02658396,J,,state_register,,high,false,activity code 63.12.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: software)
 02658542,M,73,state_register,,medium,false,activity code 73.11.0 declared in the State Register (snapshot of 2023-11-22)
 02659417,Q,,state_register,,low,false,activity code 88.99.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section O (known: state foundation implementing agricultural programmes)
-02659476,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02659476,G,47,web_source,https://www.pages.am/en/pages/fortuna/,high,false,"Pages.am ties Fortuna Trade to the stated TIN and Yell identifies its Fortuna Home Shop selling home textiles and household goods, supporting retail trade; checked online 2026-12-18"
 02659502,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 02659596,M,,state_register,,high,false,activity code 74.90.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: environmental monitoring centre)
 02659649,I,55,model_knowledge,,high,false,known: The Alexander hotel in Yerevan; the second draft agrees
@@ -2269,7 +2269,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 02889819,G,45,state_register,,high,false,activity code 45.11.3 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: car showroom)
 02891708,G,,model_knowledge,,medium,false,"known: IT equipment distributor (ASBIS); both model drafts agree; the State Register carries 81.10.0 (section N), which does not fit"
 02893152,R,93,state_register,,medium,false,activity code 93.29.9 declared in the State Register (snapshot of 2023-11-22)
-02894706,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+02894706,F,41,web_source,https://staff.am/company/zover-staff-spe,high,false,"The Zover Staff company profile identifies it with Zover Estates, a residential real estate developer; the official Zover site documents end-to-end residential construction in Armenia; checked online 2026-12-18"
 02894962,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,Central Bank list: investment_company “Sirius Capital” CJSC
 02895097,K,66,licence_register,https://www.cba.am/en/licensed-investment-companies/,high,false,Central Bank list: investment_company “NEW VENTURE BROKERAGE” CJSC
 02895371,G,47,model_knowledge,,medium,false,non-resident online marketplace (Ozon)
@@ -2635,7 +2635,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 05023026,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 05023516,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 05024053,A,01,state_register,,medium,false,activity code 01.50.0 declared in the State Register (snapshot of 2023-11-22); the model draft agrees (name: fruit and former name Agro)
-05024088,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+05024088,G,46,web_source,https://www.yell.am/zakhar-product-llc-zakhar-product-import-of-food-products-71771,medium,false,"Yell identifies Zakhar Product LLC as an importer of food products and Kompass associates the company with eggs, supporting wholesale of food products; checked online 2026-12-18"
 05024466,G,47,state_register,,medium,false,activity code 47.30.2 declared in the State Register (snapshot of 2023-11-22)
 05024551,C,,state_register,,low,false,activity code 10.85.0 declared in the State Register (snapshot of 2023-11-22); the model draft points to section A (name: fish)
 05025296,G,45,name_keyword,,medium,false,name: motors (car dealer likely)
@@ -2928,7 +2928,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 08288443,G,45,name_keyword,,medium,false,name: motors; probably car trade
 08290316,,,unknown,,,false,"not in the State Register snapshot; no other evidence found; web search: Searched Big Deal LLC Armenia spyur. No listing found (only BIG SHAURMA / BIG ENERGO, different companies)."
 08293176,,,unknown,,,false,not in the State Register snapshot; no other evidence found; not checked on the web
-08296294,,,unknown,,,false,not in the State Register snapshot; no other evidence found; not checked on the web
+08296294,C,32,web_source,https://awr.am/en/arttech.am,medium,false,"Arttech is identified by Armenian Web Resources and 2GIS as a Yerevan digital dental laboratory making CAD/CAM crowns, veneers, inlays and prostheses; exact-name match without a TIN; checked online 2026-12-18"
 08299662,,,unknown,,,false,not in the State Register snapshot; no other evidence found; not checked on the web
 08303623,J,,model_knowledge,,low,false,known: BrainRocket IT company (software development)
 08303908,J,,model_knowledge,,medium,false,known: AI cloud and data centre company; the second draft agrees
@@ -3014,7 +3014,7 @@ tin,nace_section,nace_division,basis,source_url,confidence,reviewed,note
 09410845,E,,model_knowledge,,low,false,name: municipal communal services
 09412188,B,07,mining_register,,high,false,holds a permit to extract metallic minerals: files the mining payments report of SRC (mining_report)
 09412454,C,25,web_source,https://en.wikipedia.org/wiki/Syunik_Province,high,false,Regional industry profile identifies Danesia as a Kajaran roofing-sheet manufacturer founded in 2000; checked online 2026-12-17
-09412694,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
+09412694,G,46,web_source,https://www.volza.com/p/hsn-code-73065080090/buyers/,medium,false,"Volza trade records identify Liakar as an importer of steel tubes under HS 73065080090, supporting wholesale of metals and metal ores; checked online 2026-12-18"
 09413172,G,47,web_source,https://www.construction.am/companies/modern-shop-reginox-llc/,high,false,Construction-industry profile and the official Modern store identify Reginox LLC as a kitchen-sink and fittings retailer; checked online 2026-12-17
 09413268,,,unknown,,,false,the State Register carries only a placeholder activity code; no other evidence found; not checked on the web
 09414681,G,45,web_source,https://www.pages.am/en/repair-and-maintenance/?repair_and_maintenance_services%5B%5D=Repair%20and%20Maintenance%20of%20Motor%20Vehicles&page=2,high,false,Business directories identify Lav Ynker LLC as a motor-vehicle repair and maintenance provider; checked online 2026-12-17
