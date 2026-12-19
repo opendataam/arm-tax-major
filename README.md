@@ -157,5 +157,6 @@ See [database guide](docs/en/database.md), [source guide](docs/en/sources.md), [
 - One worksheet of the 2025 mining-payments workbook is hidden in Excel. It is loaded like the visible ones and flagged by `sheet_state = 'hidden'` in `v_mining_report`, `v_mining_tax_payment` and `v_mining_state_duty`.
 - Some recent location fields contain full addresses rather than a region or city. They are preserved and translated as printed, not geocoded.
 - No translation is represented as human-reviewed. The 216 terminology overrides were prepared without human review as well; `translation.reviewed` becomes true only for a row that a person marks in `overrides.csv`.
+- Locations that name a Yerevan district, a city, or a village that gives its name to a community are linked to the shared territory codes of [arm-territories](https://github.com/opendataam/arm-territories) (`data/links/arm-tax-major.csv`); other villages stay unlinked until a village-to-community table exists.
 
 Data source: State Revenue Committee of the Republic of Armenia, <https://www.src.am>. Repository code is available under the [MIT License](LICENSE); source-data rights remain with the original publisher.
