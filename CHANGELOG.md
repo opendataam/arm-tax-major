@@ -11,6 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `display_en` and `display_ru` in `reference_taxpayer_name` and `v_taxpayer`, `taxpayer_display_en` and `taxpayer_display_ru` at the end of `v_major_taxpayer` and `v_major_taxpayer_latest`: the English and Russian names in a form fit for a screen. Capitals of the State Register become ordinary case, repeated legal forms and stray marks are dropped. `name_en` and `name_ru` keep the wording of the source.
 - `data/reference/name_case.csv` (381 abbreviations, brands and common words) and `data/reference/display_names.csv` (73 names written by hand: newer register names, transliterated descriptions, misprints), both read by the build.
 - Quality check `reference_name_display`.
+- 26 more sector labels backed by a web page (`web_source`), from a search of 7 December 2026: 21 `medium`, 5 `low`, none reviewed. All are companies outside the 2025 annual list, so its unclassified payment share stays at 3.0%. 2,512 taxpayers now have a NACE section and 625 are `unknown`.
 
 ### Fixed
 
