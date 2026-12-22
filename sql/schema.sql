@@ -205,11 +205,15 @@ CREATE TABLE reference_taxpayer_name (
     method VARCHAR NOT NULL,
     source_url VARCHAR,
     reviewed BOOLEAN NOT NULL DEFAULT FALSE,
-    note VARCHAR
+    note VARCHAR,
+    display_en VARCHAR NOT NULL,
+    display_ru VARCHAR NOT NULL
 );
 COMMENT ON TABLE reference_taxpayer_name IS 'English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv. Generated reference data, not published by SRC; a row is not human-reviewed unless reviewed is true.';
 COMMENT ON COLUMN reference_taxpayer_name.name_hy IS 'Armenian spelling the row was written for; dim_taxpayer.name_hy is the current canonical spelling.';
 COMMENT ON COLUMN reference_taxpayer_name.method IS 'official: printed by the State Register of Legal Entities, the Central Bank licence lists or another authoritative source named in source_url; known_brand: a Latin brand restored from its phonetic Armenian spelling; translated: a meaningful Armenian phrase; transliterated: a personal or coined name. When the two languages differ, the weaker method is recorded and note explains.';
+COMMENT ON COLUMN reference_taxpayer_name.display_en IS 'name_en as a screen shows it: capitals of the register turned into ordinary case, a repeated legal form dropped, misprints and transliterated descriptions corrected by data/reference/display_names.csv. Derived at build; cite name_en for the wording of the source.';
+COMMENT ON COLUMN reference_taxpayer_name.display_ru IS 'name_ru as a screen shows it; see display_en.';
 COMMENT ON COLUMN reference_taxpayer_name.source_url IS 'Page that prints the name; always filled for method official.';
 COMMENT ON COLUMN reference_taxpayer_name.reviewed IS 'True only when a person has checked the row and set the flag in the CSV file. No generator sets it.';
 

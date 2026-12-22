@@ -3,7 +3,7 @@ import unittest
 
 import duckdb
 
-from arm_tax_major import config, licences, reference, register, translations
+from arm_tax_major import config, display, licences, reference, register, translations
 from arm_tax_major.utils import read_json
 
 ARMENIAN = "[Ա-֏]"
@@ -190,7 +190,7 @@ class DatabaseTest(unittest.TestCase):
             SELECT column_name FROM information_schema.columns WHERE table_name = 'v_major_taxpayer' ORDER BY ordinal_position
         """)]
         added = ["taxpayer_name_en", "taxpayer_name_ru", "taxpayer_name_method", "nace_section", "nace_division",
-                 "sector_hy", "sector_en", "sector_ru", "sector_basis"]
+                 "sector_hy", "sector_en", "sector_ru", "sector_basis", "taxpayer_display_en", "taxpayer_display_ru"]
         before = ["entry_id", "file_id", "content_id", "source_order", "reference_year", "reference_month", "is_archive",
                   "is_recalculated", "url", "sheet_index", "row_num", "rank_no", "taxpayer_tin", "taxpayer_name_hy",
                   "location_hy", "location_en", "location_ru", "total_1000_amd", "tax_authority_1000_amd", "customs_1000_amd",
@@ -248,6 +248,13 @@ class DatabaseTest(unittest.TestCase):
             SELECT taxpayer_tin FROM reference_taxpayer_name
             WHERE regexp_matches(name_en || name_ru, '{ARMENIAN}') OR regexp_matches(name_en, '[А-Яа-яЁё]')
         """), [])
+
+    def test_display_names_follow_the_files(self):
+        case, overrides = display.read_case(), display.read_overrides()
+        names = reference.read_names()
+        self.assertEqual(set(overrides) - {row["tin"] for row in names}, set(), "a hand-written display name without a names row")
+        expected = {(row["tin"], *display.display_names(row, case, overrides).values()) for row in names}
+        self.assertEqual(set(self.query("SELECT taxpayer_tin, display_en, display_ru FROM reference_taxpayer_name")), expected)
 
     def test_official_names_are_the_printed_ones(self):
         cache, snapshot = register.read_cache(), register.read_snapshot()

@@ -90,7 +90,7 @@ SELECT e.entry_id, e.file_id, f.content_id, f.source_order, f.reference_year, f.
        p.vat_excise_refund_1000_amd,
        n.name_en AS taxpayer_name_en, n.name_ru AS taxpayer_name_ru, n.method AS taxpayer_name_method,
        s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
-       s.basis AS sector_basis
+       s.basis AS sector_basis, n.display_en AS taxpayer_display_en, n.display_ru AS taxpayer_display_ru
 FROM list_entry e
 JOIN meta_file f USING (file_id)
 LEFT JOIN dim_location l USING (location_id)
@@ -101,6 +101,7 @@ LEFT JOIN dim_sector d ON d.nace_section = s.nace_section
 WHERE e.family = 'major_taxpayers';
 COMMENT ON VIEW v_major_taxpayer IS 'One wide row per published major-taxpayer rank; all monetary columns retain the published thousand-AMD unit. The English and Russian names and the sector are generated reference data keyed by TIN, not SRC data; they are NULL for taxpayers outside the reference files.';
 COMMENT ON COLUMN v_major_taxpayer.taxpayer_name_en IS 'English name from reference_taxpayer_name; NULL when the TIN has no reference row.';
+COMMENT ON COLUMN v_major_taxpayer.taxpayer_display_en IS 'English name in ordinary case for screens and charts; taxpayer_name_en keeps the wording of the source.';
 COMMENT ON COLUMN v_major_taxpayer.taxpayer_name_method IS 'How the English and Russian names were obtained: official, known_brand, translated or transliterated.';
 COMMENT ON COLUMN v_major_taxpayer.nace_section IS 'NACE Rev. 2 section of the main activity from reference_taxpayer_sector; NULL when unknown or not classified.';
 COMMENT ON COLUMN v_major_taxpayer.sector_basis IS 'Evidence behind the sector; unknown means the taxpayer was examined and deliberately left without a label.';
@@ -117,7 +118,7 @@ SELECT t.taxpayer_tin, t.name_hy, n.name_en, n.name_ru, n.method AS name_method,
        n.reviewed AS name_reviewed, t.n_spellings, t.n_entries, t.first_year, t.last_year, t.in_major_ranking,
        s.nace_section, s.nace_division, d.name_hy AS sector_hy, d.name_en AS sector_en, d.name_ru AS sector_ru,
        s.basis AS sector_basis, s.confidence AS sector_confidence, s.source_url AS sector_source_url,
-       s.reviewed AS sector_reviewed
+       s.reviewed AS sector_reviewed, n.display_en, n.display_ru
 FROM dim_taxpayer t
 LEFT JOIN reference_taxpayer_name n USING (taxpayer_tin)
 LEFT JOIN reference_taxpayer_sector s USING (taxpayer_tin)

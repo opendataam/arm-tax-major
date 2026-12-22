@@ -250,6 +250,17 @@ WHERE trim(name_en) = '' OR trim(name_ru) = '' OR regexp_matches(name_en, '[Ա-�
    OR regexp_matches(name_en, '[А-Яа-яЁё]');
 
 INSERT INTO qc_summary
+SELECT 'reference_name_display', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'ERROR' END,
+       count(*) || ' display names that are only a legal form, repeat one or use the wrong script'
+           || coalesce(' (' || string_agg(taxpayer_tin, ', ' ORDER BY taxpayer_tin) || ')', '')
+FROM reference_taxpayer_name
+WHERE regexp_matches(display_en || ' | ' || display_ru, '[Ա-֏]') OR regexp_matches(display_en, '[А-Яа-яЁё]')
+   OR regexp_matches(display_en, '^(LLC|CJSC|OJSC|SNCO|CNCO|Fund|State Body|STATE BODY|FCBR)?$')
+   OR regexp_matches(display_ru, '^(ООО|ЗАО|ОАО|ГНКО|МНО|Фонд|Государственный орган|ГОСУДАРСТВЕННЫЙ ОРГАН|ИКОТ)?$')
+   OR regexp_matches(display_en, '(LLC LLC|CJSC CJSC|OJSC OJSC|SNCO SNCO|(?i:foundation fund|fund fund))$')
+   OR regexp_matches(display_ru, '(ООО ООО|ЗАО ЗАО|ОАО ОАО|ГНКО ГНКО|(?i:фонд фонд))$');
+
+INSERT INTO qc_summary
 SELECT 'reference_name_spelling', CASE WHEN count(*) = 0 THEN 'OK' ELSE 'WARN' END,
        count(*) || ' reference names written for an Armenian spelling that SRC has not published for that TIN'
 FROM reference_taxpayer_name r
