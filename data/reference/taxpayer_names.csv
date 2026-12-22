@@ -21,7 +21,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00007679,«ՄԱԼԽԱՍՅԱՆՑ 12»,MALKHASYANTS 12 LLC,МАЛХАСЯНЦ 12 ООО,official,https://e-register.moj.am/en/companies/28543274,false,name as printed by the register site on 2026-12-16
 00007748,«ԻԶՄԻՐԼՅԱՆ» ԲԺՇԿԱԿԱՆ ԿԵՆՏՐՈՆ,Izmirlian Medical Center CJSC,Медицинский центр Измирлян ЗАО,known_brand,,false,
 00007841,«ԷՆԵՐԳԱՆՈՐՈԳՈՒՄ»,Energy Repair OJSC,Энергоремонт ОАО,translated,,false,Armenian compound Energanorogum
-00008519,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԱՇԽԱՏԱԿԱԶՄ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39342449,false,name as printed by the register site on 2026-12-16
+00008519,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱԶԳԱՅԻՆ ԺՈՂՈՎԻ ԱՇԽԱՏԱԿԱԶՄ»,Staff of the National Assembly of the Republic of Armenia,Аппарат Национального собрания Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 00008921,ՀՀ ԳԻՏՈՒԹՅՈՒՆՆԵՐԻ ԱԶԳԱՅԻՆ ԱԿԱԴԵՄԻԱՅԻ Ա.Բ. ՆԱԼԲԱՆԴՅԱՆԻ ԱՆՎԱՆ ՔԻՄԻԱԿԱՆ ՖԻԶԻԿԱՅԻ ԻՆՍՏԻՏՈՒՏ,A.B. NALBANDYANI ANVAN QIMIAKAN FIZIKAYI INSTITUT SNCO,А.Б. НАЛБАНДЙАНИ АНВАН КИМИАКАН ФИЗИКАЙИ ИНСТИТУТ ГНКО,official,https://e-register.moj.am/en/companies/10026681,false,name as printed by the register site on 2026-12-16
 00009072,«ՌԻՈ»,RIO CJSC,РИО ЗАО,official,https://e-register.moj.am/en/companies/278310,false,name as printed by the register site on 2026-12-16
 00009381,«ԵՐԵՎԱՆՏՐԱՆՍ»,Yerevantrans CJSC,Еревантранс ЗАО,transliterated,,false,
@@ -33,7 +33,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00014742,ԳԱԶԱՎԻԿ,Gazavik LLC,Газавик ООО,transliterated,,false,
 00015729,«ԷՆԵՐԳԱՑԱՆՑՇԻՆ»,Energatsantsshin OJSC,Энергацанцшин ОАО,transliterated,,false,means power network construction
 00017037,«ՅՈՒ ԵՎ Մ»,Yu and M LLC,Ю и М ООО,transliterated,,false,
-00018357,ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆ,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/52152800,false,name as printed by the register site on 2026-12-16
+00018357,ՀՀ ՍԱՀՄԱՆԱԴՐԱԿԱՆ ԴԱՏԱՐԱՆ,Constitutional Court of the Republic of Armenia,Конституционный суд Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 00018682,«ԽԱՉՀԱՐ»,Khachhar LLC,Хачар ООО,transliterated,,false,
 00019333,«ԼԱՆՍ»,Lans LLC,Ланс ООО,known_brand,,false,
 00019746,ՍՈՖԱԴ,Sofad LLC,Софад ООО,transliterated,,false,
@@ -75,7 +75,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00058169,ՄԵՏԱԼ ՈՒՈՐԼԴ,METAL WORLD LLC,МЕТАЛ УОРЛД ООО,official,https://e-register.moj.am/en/companies/37462793,false,name as printed by the register site on 2026-12-16
 00059627,«ԿԱՐԿՈՄԱՎՏՈ»,Karcomauto LLC,Каркомавто ООО,known_brand,,false,spelling not confirmed: Karcomauto or Karkomavto
 00059635,«ՎԵՆԴԱ»,Venda LLC,Венда ООО,transliterated,,false,
-00061508,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՇՎԵՔՆՆԻՉ ՊԱԼԱՏ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39267469,false,name as printed by the register site on 2026-12-16
+00061508,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՇՎԵՔՆՆԻՉ ՊԱԼԱՏ»,Audit Chamber of the Republic of Armenia,Аудиторская палата Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 00061695,«ԱՐՄԵՆԱԼ»,ARMENAL CJSC,АРМЕНАЛ ЗАО,official,https://e-register.moj.am/en/companies/37480348,false,name as printed by the register site on 2026-12-16
 00061961,«ԱՅ ՔՅՈՒ ԷՍ»,IQS LLC,АЙ КЮ ЭС ООО,official,https://e-register.moj.am/en/companies/37481655,false,name as printed by the register site on 2026-12-16
 00062594,«ԳԵՈ-ՆԱԼ»,Geo-Nal LLC,Гео-Нал ООО,transliterated,,false,
@@ -313,7 +313,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00184205,«ԱՆՏԱՌԱՅԻՆ ՇԻՆ»,ANTARAYIN SHIN LLC,АНТАРАИН ШИН ООО,official,https://e-register.moj.am/en/companies/51134361,false,name as printed by the register site on 2026-12-16
 00184762,«ԱՐԱՄԻՏ»,ARAMITH LLC,АРАМИТ ООО,official,https://e-register.moj.am/en/companies/51148162,false,name as printed by the register site on 2026-12-16
 00189449,«ՀՅՈՒՍԻՍԱՅԻՆ ՈՒՂԻ»,NORTHERN ROUTE LLC,СЕВЕРНЫЙ ПУТЬ ООО,official,https://e-register.moj.am/en/companies/51251910,false,name as printed by the register site on 2026-12-16
-00189782,"«ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ, ՏԵԽՆԻԿԱԿԱՆ ԵՎ ՀՐԴԵՀԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»",STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/51260317,false,name as printed by the register site on 2026-12-16
+00189782,"«ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ, ՏԵԽՆԻԿԱԿԱՆ ԵՎ ՀՐԴԵՀԱՅԻՆ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»","Urban Development, Technical and Fire Safety Inspection Body","Инспекционный орган по градостроительству, технической и пожарной безопасности",translated,,false,the State Register prints only the legal form instead of a name
 00190705,«ՄՈՍԿՎԱ ՍԻԹԻ»,MOSCOW CITY LLC,МОСКВА СИТИ ООО,official,https://e-register.moj.am/en/companies/51283627,false,name as printed by the register site on 2026-12-16
 00190876,ՆՈՅ ԻՆՎԵՍՏ ԳՐՈՒՊ,NOY INVEST GROUP LLC,НОЙ ИНВЕСТ ГРУП ООО,official,https://e-register.moj.am/en/companies/51287327,false,name as printed by the register site on 2026-12-16
 00191389,«ԿՈՄԵՐՍԱՆՏ 1»,KOMERSANT 1 LLC,КОМЕРСАНТ 1 ООО,official,https://e-register.moj.am/en/companies/51296823,false,name as printed by the register site on 2026-12-16
@@ -479,7 +479,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00450801,«ԲԻԴԵՔ»,Bidek LLC,Бидек ООО,transliterated,,false,
 00452333,«ՏԱՐԱՍ»,Taras OJSC,Тарас ОАО,transliterated,,false,
 00454054,«ՖԻԼԻՊ ՄՈՐՐԻՍ ԱՐՄԵՆԻԱ»,Philip Morris Armenia LLC,Филип Моррис Армения ООО,known_brand,,false,
-00454227,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՍՆՆԴԱՄԹԵՐՔԻ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39381194,false,name as printed by the register site on 2026-12-16
+00454227,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՍՆՆԴԱՄԹԵՐՔԻ ԱՆՎՏԱՆԳՈՒԹՅԱՆ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,Food Safety Inspection Body of the Republic of Armenia,Инспекционный орган по безопасности пищевых продуктов Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 00455659,«ԱՌԱՏ-ԱՎԻԱ»,ARAT-AVIA LLC,АРАТ-АВИА ООО,official,https://e-register.moj.am/en/companies/41195504,false,name as printed by the register site on 2026-12-16
 00456033,«ՕԼԻՄՊ ՔՆՍԹՐԱՔՇՆ»,OLIMP CONSTRUCTION LLC,ОЛИМП КОНСТРАКШН ООО,official,https://e-register.moj.am/en/companies/41388742,false,name as printed by the register site on 2026-12-16
 00456403,«ՌԱՖ-ՕՋԱԽ»,RAF-OJAKH LLC,РАФ-ОДЖАХ ООО,official,https://e-register.moj.am/en/companies/41473649,false,name as printed by the register site on 2026-12-16
@@ -544,7 +544,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 00480818,«ԷԴՈՌԱ»,EDORA LLC,ЭДОРА ООО,official,https://e-register.moj.am/en/companies/51344259,false,name as printed by the register site on 2026-12-16
 00481062,ԷՄ.ԷՅ.ՋԻ,M.A.G LLC,Эм.Эй.Джи ООО,transliterated,,false,name_en as printed by the State Register
 00481595,«ԳՐԻԳՈՐՅԱՆ ՇԻՆ»,GRIGORYAN SHIN LLC,ГРИГОРЯН ШИН ООО,official,https://e-register.moj.am/en/companies/51400440,false,name as printed by the register site on 2026-12-16
-00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/51404104,false,name as printed by the register site on 2026-12-16
+00481699,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀԱԿԱՆ ԵՎ ԱՇԽԱՏԱՆՔԻ ՏԵՍՉԱԿԱՆ ՄԱՐՄԻՆ»,Health and Labour Inspection Body of the Republic of Armenia,Инспекционный орган по здравоохранению и труду Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 00481709,ՎԻԿՏՈՐՅԱ ԳՐՈՒՊ,VIKTORIA GROUP LLC,ВИКТОРИЯ ГРУП ООО,official,https://e-register.moj.am/en/companies/51404512,false,name as printed by the register site on 2026-12-16
 00482547,«ԱՄՊԵՐ»,AMPER CJSC,АМПЕР ЗАО,official,https://e-register.moj.am/en/companies/51465330,false,name as printed by the register site on 2026-12-16
 00482856,«ԿՈՄՄԵՐՑԵ»,COMMERCE LLC,КОММЕРЦЕ ООО,official,https://e-register.moj.am/en/companies/51478995,false,name as printed by the register site on 2026-12-16
@@ -910,7 +910,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 01222841,«ԱՌԱԳԱՍՏԱՆԱՎ»,Aragastanav LLC,Арагастанав ООО,transliterated,,false,means sailing ship
 01222953,«ԹԱՄԱՐԱ ԵՎ ԱՆԻ»,Tamara and Ani LLC,Тамара и Ани ООО,transliterated,,false,
 01222961,«ԳԵՎՄԻԿ»,Gevmik LLC,Гевмик ООО,transliterated,,false,
-01223338,«ՀԱՐԿԱԴԻՐ ԿԱՏԱՐՈՒՄՆ ԱՊԱՀՈՎՈՂ ԾԱՌԱՅՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/10046233,false,name as printed by the register site on 2026-12-16
+01223338,«ՀԱՐԿԱԴԻՐ ԿԱՏԱՐՈՒՄՆ ԱՊԱՀՈՎՈՂ ԾԱՌԱՅՈՒԹՅՈՒՆ»,Compulsory Enforcement Service,Служба принудительного исполнения,translated,,false,the State Register prints only the legal form instead of a name
 01223415,ՀՈՎՆԱՆՅԱՆ ԻՆՏԵՐՆԵՅՇՆԼ,Hovnanian International LLC,Овнанян Интернейшнл ООО,known_brand,,false,
 01224623,«ԱՐԹ ՎԱՅՆ»,Art Wine CJSC,Арт Вайн ЗАО,known_brand,,false,
 01224751,«ՍԵՅՍՄԻԿ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՏԱՐԱԾՔԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,REGIONAL SURVEY FOR SEISMIC PROTECTION SNCO,РЕГИОНАЛНАЯ СЛУЖБА СЕЙСМИЧЕСКОЙ ЗАЩИТЫ ГНКО,official,https://e-register.moj.am/en/companies/10047089,false,name as printed by the register site on 2026-12-16
@@ -1362,7 +1362,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02201962,«ՊԱՏ ԳՐՈՒՊ»,Pat Group LLC,Пат Групп ООО,transliterated,,false,spelling not confirmed: first word may be Pat or PAT (abbreviation)
 02202097,«ՏԻՏԱՆ-93»,Titan-93 LLC,Титан-93 ООО,transliterated,,false,
 02204515,«ՇԵՆԳԱՎԻԹ» ԲԺՇԿԱԿԱՆ ԿԵՆՏՐՈՆ,Shengavit Medical Centre CJSC,Медицинский центр Шенгавит ЗАО,translated,,false,
-02204739,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/10043358,false,name as printed by the register site on 2026-12-16
+02204739,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅԱՆ ՔՐԵԱԿԱՏԱՐՈՂԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,Penitentiary Service of the Ministry of Justice of the Republic of Armenia,Уголовно-исполнительная служба Министерства юстиции Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02205028,«ԵՐԵՎԱՆԻ ՋԵՐՄԱԷԼԵԿՏՐԱԿԵՆՏՐՈՆ»,Yerevan Thermal Power Plant CJSC,Ереванская теплоэлектроцентраль ЗАО,translated,,false,
 02206132,«ՀԻԴՐՈԷԼԵԿՏՐԱՄՈՆՏԱԺ»,Hydroelectromontazh CJSC,Гидроэлектромонтаж ЗАО,transliterated,,false,
 02206356,«ՔՎԱՆՏ» ՈՒՍՈՒՄՆԱԳԻՏԱԿԱՆ,Quantum Educational and Scientific Cooperative,Учебно-научный кооператив Квант,translated,,false,spelling not confirmed: the school is known as Quantum College; the Armenian spelling reads Kvant
@@ -1589,7 +1589,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02505735,«ԱՐՖԱՐՄԱՑԻԱ»,Arpharmacia CJSC,Арфармация ЗАО,known_brand,,false,spelling not confirmed: Arpharmacia or Arfarmacia
 02506264,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՐԴԱՐԱԴԱՏՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,Ministry of Justice of the Republic of Armenia,Министерство юстиции Республики Армения,translated,,false,
 02506317,«ՀԱՅԱՍՏԱՆԻ ԱԶԳԱՅԻՆ ՊԱՏԿԵՐԱՍՐԱՀ»,National Gallery of Armenia SNCO,Национальная галерея Армении ГНКО,translated,,false,
-02506634,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԴԱՏԱԽԱԶՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/10024622,false,name as printed by the register site on 2026-12-16
+02506634,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԴԱՏԱԽԱԶՈՒԹՅՈՒՆ»,Prosecutor's Office of the Republic of Armenia,Прокуратура Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02507171,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԱՌՈՂՋԱՊԱՀՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,Ministry of Health of the Republic of Armenia,Министерство здравоохранения Республики Армения,translated,,false,
 02507198,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՇՐՋԱԿԱ ՄԻՋԱՎԱՅՐԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,MINISTRY OF ENVIRONMENT OF THE REPUBLIC OF ARMENIA STATE BODY,МИНИСТЕРСТВО ОКРУЖАЮЩЕЙ СРЕДЫ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39055773,false,name as printed by the register site on 2026-12-16
 02507464,«ՀԱՅՓՈՍՏ»,HayPost CJSC,Айпост ЗАО,known_brand,,false,
@@ -1629,7 +1629,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02521876,«ԻՄՊՈՒԼՍ-Ա»,Impuls-A CJSC,Импульс-А ЗАО,transliterated,,false,spelling not confirmed: Impuls or Impulse
 02522053,ՀՀ ԿԵՆՏՐՈՆԱԿԱՆ ԲԱՆԿ,Central Bank of the Republic of Armenia,Центральный банк Республики Армения,translated,,false,
 02522096,«ԲԻ ԼԱՅՆ»,B Line LLC,Би Лайн ООО,transliterated,,false,spelling not confirmed: first word may be B or Bi or Bee
-02522157,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/49975583,false,name as printed by the register site on 2026-12-16
+02522157,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՊԱՇՏՊԱՆՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,Ministry of Defence of the Republic of Armenia,Министерство обороны Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02524256,«ԱՐՏԷՔՍԻՄ»,Artexim LLC,Артэксим ООО,transliterated,,false,
 02524317,«ԵՐԷՆԵՐԳՈ»,Yerenergo CJSC,Ерэнерго ЗАО,transliterated,,false,
 02524368,«ԳԵՐԱՏԵՍՉԱԿԱՆ ՇԵՆՔԵՐԻ ՊԱՀՊԱՆՄԱՆ ԵՎ ՇԱՀԱԳՈՐԾՄԱՆ»,Departmental Buildings Maintenance and Operation CJSC,Содержание и эксплуатация ведомственных зданий ЗАО,translated,,false,
@@ -1642,10 +1642,10 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02529689,«ՔԵՅ-ՓԻ-ԷՄ-ՋԻ ԱՐՄԵՆԻԱ»,KPMG ARMENIA LLC,КПМГ Армения ООО,known_brand,,false,name_en as printed by the State Register
 02529731,«ԿԱՐԻՆ»,Karin LLC,Карин ООО,transliterated,,false,
 02530231,«ՊԱՐՏՆՅՈՐ»,Partner LLC,Партнёр ООО,translated,,false,
-02531594,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ ԿԱՐԳԱՎՈՐՈՂ ՀԱՆՁՆԱԺՈՂՈՎ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/10038587,false,name as printed by the register site on 2026-12-16
+02531594,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՆՐԱՅԻՆ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ ԿԱՐԳԱՎՈՐՈՂ ՀԱՆՁՆԱԺՈՂՈՎ»,Public Services Regulatory Commission of the Republic of Armenia,Комиссия по регулированию общественных услуг Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02532786,ՏԵԽՆՈՊԼԱՍՏ,Technoplast LLC,Технопласт ООО,transliterated,,false,spelling not confirmed: Technoplast or Tekhnoplast
 02533075,«ԵՐԵՎԱՆ ՀՅՈՒՐԱՆՈՑ»,Yerevan Hotel OJSC,Гостиница Ереван ОАО,translated,,false,
-02534328,«ԿԱԴԱՍՏՐԻ ԿՈՄԻՏԵ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39109374,false,name as printed by the register site on 2026-12-16
+02534328,«ԿԱԴԱՍՏՐԻ ԿՈՄԻՏԵ»,Cadastre Committee,Комитет кадастра,translated,,false,the State Register prints only the legal form instead of a name
 02535097,ԲԱՑ ՀԱՍԱՐԱԿՈՒԹՅԱՆ ԻՆՍՏԻՏՈՒՏԻ ՕԺԱՆԴԱԿՈՒԹՅԱՆ ՀԻՄՆԱԴՐԱՄԻ ՀԱՅԿԱԿԱՆ ՄԱՍՆԱՃՅՈՒՂ,Armenian Branch of the Open Society Institute Assistance Foundation,Армянский филиал Фонда содействия Института Открытое общество,translated,,false,
 02535733,«ԻՆԳՈ ԱՐՄԵՆԻԱ» ԱՊԱՀՈՎԱԳՐԱԿԱՆ,INGO Armenia Insurance,Страховая компания ИНГО Армения,known_brand,,false,
 02536701,ԱՇԽԱՏ.ԵՎ ԶԲԱՂՎԱԾ.ՀԱՆՐԱՊ.ԾԱՌԱՅ.,Republican Service of Labour and Employment,Республиканская служба труда и занятости,translated,,false,abbreviated in the source; expanded
@@ -1702,7 +1702,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02564558,«ՌԵՆՇԻՆ »,Renshin LLC,Реншин ООО,transliterated,,false,
 02564574,«ՀԷՄ»,HEM LLC,ГEМ ООО,official,https://e-register.moj.am/en/companies/39048322,false,name as printed by the register site on 2026-12-16
 02565105,«ԳՈՒՐԳԵՆ ԴԱՎԹՅԱՆ»,Gurgen Davtyan LLC,Гурген Давтян ООО,transliterated,,false,company named after a person
-02565518,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱԿԱՆ ԱՐԴՅՈՒՆԱԲԵՐՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39056034,false,name as printed by the register site on 2026-12-16
+02565518,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԲԱՐՁՐ ՏԵԽՆՈԼՈԳԻԱԿԱՆ ԱՐԴՅՈՒՆԱԲԵՐՈՒԹՅԱՆ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,Ministry of High-Tech Industry of the Republic of Armenia,Министерство высокотехнологической промышленности Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02565542,«ՀԻԴՐՈՕԴԵՐԵՎՈՒԹԱԲԱՆՈՒԹՅԱՆ ԵՎ ՄԹՆՈԼՈՐՏԱՅԻՆ ԵՐԵՎՈՒՅԹՆԵՐԻ ՎՐԱ ԱԿՏԻՎ ՆԵՐԳՈՐԾՈՒԹՅԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,Service of Hydrometeorology and Active Influence on Atmospheric Phenomena SNCO,Служба гидрометеорологии и активного воздействия на атмосферные явления ГНКО,translated,,false,
 02565611,«ԱՎՏՈՀԱՈՒՍ»,Autohaus LLC,Автохаус ООО,transliterated,,false,spelling not confirmed: Autohaus or Avtohaus
 02565827,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿԱՌԱՎԱՐՈՒԹՅԱՆՆ ԱՌԸՆԹԵՐ ՔԱՂԱՔԱՇԻՆՈՒԹՅԱՆ ՊԵՏԱԿԱՆ ԿՈՄԻՏԵԻ ԱՇԽԱՏԱԿԱԶՄ»,URBAN DEVELOPMENT COMMITTEE OF THE REPUBLIC OF ARMENIA STATE BODY,КОМИТЕТ ПО ГРАДОСТРОИТЕЛЬСТВУ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39056169,false,name as printed by the register site on 2026-12-16
@@ -1775,7 +1775,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02588804,«ԱՐՄԵՆԻԱ ՎԱՅՆ» ԳՈՐԾԱՐԱՆ,Armenia Wine Factory LLC,Завод Армения Вайн ООО,known_brand,,false,
 02588839,«ԼԱՎ-ՍԱՐ»,Lav-Sar LLC,Лав-Сар ООО,transliterated,,false,
 02589075,«ՄՈՒԼՏԻ ՄՈԹՈՐՍ»,Multi Motors LLC,Мульти Моторс ООО,known_brand,,false,
-02589128,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՏՈՒԿ ՔՆՆՉԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/39277686,false,name as printed by the register site on 2026-12-16
+02589128,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՀԱՏՈՒԿ ՔՆՆՉԱԿԱՆ ԾԱՌԱՅՈՒԹՅՈՒՆ»,Special Investigation Service of the Republic of Armenia,Специальная следственная служба Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02589581,«ԼԻԳԱ ԻՆՇՈՒՐԱՆՍ» ԱՊԱՀՈՎԱԳՐԱԿԱՆ,Liga Insurance CJSC,Лига Иншуранс ЗАО,known_brand,,false,
 02589994,«ԱԴՈԲ ԴԻՎԵԼՈՓՄԵՆԹ ԱՐՄ»,ADOBE DEVELOPMENT ARM LLC,Адоб Девелопмент Арм ООО,known_brand,,false,name_en as printed by the State Register
 02590728,«ՎԻՎԱՌՈ ԲԵԹԻՆԳ»,Vivaro Betting LLC,Виваро Беттинг ООО,known_brand,,false,
@@ -1876,7 +1876,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02629616,«ԷՄ.ՅՈՒ.ՔԵՅ. ՔՈՄՓՅՈՒԹԵՐՍ»,M. U. K. COMPUTERS LLC,ЭМ.Ю.КЕЙ. КОМПЮТЕРС ООО,official,https://e-register.moj.am/en/companies/49080220,false,name as printed by the register site on 2026-12-16
 02629813,«ՍՈՖԹ ԿՈՆՍՏՐԱԿՏ»,SOFT CONSTRUCT CJSC,СОФТ КОНСТРАКТ ЗАО,official,https://e-register.moj.am/en/companies/49088052,false,name as printed by the register site on 2026-12-16
 02630441,«ԲԻՎԱՔ ՀԱՅԱՍՏԱՆ»,BIVAC Armenia CJSC,Бивак Армения ЗАО,known_brand,,false,
-02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/49151621,false,name as printed by the register site on 2026-12-16
+02631263,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ՔՆՆՉԱԿԱՆ ԿՈՄԻՏԵԻ ԴԵՊԱՐՏԱՄԵՆՏ»,Department of the Investigative Committee of the Republic of Armenia,Департамент Следственного комитета Республики Армения,translated,,false,the State Register prints only the legal form instead of a name
 02632439,«ԷՍԴԻԷՄ»,SDM LLC,ЭСДИЭМ ООО,official,https://e-register.moj.am/en/companies/49209040,false,name as printed by the register site on 2026-12-16
 02632705,ՖԻԳԱՐՈ,FIGARO LLC,ФИГАРО ООО,official,https://e-register.moj.am/en/companies/49226140,false,name as printed by the register site on 2026-12-16
 02633149,«ԱԼ ՊԱՌԿՈ ՀՅՈՒՐԱՆՈՑ»,Al Parco Hotel LLC,Отель Аль Парко ООО,transliterated,,false,spelling not confirmed: Al Parco assumed
@@ -2002,7 +2002,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02663216,«ՎԻՆԵԹԻ ԷՅԷՄ»,VINETI AM CJSC,Винети Эйэм ЗАО,known_brand,,false,name_en as printed by the State Register
 02663696,ԿԱՍԿԱԴ-ՄԻՐՏԵԿ,CASCADE-MIRTEK CJSC,КАСКАД-МИРТЕК ЗАО,official,https://e-register.moj.am/en/companies/50556562,false,name as printed by the register site on 2026-12-16
 02664235,ԿՈԿԱ ԻՄՊՈՐՏ,COCA IMPORT LLC,КОКА ИМПОРТ ООО,official,https://e-register.moj.am/en/companies/50560838,false,name as printed by the register site on 2026-12-16
-02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,BRANCH OF FICHTNER GMBH & CO.KG IN ARMENIA FCBR,ИKОТ,official,https://e-register.moj.am/en/companies/50569116,false,name as printed by the register site on 2026-12-16
+02664802,«ՖԻԽՏՆԵՐ ԳՄԲՀ ԸՆԴ ԿՈ ԿԳ-Ի ՄԱՍՆԱՃՅՈՒՂԸ ՀԱՅԱՍՏԱՆՈՒՄ»,Armenian Branch of Fichtner GmbH & Co. KG,Армянский филиал Фихтнер ГмбХ энд Ко. КГ,translated,,false,the State Register prints only the legal form instead of a name in Russian; the English name follows the register
 02664949,«ԷՆ ՇԻՆ»,EN SHIN LLC,ЭН ШИН ООО,official,https://e-register.moj.am/en/companies/50572563,false,name as printed by the register site on 2026-12-16
 02665848,«ԴԻՋԻԳԵՅՄ»,DIGIGAME LLC,ДИДЖИГЕЙМ ООО,official,https://e-register.moj.am/en/companies/50583775,false,name as printed by the register site on 2026-12-16
 02665864,«ՍԻՓԻԷՍ ՕԻԼ»,CPS OIL LLC,Сипиэс Ойл ООО,known_brand,,false,name_en as printed by the State Register
@@ -2079,7 +2079,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 02698527,«ՄՈՒԼՏԻ ԹՐԱՔ»,MULTI TRUCK LLC,МУЛЬТИ ТРАК ООО,official,https://e-register.moj.am/en/companies/51646327,false,name as printed by the register site on 2026-12-16
 02698604,«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԷԿՈՆՈՄԻԿԱՅԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»,THE MINISTRY OF ECONOMY OF THE REPUBLIC OF ARMENIA STATE BODY,МИНИСТЕРСТВО ЭКОНОМИКИ РЕСПУБЛИКИ АРМЕНИЯ ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/51649633,false,name as printed by the register site on 2026-12-16
 02698612,«ՌԵՏՐՈ-ՇԻՆ»,RETRO-SHIN LLC,РЕТРО-ШИН ООО,official,https://e-register.moj.am/en/companies/51650064,false,name as printed by the register site on 2026-12-16
-02698732,"«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿՐԹՈՒԹՅԱՆ,ԳԻՏՈՒԹՅԱՆ, ՄՇԱԿՈՒՅԹԻ ԵՎ ՍՊՈՐՏԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»",STATE BODY,ГОСУДАРСТВЕННЫЙ ОРГАН,official,https://e-register.moj.am/en/companies/51653660,false,name as printed by the register site on 2026-12-16
+02698732,"«ՀԱՅԱՍՏԱՆԻ ՀԱՆՐԱՊԵՏՈՒԹՅԱՆ ԿՐԹՈՒԹՅԱՆ,ԳԻՏՈՒԹՅԱՆ, ՄՇԱԿՈՒՅԹԻ ԵՎ ՍՊՈՐՏԻ ՆԱԽԱՐԱՐՈՒԹՅՈՒՆ»","Ministry of Education, Science, Culture and Sport of the Republic of Armenia","Министерство образования, науки, культуры и спорта Республики Армения",translated,,false,the State Register prints only the legal form instead of a name
 02700078,«ՄԵԳԱ ՖՈՒԴ»,MEGA FUD LLC,МЕГА ФУД ООО,official,https://e-register.moj.am/en/companies/39173923,false,name as printed by the register site on 2026-12-16
 02700216,«ՆՈՐՄԵԴ»,Normed LLC,Нормед ООО,transliterated,,false,
 02700283,ԵՐԵՎԱՆՅԱՆ ԿՐԿԵՍ,Yerevan Circus LLC,Ереванский цирк ООО,translated,,false,
@@ -2883,7 +2883,7 @@ tin,name_hy,name_en,name_ru,method,source_url,reviewed,note
 08227239,«ՏԵՍԱՆԿՅՈՒՆ»,TESANKYUN LLC,ТЕСАНКЮН ООО,official,https://e-register.moj.am/en/companies/53325964,false,name as printed by the register site on 2026-12-16
 08230283,«ԿԵՀ ԱՐՄԵՆԻԱ»,KEH ARMENIA LLC,КЕХ АРМЕНИЯ ООО,official,https://e-register.moj.am/en/companies/53412208,false,name as printed by the register site on 2026-12-16
 08230541,«ԷՆԻ ՄՈԹՈՐՍ»,ANY MOTORS LLC,ЭНИ МОТОРС ООО,official,https://e-register.moj.am/en/companies/53417690,false,name as printed by the register site on 2026-12-16
-08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,ARMENIAN BRANCH OF CHINA NATIONAL ELECTRIC ENGINEERING GO. LTD FCBR,ИKОТ,official,https://e-register.moj.am/en/companies/53471673,false,name as printed by the register site on 2026-12-16
+08232872,«ՉԱՅՆԱ ՆԵՇՆԼ ԷԼԵՔԹՐԻՔ ԻՆՋԵՆԻԻՐԻՆԳ ԸՆԿԵՐՈՒԹՅՈՒՆ ՍՊԸ-Ի ՀԱՅԱՍՏԱՆԻ ՄԱՍՆԱՃՅՈՒՂ»,Armenian Branch of China National Electric Engineering Co. Ltd,Армянский филиал Чайна Нэшнл Электрик Инжиниринг Ко. Лтд,translated,,false,the State Register prints only the legal form instead of a name in Russian; the English name follows the register
 08233651,«ՄԱԿԳԼԱՍ ԹՐԵՅԴԻՆԳ»,MAKGLAS TRADING LLC,МАКГЛАС ТРЕЙДИНГ ООО,official,https://e-register.moj.am/en/companies/53489477,false,name as printed by the register site on 2026-12-16
 08233798,«ԲԵՈԳԱ»,BEOGA LLC,БЕОГА ООО,official,https://e-register.moj.am/en/companies/53492850,false,name as printed by the register site on 2026-12-16
 08234723,«ԱԱ ՔՈՄՓԱՆԻ»,AA COMPANY LLC,АА КОМПАНИ ООО,official,https://e-register.moj.am/en/companies/53509971,false,name as printed by the register site on 2026-12-16

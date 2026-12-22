@@ -487,6 +487,8 @@ English and Russian taxpayer names loaded from data/reference/taxpayer_names.csv
 | `source_url` | VARCHAR | Page that prints the name; always filled for method official. |
 | `reviewed` | BOOLEAN | True only when a person has checked the row and set the flag in the CSV file. No generator sets it. |
 | `note` | VARCHAR |  |
+| `display_en` | VARCHAR | name_en as a screen shows it: capitals of the register turned into ordinary case, a repeated legal form dropped, misprints and transliterated descriptions corrected by data/reference/display_names.csv. Derived at build; cite name_en for the wording of the source. |
+| `display_ru` | VARCHAR | name_ru as a screen shows it; see display_en. |
 
 ### `reference_taxpayer_sector` (table, 3,137 rows)
 
@@ -520,7 +522,7 @@ Persistent Armenian-English-Russian translation memory. A translation is not hum
 
 ## Data quality
 
-### `qc_summary` (table, 43 rows)
+### `qc_summary` (table, 44 rows)
 
 Data quality checks executed during every build.
 
@@ -689,6 +691,8 @@ One wide row per published major-taxpayer rank; all monetary columns retain the 
 | `sector_en` | VARCHAR |  |
 | `sector_ru` | VARCHAR |  |
 | `sector_basis` | VARCHAR | Evidence behind the sector; unknown means the taxpayer was examined and deliberately left without a label. |
+| `taxpayer_display_en` | VARCHAR | English name in ordinary case for screens and charts; taxpayer_name_en keeps the wording of the source. |
+| `taxpayer_display_ru` | VARCHAR |  |
 
 ### `v_major_taxpayer_latest` (view, 35,000 rows)
 
@@ -731,6 +735,8 @@ One complete preferred workbook edition per year-to-date period; recalculated ed
 | `sector_en` | VARCHAR |  |
 | `sector_ru` | VARCHAR |  |
 | `sector_basis` | VARCHAR |  |
+| `taxpayer_display_en` | VARCHAR |  |
+| `taxpayer_display_ru` | VARCHAR |  |
 
 ### `v_mining_export` (view, 99 rows)
 
@@ -1054,3 +1060,5 @@ Taxpayer dimension keyed by TIN: canonical Armenian name with the generated Engl
 | `sector_confidence` | VARCHAR |  |
 | `sector_source_url` | VARCHAR |  |
 | `sector_reviewed` | BOOLEAN |  |
+| `display_en` | VARCHAR |  |
+| `display_ru` | VARCHAR |  |

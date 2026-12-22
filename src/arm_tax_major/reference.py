@@ -12,7 +12,7 @@ from difflib import SequenceMatcher
 
 import duckdb
 
-from . import config, licences, register
+from . import config, display, licences, register
 from .translations import contains_armenian
 from .utils import clean_text
 
@@ -129,6 +129,9 @@ UNAVAILABLE = re.compile(r"\s*\((?:The company name is not available in the curr
 QUOTES = str.maketrans("", "", "\"«»“”„‟՚՛ՙ")
 LEGAL_FORMS = {"llc", "ltd", "cjsc", "ojsc", "jsc", "sp", "snco", "cnco", "fund", "fcbr",
                "ооо", "зао", "оао", "ао", "ип", "гнко", "мно", "фонд"}
+# Printed in place of a name: a state body or a foreign branch whose name was not registered in the language.
+# The register types the Russian code of a branch with a Latin K.
+FORMS_WITHOUT_NAME = LEGAL_FORMS | {"state body", "государственный орган", "икот", "иkот"}
 LEGAL_FORM = re.compile(r"(?:^|\s)([A-Za-z]{2,5}|[А-Яа-я]{2,4})$")
 # Legal forms of the register snapshot as the register site prints them after an English and a Russian name.
 SNAPSHOT_FORMS = {"ՍՊԸ": ("LLC", "ООО"), "ՓԲԸ": ("CJSC", "ЗАО"), "ԲԲԸ": ("OJSC", "ОАО"), "ՀՄԴ": ("Fund", "Фонд"),
@@ -165,7 +168,7 @@ def official_name(listed: str | None) -> str | None:
     if not value or contains_armenian(value):
         return None
     value = clean_text(value.translate(QUOTES))
-    if not value or value.casefold() in LEGAL_FORMS:
+    if not value or value.casefold() in FORMS_WITHOUT_NAME:
         return None
     return value
 
@@ -302,8 +305,10 @@ def database_records() -> tuple[list[dict], list[dict], list[dict]]:
         {"nace_section": section, "first_division": first, "last_division": last, "name_hy": hy, "name_en": en, "name_ru": ru}
         for section, (first, last, hy, en, ru) in SECTIONS.items()
     ]
+    case, overrides = display.read_case(), display.read_overrides()
     names = [{**row, "taxpayer_tin": row["tin"], "source_url": row["source_url"] or None, "name_hy": row["name_hy"] or None,
-              "note": row["note"] or None, "reviewed": boolean(row["reviewed"])} for row in read_names()]
+              "note": row["note"] or None, "reviewed": boolean(row["reviewed"]), **display.display_names(row, case, overrides)}
+             for row in read_names()]
     labels = [{"taxpayer_tin": row["tin"], "nace_section": row["nace_section"] or None,
                "nace_division": row["nace_division"] or None, "basis": row["basis"],
                "source_url": row["source_url"] or None, "confidence": row["confidence"] or None,
