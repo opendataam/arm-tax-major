@@ -13,6 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Quality check `reference_name_display`.
 - 26 more sector labels backed by a web page (`web_source`), from a search of 7 December 2026: 21 `medium`, 5 `low`, none reviewed. All are companies outside the 2025 annual list, so its unclassified payment share stays at 3.0%. 2,512 taxpayers now have a NACE section and 625 are `unknown`.
 - `data/reference/sector_categories.csv`, a dictionary of 17 categories and 111 subcategories of activity with unique codes, names and descriptions in English, Russian and Armenian, and the NACE Rev. 2 prefixes that map to them. Every NACE division belongs to exactly one category. The build does not load the file yet.
+- `docs/ru/sector_analysis.ipynb`, a Russian notebook on how the payments of the top-1000 rankings split by year and NACE section since 2018: period totals and concentration, the state bodies of the 2020 rankings, sector shares and growth, NACE divisions, the largest payer of each sector, the tax mix by sector and the latest partial year against the same months a year earlier. Its tables, charts and conclusions are computed from the sector labels of this version.
 
 ### Fixed
 
