@@ -90,6 +90,8 @@ A Russian name of a Latin brand follows one rule: the Russian name registered in
 
 An `unknown` is preferred to a guess. A conglomerate gets its main activity and a note. The tax mix is never the basis of a label: `v_sector_tax_mix_check` only lists labels that look odd against it. `second_pass.csv` is an independent second draft of the names and sectors, and `review_queue.csv` lists every disagreement between the two drafts (2,530 rows) for a person to settle. `review_sample.csv` (ranks 1–100 and a fixed random draw of 100 from the rest) and `uncertain_rows.csv` (1,206 rows that mark themselves as doubtful: `unknown` or `low` sectors, unconfirmed spellings) show where a hand check should start. None of these four files is loaded into the database.
 
+`sector_categories.csv` is a separate dictionary of activity in plain words: 17 categories and 111 subcategories with unique codes (`ICT`, `ICT.TEL`), names and descriptions in English, Russian and Armenian, and the NACE Rev. 2 prefixes that map to each of them; the most specific prefix wins. Every NACE division belongs to exactly one category. The build does not load this file yet, so no table or view uses it.
+
 `v_major_taxpayer` and `v_major_taxpayer_latest` keep their columns and add `taxpayer_name_en`, `taxpayer_name_ru`, `taxpayer_name_method`, `nace_section`, `nace_division`, `sector_hy/en/ru`, `sector_basis`, `taxpayer_display_en` and `taxpayer_display_ru`; the name columns are filled for every taxpayer of the reference files, and `nace_section` is null where `sector_basis` is `unknown`. `v_taxpayer` joins `dim_taxpayer` with both reference tables.
 
 ## Mining data
