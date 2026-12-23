@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - `data/reference/name_case.csv` (381 abbreviations, brands and common words) and `data/reference/display_names.csv` (73 names written by hand: newer register names, transliterated descriptions, misprints), both read by the build.
 - Quality check `reference_name_display`.
 - 26 more sector labels backed by a web page (`web_source`), from a search of 7 December 2026: 21 `medium`, 5 `low`, none reviewed. All are companies outside the 2025 annual list, so its unclassified payment share stays at 3.0%. 2,512 taxpayers now have a NACE section and 625 are `unknown`.
+- `data/reference/sector_categories.csv`, a dictionary of 17 categories and 111 subcategories of activity with unique codes, names and descriptions in English, Russian and Armenian, and the NACE Rev. 2 prefixes that map to them. Every NACE division belongs to exactly one category. The build does not load the file yet.
 
 ### Fixed
 
